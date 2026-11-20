@@ -1,0 +1,22 @@
+{
+  "records": 883,
+  "images": 883,
+  "readable_images": 883,
+  "rows_by_split": {
+    "test": 88,
+    "train": 707,
+    "val": 88
+  },
+  "rows_by_source_kind": {
+    "kaggle:damaged": 323,
+    "kaggle:clean": 210,
+    "nga:clean": 50,
+    "wikiart:clean": 300
+  },
+  "screened_pairs": 389403,
+  "candidates": 190,
+  "hash_distance": 8,
+  "visual_method": "64-bit grayscale dHash; candidate screening only",
+  "human_approved": false,
+  "machine_status": "blocked"
+}
