@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "total_images": 1533,
+  "total_paintings": 1524,
+  "images_per_split": {
+    "test": 154,
+    "train": 1226,
+    "val": 153
+  },
+  "paintings_per_split": {
+    "train": 1219,
+    "val": 152,
+    "test": 153
+  },
+  "images_by_source_and_kind": {
+    "kaggle:damaged": 323,
+    "kaggle:clean": 210,
+    "nga:clean": 200,
+    "wikiart:clean": 800
+  },
+  "unclassified_kaggle_images": 0,
+  "skipped_invalid_records": 0,
+  "exact_byte_deduplication": true,
+  "note": "Group by painting before patching. SHA256 cannot find rescaled/edited duplicates. Pair mappings must be manually verified and spatially aligned."
+}

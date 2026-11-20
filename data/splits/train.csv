@@ -1,0 +1,1227 @@
+split,source,kind,painting_id,image_id,path,target_path,title,artist
+train,kaggle,damaged,kaggle:file:d7f1f9db01b0edf4,kaggle:d7f1f9db01b0edf4,AI_for_Art_Restoration_2/paired_dataset_art/damaged/07_RESTORATION_BEFORE.png,,,
+train,kaggle,damaged,kaggle:file:f6347afcc0a93ede,kaggle:f6347afcc0a93ede,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Botticelli-before.png,,,
+train,kaggle,damaged,kaggle:file:cf9715c20f6e6987,kaggle:cf9715c20f6e6987,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Doc8-page-001-before.png,,,
+train,kaggle,damaged,kaggle:file:70b9c66ea9f454e0,kaggle:70b9c66ea9f454e0,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Norman-Rockell-before.png,,,
+train,kaggle,damaged,kaggle:file:7a864b81539cdeb6,kaggle:7a864b81539cdeb6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Olivia_Boteler_Porter_before_and_after_before.png,,,
+train,kaggle,damaged,kaggle:file:cf87f5008c104dd2,kaggle:cf87f5008c104dd2,AI_for_Art_Restoration_2/paired_dataset_art/damaged/PAS-L-BLUEBOY-0912-06-1_before.png,,,
+train,kaggle,damaged,kaggle:file:296d71020ac08e26,kaggle:296d71020ac08e26,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Portrait-of-a-Woman-before.png,,,
+train,kaggle,damaged,kaggle:file:b0e20f11f0044bc2,kaggle:b0e20f11f0044bc2,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Restoration-banner-3-before.png,,,
+train,kaggle,damaged,kaggle:file:375a577cf1ab5f46,kaggle:375a577cf1ab5f46,AI_for_Art_Restoration_2/paired_dataset_art/damaged/angel.jpg,,,
+train,kaggle,damaged,kaggle:file:f36eaa51ef5ebf0b,kaggle:f36eaa51ef5ebf0b,AI_for_Art_Restoration_2/paired_dataset_art/damaged/arena-before.jpg,,,
+train,kaggle,damaged,kaggle:file:0acfd9fdfa096cb5,kaggle:0acfd9fdfa096cb5,AI_for_Art_Restoration_2/paired_dataset_art/damaged/arkansas-before.png,,,
+train,kaggle,damaged,kaggle:file:91849aa4ba9d4633,kaggle:91849aa4ba9d4633,AI_for_Art_Restoration_2/paired_dataset_art/damaged/artrestoration_before.png,,,
+train,kaggle,damaged,kaggle:file:4a48331d27d4afc4,kaggle:4a48331d27d4afc4,AI_for_Art_Restoration_2/paired_dataset_art/damaged/baby-before.png,,,
+train,kaggle,damaged,kaggle:file:316a4c65d98c37e6,kaggle:316a4c65d98c37e6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/baby_before.png,,,
+train,kaggle,damaged,kaggle:file:69bce2e1186371e2,kaggle:69bce2e1186371e2,AI_for_Art_Restoration_2/paired_dataset_art/damaged/before-and-after-treatment-oil-on-canvas-before.png,,,
+train,kaggle,damaged,kaggle:file:42952ce7998b8549,kaggle:42952ce7998b8549,AI_for_Art_Restoration_2/paired_dataset_art/damaged/before.png,,,
+train,kaggle,damaged,kaggle:file:ad4f0f284a301ded,kaggle:ad4f0f284a301ded,AI_for_Art_Restoration_2/paired_dataset_art/damaged/beforelady.png,,,
+train,kaggle,damaged,kaggle:file:102867d962cd4ba4,kaggle:102867d962cd4ba4,AI_for_Art_Restoration_2/paired_dataset_art/damaged/blue-before.jpg,,,
+train,kaggle,damaged,kaggle:file:025e6bb294089bc7,kaggle:025e6bb294089bc7,AI_for_Art_Restoration_2/paired_dataset_art/damaged/cherain-bros-before.png,,,
+train,kaggle,damaged,kaggle:file:071f055497abb319,kaggle:071f055497abb319,AI_for_Art_Restoration_2/paired_dataset_art/damaged/child-before.jpg,,,
+train,kaggle,damaged,kaggle:file:2e8233d9eb0d3e0b,kaggle:2e8233d9eb0d3e0b,AI_for_Art_Restoration_2/paired_dataset_art/damaged/chopin-before.jpg,,,
+train,kaggle,damaged,kaggle:file:6202515b786230a0,kaggle:6202515b786230a0,AI_for_Art_Restoration_2/paired_dataset_art/damaged/chopin_before.png,,,
+train,kaggle,damaged,kaggle:file:17b48dcde7d37644,kaggle:17b48dcde7d37644,AI_for_Art_Restoration_2/paired_dataset_art/damaged/christ2-before.jpg,,,
+train,kaggle,damaged,kaggle:file:6f40c83e71ccd37e,kaggle:6f40c83e71ccd37e,AI_for_Art_Restoration_2/paired_dataset_art/damaged/christ4-before.jpg,,,
+train,kaggle,damaged,kaggle:file:2ba6bfd912e6d7e1,kaggle:2ba6bfd912e6d7e1,AI_for_Art_Restoration_2/paired_dataset_art/damaged/christ_before.png,,,
+train,kaggle,damaged,kaggle:file:2924ae22321c280b,kaggle:2924ae22321c280b,AI_for_Art_Restoration_2/paired_dataset_art/damaged/comparison-full-before.png,,,
+train,kaggle,damaged,kaggle:file:4eef85a6c85b0c19,kaggle:4eef85a6c85b0c19,AI_for_Art_Restoration_2/paired_dataset_art/damaged/crack-before.jpg,,,
+train,kaggle,damaged,kaggle:file:6ac259d6dd455470,kaggle:6ac259d6dd455470,AI_for_Art_Restoration_2/paired_dataset_art/damaged/cracked-painting-restoration-before.png,,,
+train,kaggle,damaged,kaggle:file:7e75305e617c6971,kaggle:7e75305e617c6971,AI_for_Art_Restoration_2/paired_dataset_art/damaged/curtain-before.jpg,,,
+train,kaggle,damaged,kaggle:file:af826509979f4894,kaggle:af826509979f4894,AI_for_Art_Restoration_2/paired_dataset_art/damaged/desc_img_02-0678372a15-before.png,,,
+train,kaggle,damaged,kaggle:file:cd4ac78ec13169b7,kaggle:cd4ac78ec13169b7,AI_for_Art_Restoration_2/paired_dataset_art/damaged/face_with_piece_missing-before.png,,,
+train,kaggle,damaged,kaggle:file:6a00a09a01de89f6,kaggle:6a00a09a01de89f6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/family-before.jpg,,,
+train,kaggle,damaged,kaggle:file:e7029e68b9695713,kaggle:e7029e68b9695713,AI_for_Art_Restoration_2/paired_dataset_art/damaged/family2-before.jpg,,,
+train,kaggle,damaged,kaggle:file:260070c77b22e575,kaggle:260070c77b22e575,AI_for_Art_Restoration_2/paired_dataset_art/damaged/fine-art-restoration-moisture-damaged-example-before.png,,,
+train,kaggle,damaged,kaggle:file:7e331389b0b5fde8,kaggle:7e331389b0b5fde8,AI_for_Art_Restoration_2/paired_dataset_art/damaged/gethe-before.jpg,,,
+train,kaggle,damaged,kaggle:file:ce76218eb1273713,kaggle:ce76218eb1273713,AI_for_Art_Restoration_2/paired_dataset_art/damaged/girl-640w-before.png,,,
+train,kaggle,damaged,kaggle:file:524f2b0b8b6ef8c4,kaggle:524f2b0b8b6ef8c4,AI_for_Art_Restoration_2/paired_dataset_art/damaged/girl-before.jpg,,,
+train,kaggle,damaged,kaggle:file:7f6fcd488eff7380,kaggle:7f6fcd488eff7380,AI_for_Art_Restoration_2/paired_dataset_art/damaged/goldi-before.jpg,,,
+train,kaggle,damaged,kaggle:file:56bdb6a112eb8565,kaggle:56bdb6a112eb8565,AI_for_Art_Restoration_2/paired_dataset_art/damaged/hat_before.png,,,
+train,kaggle,damaged,kaggle:file:e3a18c4453e468fd,kaggle:e3a18c4453e468fd,AI_for_Art_Restoration_2/paired_dataset_art/damaged/henry-before.jpg,,,
+train,kaggle,damaged,kaggle:file:a932638b5c0733a4,kaggle:a932638b5c0733a4,AI_for_Art_Restoration_2/paired_dataset_art/damaged/horse-before.jpg,,,
+train,kaggle,damaged,kaggle:file:c2262e5bc4eec96c,kaggle:c2262e5bc4eec96c,AI_for_Art_Restoration_2/paired_dataset_art/damaged/image-1024686-before.png,,,
+train,kaggle,damaged,kaggle:file:aa1660b0f30a8afc,kaggle:aa1660b0f30a8afc,AI_for_Art_Restoration_2/paired_dataset_art/damaged/images-before.png,,,
+train,kaggle,damaged,kaggle:file:d8ba7ae737dc652a,kaggle:d8ba7ae737dc652a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/images1-before.png,,,
+train,kaggle,damaged,kaggle:file:63dff24decfe54a7,kaggle:63dff24decfe54a7,AI_for_Art_Restoration_2/paired_dataset_art/damaged/images12-before.png,,,
+train,kaggle,damaged,kaggle:file:f8d4ac99467075fe,kaggle:f8d4ac99467075fe,AI_for_Art_Restoration_2/paired_dataset_art/damaged/imagesbr-before.png,,,
+train,kaggle,damaged,kaggle:file:ff8c4a658edb041d,kaggle:ff8c4a658edb041d,AI_for_Art_Restoration_2/paired_dataset_art/damaged/imagesbw-before.png,,,
+train,kaggle,damaged,kaggle:file:311f47405c6667cd,kaggle:311f47405c6667cd,AI_for_Art_Restoration_2/paired_dataset_art/damaged/lady-before.png,,,
+train,kaggle,damaged,kaggle:file:10f35b5fd150fea8,kaggle:10f35b5fd150fea8,AI_for_Art_Restoration_2/paired_dataset_art/damaged/lady1-before.jpg,,,
+train,kaggle,damaged,kaggle:file:71d021bc2d7ff1e9,kaggle:71d021bc2d7ff1e9,AI_for_Art_Restoration_2/paired_dataset_art/damaged/lady2-before.jpg,,,
+train,kaggle,damaged,kaggle:file:500df1254c6aa3c9,kaggle:500df1254c6aa3c9,AI_for_Art_Restoration_2/paired_dataset_art/damaged/lady3-before.jpg,,,
+train,kaggle,damaged,kaggle:file:6be36bea860f41ba,kaggle:6be36bea860f41ba,AI_for_Art_Restoration_2/paired_dataset_art/damaged/lady4-before.jpg,,,
+train,kaggle,damaged,kaggle:file:9e8b0c20a0ded4ce,kaggle:9e8b0c20a0ded4ce,AI_for_Art_Restoration_2/paired_dataset_art/damaged/ladyy-before.jpg,,,
+train,kaggle,damaged,kaggle:file:0b0f533a56b3d25c,kaggle:0b0f533a56b3d25c,AI_for_Art_Restoration_2/paired_dataset_art/damaged/landscape1-before.jpg,,,
+train,kaggle,damaged,kaggle:file:c23643be94ea7906,kaggle:c23643be94ea7906,AI_for_Art_Restoration_2/paired_dataset_art/damaged/landscape2-before.jpg,,,
+train,kaggle,damaged,kaggle:file:b046abd65175c37b,kaggle:b046abd65175c37b,AI_for_Art_Restoration_2/paired_dataset_art/damaged/landscape3-before.jpg,,,
+train,kaggle,damaged,kaggle:file:d54743c5441e001c,kaggle:d54743c5441e001c,AI_for_Art_Restoration_2/paired_dataset_art/damaged/landscape4-before.jpg,,,
+train,kaggle,damaged,kaggle:file:ef06eadbfaec55fb,kaggle:ef06eadbfaec55fb,AI_for_Art_Restoration_2/paired_dataset_art/damaged/last-before.jpg,,,
+train,kaggle,damaged,kaggle:file:e70fe0c3a05cc545,kaggle:e70fe0c3a05cc545,AI_for_Art_Restoration_2/paired_dataset_art/damaged/life-features_02_temp-before.png,,,
+train,kaggle,damaged,kaggle:file:8cceb452c5698a8a,kaggle:8cceb452c5698a8a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/maam-before.jpg,,,
+train,kaggle,damaged,kaggle:file:5d2f9660f7e156d7,kaggle:5d2f9660f7e156d7,AI_for_Art_Restoration_2/paired_dataset_art/damaged/madonna-before.jpg,,,
+train,kaggle,damaged,kaggle:file:416e0a4c32582210,kaggle:416e0a4c32582210,AI_for_Art_Restoration_2/paired_dataset_art/damaged/maid-before.jpg,,,
+train,kaggle,damaged,kaggle:file:25db9965c34d844d,kaggle:25db9965c34d844d,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man-before.jpg,,,
+train,kaggle,damaged,kaggle:file:1ba7ffd85375d7ad,kaggle:1ba7ffd85375d7ad,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man1-before.jpg,,,
+train,kaggle,damaged,kaggle:file:de141625099e29da,kaggle:de141625099e29da,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man3-before.jpg,,,
+train,kaggle,damaged,kaggle:file:521f24290f442a80,kaggle:521f24290f442a80,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man4-before.jpg,,,
+train,kaggle,damaged,kaggle:file:082a6f34672c0446,kaggle:082a6f34672c0446,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man_before.png,,,
+train,kaggle,damaged,kaggle:file:5f077f72cae1a0b8,kaggle:5f077f72cae1a0b8,AI_for_Art_Restoration_2/paired_dataset_art/damaged/marybefore.png,,,
+train,kaggle,damaged,kaggle:file:2e0978df74c3cf71,kaggle:2e0978df74c3cf71,AI_for_Art_Restoration_2/paired_dataset_art/damaged/oil-painting-before.png,,,
+train,kaggle,damaged,kaggle:file:101b6ee2c0add4b3,kaggle:101b6ee2c0add4b3,AI_for_Art_Restoration_2/paired_dataset_art/damaged/old_lady_before.png,,,
+train,kaggle,damaged,kaggle:file:664450ff30572d97,kaggle:664450ff30572d97,AI_for_Art_Restoration_2/paired_dataset_art/damaged/paint-before.jpg,,,
+train,kaggle,damaged,kaggle:file:fef13c1036047421,kaggle:fef13c1036047421,AI_for_Art_Restoration_2/paired_dataset_art/damaged/paint-before.png,,,
+train,kaggle,damaged,kaggle:file:858a069459ceab4b,kaggle:858a069459ceab4b,AI_for_Art_Restoration_2/paired_dataset_art/damaged/painting-restoration-7-before.png,,,
+train,kaggle,damaged,kaggle:file:cded0e65071d2531,kaggle:cded0e65071d2531,AI_for_Art_Restoration_2/paired_dataset_art/damaged/paintings-restoration-before.png,,,
+train,kaggle,damaged,kaggle:file:6847845ead328218,kaggle:6847845ead328218,AI_for_Art_Restoration_2/paired_dataset_art/damaged/redlady-before.jpg,,,
+train,kaggle,damaged,kaggle:file:053f44df88f1a81a,kaggle:053f44df88f1a81a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/redman-before.jpg,,,
+train,kaggle,damaged,kaggle:file:af442c6c831f8dfa,kaggle:af442c6c831f8dfa,AI_for_Art_Restoration_2/paired_dataset_art/damaged/restoration-portrait-gallery-before.png,,,
+train,kaggle,damaged,kaggle:file:b635c42987336694,kaggle:b635c42987336694,AI_for_Art_Restoration_2/paired_dataset_art/damaged/rs_w_1023_cg_true-before.png,,,
+train,kaggle,damaged,kaggle:file:6cef64c11af5d27a,kaggle:6cef64c11af5d27a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/sb_Charles_Buttz_550_before.png,,,
+train,kaggle,damaged,kaggle:file:52b38fb6611c6d17,kaggle:52b38fb6611c6d17,AI_for_Art_Restoration_2/paired_dataset_art/damaged/sea-before.jpg,,,
+train,kaggle,damaged,kaggle:file:5331a7325f25ec7d,kaggle:5331a7325f25ec7d,AI_for_Art_Restoration_2/paired_dataset_art/damaged/sir-before.jpg,,,
+train,kaggle,damaged,kaggle:file:e204758ca8d61536,kaggle:e204758ca8d61536,AI_for_Art_Restoration_2/paired_dataset_art/damaged/sword-before.jpg,,,
+train,kaggle,damaged,kaggle:file:30132d8cccd94a3d,kaggle:30132d8cccd94a3d,AI_for_Art_Restoration_2/paired_dataset_art/damaged/t-before.jpg,,,
+train,kaggle,damaged,kaggle:file:d260f82f5b214d28,kaggle:d260f82f5b214d28,AI_for_Art_Restoration_2/paired_dataset_art/damaged/the-art-doctor-before-and-after-virgin-oil-on-copper-painting-web_orig-before.png,,,
+train,kaggle,damaged,kaggle:file:878cf6c15c80ee7d,kaggle:878cf6c15c80ee7d,AI_for_Art_Restoration_2/paired_dataset_art/damaged/tray-before.jpg,,,
+train,kaggle,damaged,kaggle:file:6b548a7a7c30cf75,kaggle:6b548a7a7c30cf75,AI_for_Art_Restoration_2/paired_dataset_art/damaged/tree2_before.png,,,
+train,kaggle,damaged,kaggle:file:0e1d280703ed67ee,kaggle:0e1d280703ed67ee,AI_for_Art_Restoration_2/paired_dataset_art/damaged/tree_before.png,,,
+train,kaggle,damaged,kaggle:file:01d06532f71d3cd7,kaggle:01d06532f71d3cd7,AI_for_Art_Restoration_2/paired_dataset_art/damaged/two_girls_before.png,,,
+train,kaggle,damaged,kaggle:file:88e1f83a99f570a9,kaggle:88e1f83a99f570a9,AI_for_Art_Restoration_2/paired_dataset_art/damaged/uncle-before.jpg,,,
+train,kaggle,damaged,kaggle:file:e3d635fab1460098,kaggle:e3d635fab1460098,AI_for_Art_Restoration_2/paired_dataset_art/damaged/unnamed-oil-before.png,,,
+train,kaggle,damaged,kaggle:file:b5434b0cddf608a6,kaggle:b5434b0cddf608a6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/vi-before.jpg,,,
+train,kaggle,damaged,kaggle:file:d8864a323250d0ce,kaggle:d8864a323250d0ce,AI_for_Art_Restoration_2/paired_dataset_art/damaged/wc-before.jpg,,,
+train,kaggle,damaged,kaggle:file:de47eb42f6bffb32,kaggle:de47eb42f6bffb32,AI_for_Art_Restoration_2/paired_dataset_art/damaged/woman_before.png,,,
+train,kaggle,clean,kaggle:file:aed4930698073ce4,kaggle:aed4930698073ce4,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/-After.png,,,
+train,kaggle,clean,kaggle:file:54232f78c7b37c64,kaggle:54232f78c7b37c64,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/07_RESTORATION_AFTER.png,,,
+train,kaggle,clean,kaggle:file:28a0a92a774e3576,kaggle:28a0a92a774e3576,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/ArchimedesConservation_05-after.png,,,
+train,kaggle,clean,kaggle:file:aed4930698073ce4,kaggle:e6da39f44ca07301,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Before-After.png,,,
+train,kaggle,clean,kaggle:file:51b1aedc01e90846,kaggle:51b1aedc01e90846,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Before-and-after-Salvador-Mundi-after.png,,,
+train,kaggle,clean,kaggle:file:07495344c696fae4,kaggle:07495344c696fae4,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Doc8-page-001-after.png,,,
+train,kaggle,clean,kaggle:file:89535a9b30d880d4,kaggle:89535a9b30d880d4,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Expert-Tips-for-Restoring-Old-or-Damaged-Family-Photographs-after.png,,,
+train,kaggle,clean,kaggle:file:77dde1b6cc0242bd,kaggle:77dde1b6cc0242bd,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Norman-Rockell-after.png,,,
+train,kaggle,clean,kaggle:file:39866a4e147462f4,kaggle:39866a4e147462f4,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Olivia_Boteler_Porter_before_and_after_after.png,,,
+train,kaggle,clean,kaggle:file:8b4d1f305e0409b6,kaggle:8b4d1f305e0409b6,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/PAS-L-BLUEBOY-0912-06-1_after.png,,,
+train,kaggle,clean,kaggle:file:2572511b5bd1c54e,kaggle:2572511b5bd1c54e,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Portrait-of-a-Woman-after.png,,,
+train,kaggle,clean,kaggle:file:2b01bc6673519158,kaggle:2b01bc6673519158,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/Restoration-banner-3-after.png,,,
+train,kaggle,clean,kaggle:file:bd4a0bc5b6c5d92a,kaggle:bd4a0bc5b6c5d92a,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/after.png,,,
+train,kaggle,clean,kaggle:file:d453e4da82f09c42,kaggle:d453e4da82f09c42,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/after_painting.png,,,
+train,kaggle,clean,kaggle:file:dd7d3b35ab373451,kaggle:dd7d3b35ab373451,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/afterlady.png,,,
+train,kaggle,clean,kaggle:file:97267535b24081a5,kaggle:97267535b24081a5,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/alex-after.jpg,,,
+train,kaggle,clean,kaggle:file:90b482ce1ec97144,kaggle:90b482ce1ec97144,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/arena-after.jpg,,,
+train,kaggle,clean,kaggle:file:a7857cbe1d1a896a,kaggle:a7857cbe1d1a896a,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/artrestoration_after.png,,,
+train,kaggle,clean,kaggle:file:f8c51da5966370b0,kaggle:f8c51da5966370b0,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/avant-apres-Loquidy-after.png,,,
+train,kaggle,clean,kaggle:file:df95c27f76e15cef,kaggle:df95c27f76e15cef,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/baby-after.png,,,
+train,kaggle,clean,kaggle:file:625249380623b1f3,kaggle:625249380623b1f3,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/baby_after.png,,,
+train,kaggle,clean,kaggle:file:27dc18090e7c8196,kaggle:27dc18090e7c8196,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/before-and-after-treatment-oil-on-canvas-after.png,,,
+train,kaggle,clean,kaggle:file:8355919fc2967907,kaggle:8355919fc2967907,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/blue-after.jpg,,,
+train,kaggle,clean,kaggle:file:50fa6ddb40df7d6d,kaggle:50fa6ddb40df7d6d,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/boston_oil_after.png,,,
+train,kaggle,clean,kaggle:file:2dac03fdd38525f7,kaggle:2dac03fdd38525f7,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/cherain-bros-after.png,,,
+train,kaggle,clean,kaggle:file:8d118b65230ab47a,kaggle:8d118b65230ab47a,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/child-after.jpg,,,
+train,kaggle,clean,kaggle:file:77c8c9f8fc066615,kaggle:77c8c9f8fc066615,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/chopin_after.png,,,
+train,kaggle,clean,kaggle:file:b252ebcc056827c4,kaggle:b252ebcc056827c4,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/christ-after.jpg,,,
+train,kaggle,clean,kaggle:file:22aff51184be8f8f,kaggle:22aff51184be8f8f,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/christ2-after.jpg,,,
+train,kaggle,clean,kaggle:file:aa4adf9fe7ba0d04,kaggle:aa4adf9fe7ba0d04,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/christ4-after.jpg,,,
+train,kaggle,clean,kaggle:file:329a4164c1a0a189,kaggle:329a4164c1a0a189,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/christ_after.png,,,
+train,kaggle,clean,kaggle:file:4014fdc5addad196,kaggle:4014fdc5addad196,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/comparison-full-after.png,,,
+train,kaggle,clean,kaggle:file:c42a2f768734a673,kaggle:c42a2f768734a673,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/crack-after.jpg,,,
+train,kaggle,clean,kaggle:file:b5eb8311fb613153,kaggle:b5eb8311fb613153,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/cracked-painting-restoration-after.png,,,
+train,kaggle,clean,kaggle:file:6ec056c7df60f03e,kaggle:6ec056c7df60f03e,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/crows-after.jpg,,,
+train,kaggle,clean,kaggle:file:0e640af955ed23af,kaggle:0e640af955ed23af,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/curtain-after.jpg,,,
+train,kaggle,clean,kaggle:file:c7aedd438b141db0,kaggle:c7aedd438b141db0,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/family-after.jpg,,,
+train,kaggle,clean,kaggle:file:4cb150a41f356679,kaggle:4cb150a41f356679,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/family-portrait-after.png,,,
+train,kaggle,clean,kaggle:file:7b23c4db16622795,kaggle:7b23c4db16622795,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/family2-after.jpg,,,
+train,kaggle,clean,kaggle:file:1067989e18f5a4e1,kaggle:1067989e18f5a4e1,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/family2-after.png,,,
+train,kaggle,clean,kaggle:file:c86dea8395cc379d,kaggle:c86dea8395cc379d,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/fine-art-restoration-moisture-damaged-example-after.png,,,
+train,kaggle,clean,kaggle:file:ac7795a10b842f6c,kaggle:ac7795a10b842f6c,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/flowers-after.jpg,,,
+train,kaggle,clean,kaggle:file:debb5a9c175cde7e,kaggle:debb5a9c175cde7e,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/girl-after.jpg,,,
+train,kaggle,clean,kaggle:file:589d5e01f664df3f,kaggle:589d5e01f664df3f,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/goldi-after.jpg,,,
+train,kaggle,clean,kaggle:file:4296f7e13278b721,kaggle:4296f7e13278b721,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/hat_after.png,,,
+train,kaggle,clean,kaggle:file:2deca040255514e8,kaggle:2deca040255514e8,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/horse-after.jpg,,,
+train,kaggle,clean,kaggle:file:6dfc0f2f4fe4de8a,kaggle:6dfc0f2f4fe4de8a,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/image-1024686-after.png,,,
+train,kaggle,clean,kaggle:file:fa7497b76fa33aff,kaggle:fa7497b76fa33aff,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/images1-after.png,,,
+train,kaggle,clean,kaggle:file:fac8ccd050497ad1,kaggle:fac8ccd050497ad1,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/images12-after.png,,,
+train,kaggle,clean,kaggle:file:618e0a2c591b1aa0,kaggle:618e0a2c591b1aa0,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/imagesbr-after.png,,,
+train,kaggle,clean,kaggle:file:2aad592b7ad73c5a,kaggle:2aad592b7ad73c5a,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/imagesbw-after.png,,,
+train,kaggle,clean,kaggle:file:cddf957309f702d0,kaggle:cddf957309f702d0,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lady-after.png,,,
+train,kaggle,clean,kaggle:file:9ca70d5f97a3f908,kaggle:9ca70d5f97a3f908,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lady1-after.jpg,,,
+train,kaggle,clean,kaggle:file:10fc995421d52fd6,kaggle:10fc995421d52fd6,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lady3-after.jpg,,,
+train,kaggle,clean,kaggle:file:44b73e3a9e27d6fe,kaggle:44b73e3a9e27d6fe,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lady5-after.jpg,,,
+train,kaggle,clean,kaggle:file:e9c15f66a9b22abf,kaggle:e9c15f66a9b22abf,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/ladyy-after.jpg,,,
+train,kaggle,clean,kaggle:file:e4d52ae710f1ea40,kaggle:e4d52ae710f1ea40,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/landscape2-after.jpg,,,
+train,kaggle,clean,kaggle:file:d05d52ed5db7de73,kaggle:d05d52ed5db7de73,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/landscape3-after.jpg,,,
+train,kaggle,clean,kaggle:file:66feb7501a9b8d1b,kaggle:66feb7501a9b8d1b,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/landscape5-after.jpg,,,
+train,kaggle,clean,kaggle:file:60bc99946d07d877,kaggle:60bc99946d07d877,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/last-after.jpg,,,
+train,kaggle,clean,kaggle:file:95ffefa63b5587e3,kaggle:95ffefa63b5587e3,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lee-after.jpg,,,
+train,kaggle,clean,kaggle:file:9e6be3e30780720f,kaggle:9e6be3e30780720f,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/life-features_02_temp-after.png,,,
+train,kaggle,clean,kaggle:file:e0a324bddc9a9033,kaggle:e0a324bddc9a9033,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/maam-after.jpg,,,
+train,kaggle,clean,kaggle:file:fe8f2535e7547160,kaggle:fe8f2535e7547160,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man-after.jpg,,,
+train,kaggle,clean,kaggle:file:e6a9ab0105c3a84c,kaggle:e6a9ab0105c3a84c,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man1-after.jpg,,,
+train,kaggle,clean,kaggle:file:19831936d8b60d2d,kaggle:19831936d8b60d2d,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man2-after.jpg,,,
+train,kaggle,clean,kaggle:file:c4537fb43fbca9f2,kaggle:c4537fb43fbca9f2,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man3-after.jpg,,,
+train,kaggle,clean,kaggle:file:ce5a02ca40c33c6b,kaggle:ce5a02ca40c33c6b,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man4-after.jpg,,,
+train,kaggle,clean,kaggle:file:9700ca015b6d3545,kaggle:9700ca015b6d3545,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man5-after.jpg,,,
+train,kaggle,clean,kaggle:file:3f7555cdd236bb43,kaggle:3f7555cdd236bb43,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/man_after.png,,,
+train,kaggle,clean,kaggle:file:68daf6650f881891,kaggle:68daf6650f881891,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/maryafter.png,,,
+train,kaggle,clean,kaggle:file:23b08c07de73ae05,kaggle:23b08c07de73ae05,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/momd-after.jpg,,,
+train,kaggle,clean,kaggle:file:a4bee9c0c2639e50,kaggle:a4bee9c0c2639e50,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/old_lady_after.png,,,
+train,kaggle,clean,kaggle:file:fbe27c0415aee3ec,kaggle:fbe27c0415aee3ec,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/paint-after.png,,,
+train,kaggle,clean,kaggle:file:6bdd352acfadfbf5,kaggle:6bdd352acfadfbf5,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/paint2-after.png,,,
+train,kaggle,clean,kaggle:file:841dda591b1d5303,kaggle:841dda591b1d5303,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/painting-restoration-12-after.png,,,
+train,kaggle,clean,kaggle:file:ff7e57efb6254a6b,kaggle:ff7e57efb6254a6b,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/painting-restoration-7-after.png,,,
+train,kaggle,clean,kaggle:file:319949b33a2ad0de,kaggle:319949b33a2ad0de,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/redlady-after.jpg,,,
+train,kaggle,clean,kaggle:file:14f8dd7a8081604a,kaggle:14f8dd7a8081604a,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/redman-after.jpg,,,
+train,kaggle,clean,kaggle:file:5578d1b275b6fd2c,kaggle:5578d1b275b6fd2c,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/rs_w_1023_cg_true-after.png,,,
+train,kaggle,clean,kaggle:file:ad404b79e7a066dc,kaggle:ad404b79e7a066dc,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/sir-after.jpg,,,
+train,kaggle,clean,kaggle:file:5f12b8e9eb63cf3d,kaggle:5f12b8e9eb63cf3d,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/sword-after.jpg,,,
+train,kaggle,clean,kaggle:file:fdb64e1418ad0432,kaggle:fdb64e1418ad0432,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/t-after.jpg,,,
+train,kaggle,clean,kaggle:file:6e8b2eadb8663490,kaggle:6e8b2eadb8663490,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/the-art-doctor-before-and-after-virgin-oil-on-copper-painting-web_orig-after.png,,,
+train,kaggle,clean,kaggle:file:c29a2b72ce274247,kaggle:c29a2b72ce274247,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/tray-after.jpg,,,
+train,kaggle,clean,kaggle:file:fe23e6bdad353da5,kaggle:fe23e6bdad353da5,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/tree2_after.png,,,
+train,kaggle,clean,kaggle:file:7553b64d2149897e,kaggle:7553b64d2149897e,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/tree_after.png,,,
+train,kaggle,clean,kaggle:file:0513ba340164aa1c,kaggle:0513ba340164aa1c,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/two_girls_after.png,,,
+train,kaggle,clean,kaggle:file:4f00c961f31b72a6,kaggle:4f00c961f31b72a6,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/uncle-after.jpg,,,
+train,kaggle,clean,kaggle:file:2adc60a3aa4e5270,kaggle:2adc60a3aa4e5270,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/unnamed-oil-after.png,,,
+train,kaggle,clean,kaggle:file:a0b25294cab7f1c1,kaggle:a0b25294cab7f1c1,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/vi-after.jpg,,,
+train,kaggle,clean,kaggle:file:5aecccc9f36680ae,kaggle:5aecccc9f36680ae,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/wc-after.jpg,,,
+train,kaggle,clean,kaggle:file:143bdc0a065d7909,kaggle:143bdc0a065d7909,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/woman_after.png,,,
+train,kaggle,damaged,kaggle:file:510d94711adcd8a2,kaggle:510d94711adcd8a2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/0053c70224e747bec994cf69d176c15c.jpg,,,
+train,kaggle,damaged,kaggle:file:5a87fccbbed87751,kaggle:5a87fccbbed87751,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/02a-daniel.jpg,,,
+train,kaggle,damaged,kaggle:file:8385e4d0d68fec64,kaggle:8385e4d0d68fec64,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/053fc3cdf0268620b97a92d729aff269.jpg,,,
+train,kaggle,damaged,kaggle:file:a6ba1dca012cae59,kaggle:a6ba1dca012cae59,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/057a1c08ddedf738e06ffad934fd93a7872080d3-720x483.jpg,,,
+train,kaggle,damaged,kaggle:file:0e5d35536c17a15a,kaggle:0e5d35536c17a15a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/0b4aadc93c9141e66cb690cd4f05d662.jpg,,,
+train,kaggle,damaged,kaggle:file:29c6fe2c18a286ec,kaggle:29c6fe2c18a286ec,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/104210739.jpg,,,
+train,kaggle,damaged,kaggle:file:286c10ce1b677a8f,kaggle:286c10ce1b677a8f,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/104873129-landscape-old-oil-painting-cracked-paint.jpg,,,
+train,kaggle,damaged,kaggle:file:3ae0010153755dec,kaggle:3ae0010153755dec,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/13f4a422a5012b3a76a8adf69abd6d1b.jpg,,,
+train,kaggle,damaged,kaggle:file:6bdd352acfadfbf5,kaggle:c65166b98b190c8a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/1_V4QjQZ8xbgvTgvlo4wdMQg-after.png,,,
+train,kaggle,damaged,kaggle:file:27e022d28dcce2c7,kaggle:27e022d28dcce2c7,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/211_517_5_master.jpg,,,
+train,kaggle,damaged,kaggle:file:95b6a784ead28f3f,kaggle:95b6a784ead28f3f,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/31abe03a0e4a32420dd23152b02c54a3.jpg,,,
+train,kaggle,damaged,kaggle:file:82747d21a3cfbea8,kaggle:82747d21a3cfbea8,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/3324.jpg,,,
+train,kaggle,damaged,kaggle:file:123a0259480fbde4,kaggle:123a0259480fbde4,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/3716258l.jpg,,,
+train,kaggle,damaged,kaggle:file:f321fd3243002ac7,kaggle:f321fd3243002ac7,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/41f04a24462097.563349afeb20e.jpg,,,
+train,kaggle,damaged,kaggle:file:c237b168655c2fdd,kaggle:c237b168655c2fdd,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/4415403-HSC00001-32.jpg,,,
+train,kaggle,damaged,kaggle:file:2cc4da21c79d59d6,kaggle:2cc4da21c79d59d6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/518231l.jpg,,,
+train,kaggle,damaged,kaggle:file:e0f67ed6e314b90c,kaggle:e0f67ed6e314b90c,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/6.jpg,,,
+train,kaggle,damaged,kaggle:file:7fc7ac93cd00c2e3,kaggle:7fc7ac93cd00c2e3,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-A_Franciscan_(saint_)_St_Apollonia_and_a_warrior_(saint_)_Wellcome_L0017890.jpg,,,
+train,kaggle,damaged,kaggle:file:633e58f8b9db1f3e,kaggle:633e58f8b9db1f3e,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Arrest_of_Jesus_Crucifixion_St_Nicholaus_and_St_Catherine_(painted_surface_heavily_damaged).png,,,
+train,kaggle,damaged,kaggle:file:11066f14f6804bf2,kaggle:11066f14f6804bf2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Calling_of_prince_Pozharskiy_-_AI_Ivanov.jpg,,,
+train,kaggle,damaged,kaggle:file:3853c2dbd7f37152,kaggle:3853c2dbd7f37152,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Caravaggio_-_Taking_of_Christ_-_Odessa_damaged.jpg,,,
+train,kaggle,damaged,kaggle:file:02b16e67cbfe5d55,kaggle:02b16e67cbfe5d55,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Chiesa_di_San_Lorenzo_a_Vicenza_-_Interno.jpg,,,
+train,kaggle,damaged,kaggle:file:cb18816f08720fa6,kaggle:cb18816f08720fa6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Pietro_Negroni_-_Adoration_of_the_Magi.jpg,,,
+train,kaggle,damaged,kaggle:file:afcabfeda79a0566,kaggle:afcabfeda79a0566,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Self-portraits_in_Uffizi_Gallery_-_Entrance_-_damaged_painting_after_bombing.jpg,,,
+train,kaggle,damaged,kaggle:file:0d92ec9e2f475737,kaggle:0d92ec9e2f475737,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Tarquinius_and_Lucretia_(Rubens)_damaged.jpg,,,
+train,kaggle,damaged,kaggle:file:dd83d6254721ab2b,kaggle:dd83d6254721ab2b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Unknown_woman_by_Yakov_Argunov_(1837).jpg,,,
+train,kaggle,damaged,kaggle:file:a504dc9380cf50c6,kaggle:a504dc9380cf50c6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Vrouwelijke_figuur_met_putti_(Th_Schaepkens).jpg,,,
+train,kaggle,damaged,kaggle:file:20c6eeb251280dce,kaggle:20c6eeb251280dce,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/67a12746e19f9fae0eb6ba32700a9f0c.jpg,,,
+train,kaggle,damaged,kaggle:file:1e0b54594c0a2d4b,kaggle:1e0b54594c0a2d4b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/68213e0e0a2aa288fed8f0fc30fa0c45.image.260x384.jpg,,,
+train,kaggle,damaged,kaggle:file:cb21751993e1fda0,kaggle:cb21751993e1fda0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/71tvdm7MB9L._AC_UF10001000_QL80_.jpg,,,
+train,kaggle,damaged,kaggle:file:6f07714036d1ba43,kaggle:6f07714036d1ba43,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/8d0554764c3b3c1ee13251efc1c2323b.jpg,,,
+train,kaggle,damaged,kaggle:file:53c3937b9ba0127e,kaggle:53c3937b9ba0127e,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/912080-wiqfsyshlj-1549352237.jpg,,,
+train,kaggle,damaged,kaggle:file:89bd289180be3c78,kaggle:89bd289180be3c78,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/92301f42fb07bfe4ee9a3fc5fcb13f9b.jpg,,,
+train,kaggle,damaged,kaggle:file:9b045bcec719cf1c,kaggle:9b045bcec719cf1c,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/93961.jpg,,,
+train,kaggle,damaged,kaggle:file:51c08c088bf330b4,kaggle:51c08c088bf330b4,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/946f2cce107abe509cf597d40cc2e470.jpg,,,
+train,kaggle,damaged,kaggle:file:b6f19af2fac7f1d0,kaggle:b6f19af2fac7f1d0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/A_coloured_painting_on_stone_at_Ajanta_Caves.jpg,,,
+train,kaggle,damaged,kaggle:file:940fb57d0149b730,kaggle:940fb57d0149b730,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Ahalya1_Compressed_637942509328732796.jpg,,,
+train,kaggle,damaged,kaggle:file:cb775a9e2057bb47,kaggle:cb775a9e2057bb47,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Albrecht_Bouts_-_Head_of_Christ_Crowned_with_Thorns._On_the_reverse_a_damaged_version_of_a_Christ_as_Ruler_of_the_Universe.jpg,,,
+train,kaggle,damaged,kaggle:file:a5fb75c914aca3d9,kaggle:a5fb75c914aca3d9,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Alexandr_I_by_George_Dawe_-_Museums_of_Moscow_Kremlin.jpg,,,
+train,kaggle,damaged,kaggle:file:4e3e34688f32bab8,kaggle:4e3e34688f32bab8,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Beforerestoration-640w.jpg,,,
+train,kaggle,damaged,kaggle:file:12b93224cbf8a9d4,kaggle:12b93224cbf8a9d4,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Catherine_II_by_H.Buchholz_(1765_Russian_museum).jpg,,,
+train,kaggle,damaged,kaggle:file:a47e748823a195c2,kaggle:a47e748823a195c2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Damaged_ancient_Tibetan_paintings_of_Tholing_in_2007_Tholing_Kloster_(Tibet)_Weier_Tempel_Restaurierung_durch_Schweizer_Stiftung_Dieter_Schuh_(cropped).jpg,,,
+train,kaggle,damaged,kaggle:file:a7f6b8079935ecf7,kaggle:a7f6b8079935ecf7,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Dark-painting-before-restoration.jpg,,,
+train,kaggle,damaged,kaggle:file:2985a08e825f7be1,kaggle:2985a08e825f7be1,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Die-Dame-mit-dem-Einhorn-Unbekannter-Kuenstler.jpg,,,
+train,kaggle,damaged,kaggle:file:3da78b7b2bbc3b76,kaggle:3da78b7b2bbc3b76,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Duccio_The-Madonna-and-Child-128.jpg,,,
+train,kaggle,damaged,kaggle:file:b8051b0a41b29c45,kaggle:b8051b0a41b29c45,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/E8730-Davidson-before-qi9c2k8cu1w9y37oacmk6gi4bm4ehuhgb7ap6bfww0.jpg,,,
+train,kaggle,damaged,kaggle:file:48dff911b2d78e53,kaggle:48dff911b2d78e53,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/FrescoArt_large.jpg,,,
+train,kaggle,damaged,kaggle:file:270fa95f2e91bffb,kaggle:270fa95f2e91bffb,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/H0328-L59186125.jpg,,,
+train,kaggle,damaged,kaggle:file:10d9b20c758a9eb0,kaggle:10d9b20c758a9eb0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/H20806-L287944619.jpg,,,
+train,kaggle,damaged,kaggle:file:697e0b7c33e50ca9,kaggle:697e0b7c33e50ca9,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/How-to-Protect-Your-Artworks-from-Temperature-and-Humidity-Damage.jpg,,,
+train,kaggle,damaged,kaggle:file:6af24ca6ebc8e4cf,kaggle:6af24ca6ebc8e4cf,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/IMG_1442_master.jpg,,,
+train,kaggle,damaged,kaggle:file:4571c79bc32179c3,kaggle:4571c79bc32179c3,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Ivan_Trofimov_by_Petrov-Vodkin.jpg,,,
+train,kaggle,damaged,kaggle:file:312fd089a77852a0,kaggle:312fd089a77852a0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Johnny Hooper.jpg,,,
+train,kaggle,damaged,kaggle:file:aca5bd54a56acfb6,kaggle:aca5bd54a56acfb6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Leonardo_da_Vinci_-_Virgin_and_Child_with_Ss_Anne_and_John_the_Baptist.jpg,,,
+train,kaggle,damaged,kaggle:file:4d57697ebd6c42a6,kaggle:4d57697ebd6c42a6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Pierre_Gobert_-_Bildnis_einer_Dame_als_Venus_-_4221_-_Bavarian_State_Painting_Collections.jpg,,,
+train,kaggle,damaged,kaggle:file:979632b2ce4fa542,kaggle:979632b2ce4fa542,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Pintura_en_mal_estat_duna_volta_de_la_capella_de_lasil_de_sant_Joan_Baptista_Valencia.jpg,,,
+train,kaggle,damaged,kaggle:file:39b74597de6308ef,kaggle:39b74597de6308ef,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Pricestuvanje_na_apostolite_oh_detal.jpg,,,
+train,kaggle,damaged,kaggle:file:270fe28f953628dd,kaggle:270fe28f953628dd,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Restore-Torn-Painting-Houston-1.png,,,
+train,kaggle,damaged,kaggle:file:4ae4d8285a9a843e,kaggle:4ae4d8285a9a843e,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/SCN_0001-655x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:0829f91a63e68a97,kaggle:0829f91a63e68a97,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Sanskrit_MS_Epsilon_1_Wellcome_L0027842.jpg,,,
+train,kaggle,damaged,kaggle:file:a6bb7715784cc26b,kaggle:a6bb7715784cc26b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Soap-and-Water-Blooming-copy-2.jpg,,,
+train,kaggle,damaged,kaggle:file:1de9fc8c102d5e35,kaggle:1de9fc8c102d5e35,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Tang_Silk_Painting_01.jpg,,,
+train,kaggle,damaged,kaggle:file:611e9df8b565a6d2,kaggle:611e9df8b565a6d2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Tang_Silk_Painting_02.jpg,,,
+train,kaggle,damaged,kaggle:file:e94bb82cc4a60be3,kaggle:e94bb82cc4a60be3,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/The_Vienna_galleries_-_giving_a_brief_history_of_the_public_and_private_galleries_of_Vienna.jpg,,,
+train,kaggle,damaged,kaggle:file:e94a0053aabe4257,kaggle:e94a0053aabe4257,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Untitled-289.jpg,,,
+train,kaggle,damaged,kaggle:file:ba0370c4ab4aceb7,kaggle:ba0370c4ab4aceb7,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Vintage-Landscape-with-Windmill-Detail_2048x.webp,,,
+train,kaggle,damaged,kaggle:file:3f5a650e56fb5c59,kaggle:3f5a650e56fb5c59,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/WhatsApp_Image_master.jpg,,,
+train,kaggle,damaged,kaggle:file:950c5990b0b1f658,kaggle:950c5990b0b1f658,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/_Fading_away_._Oil_painting_attributed_to_E._Kennedy._Wellcome_V0017586.jpg,,,
+train,kaggle,damaged,kaggle:file:a9fc90f8be20b71b,kaggle:a9fc90f8be20b71b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/a355db95aecf9f9f05f6b3dcdbc92c53.jpg,,,
+train,kaggle,damaged,kaggle:file:cbc5868c3ba9b3e5,kaggle:cbc5868c3ba9b3e5,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/aa237171234c305385bc944ad6085d75.jpg,,,
+train,kaggle,damaged,kaggle:file:ac47d3c0d36bf32b,kaggle:ac47d3c0d36bf32b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/aged.jpg,,,
+train,kaggle,damaged,kaggle:file:1971943a01c2c81a,kaggle:1971943a01c2c81a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/agedcracked.jpg,,,
+train,kaggle,damaged,kaggle:file:f04acb2cb93d4355,kaggle:f04acb2cb93d4355,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/art restoration hurricane damaged painting before.jpg,,,
+train,kaggle,damaged,kaggle:file:33c1c7caf7944d49,kaggle:33c1c7caf7944d49,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/bf5ef9b36183f46ceb7093d1d5613792.jpg,,,
+train,kaggle,damaged,kaggle:file:2be50b77d3653560,kaggle:2be50b77d3653560,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/blog-setup-Hatcher-Oval-Portrait-man-woman-fluers-1.jpg,,,
+train,kaggle,damaged,kaggle:file:8ac12ebf31352c8a,kaggle:8ac12ebf31352c8a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/brave.jpg,,,
+train,kaggle,damaged,kaggle:file:041f301d31f45de5,kaggle:041f301d31f45de5,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/cracking22.jpg,,,
+train,kaggle,damaged,kaggle:file:0f0352eba54a4c44,kaggle:0f0352eba54a4c44,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/craq.jpg,,,
+train,kaggle,damaged,kaggle:file:44508b3c9c9d9720,kaggle:44508b3c9c9d9720,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/craquelure.jpg,,,
+train,kaggle,damaged,kaggle:file:c0487fc918b84215,kaggle:c0487fc918b84215,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/d8e68bc832ca91436f4c28d92d23567a.jpg,,,
+train,kaggle,damaged,kaggle:file:917a317861642764,kaggle:917a317861642764,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/damaged-effect-photograph_23-2149991936.jpg,,,
+train,kaggle,damaged,kaggle:file:fb3c6e24b3803e96,kaggle:fb3c6e24b3803e96,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/destiny1.jpg,,,
+train,kaggle,damaged,kaggle:file:45644f79fed1463d,kaggle:45644f79fed1463d,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/download.jpg,,,
+train,kaggle,damaged,kaggle:file:4c3750f77a9926af,kaggle:4c3750f77a9926af,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/during-treatment-after-cleaning-before-retouching.jpg,,,
+train,kaggle,damaged,kaggle:file:7d9c96ebf64391e2,kaggle:7d9c96ebf64391e2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/e34d32_001a46ae2f264c23ba0b22b3f514292a-mv2.jpg,,,
+train,kaggle,damaged,kaggle:file:cad6bbbfc98ad27f,kaggle:cad6bbbfc98ad27f,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/ebay.jpg,,,
+train,kaggle,damaged,kaggle:file:203d086f3d86a55d,kaggle:203d086f3d86a55d,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/ebayoil.jpg,,,
+train,kaggle,damaged,kaggle:file:4055a236cce323bb,kaggle:4055a236cce323bb,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/eye.jpg,,,
+train,kaggle,damaged,kaggle:file:bca62763f68c1ca1,kaggle:bca62763f68c1ca1,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fabeb945f53662b0a270e18db8d5d245.jpg,,,
+train,kaggle,damaged,kaggle:file:1067989e18f5a4e1,kaggle:c3d56a4c89cfb803,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/family2-after.png,,,
+train,kaggle,damaged,kaggle:file:d295611031f5b12a,kaggle:d295611031f5b12a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fbec11e4ebce18b869bd6fab41879254.jpg,,,
+train,kaggle,damaged,kaggle:file:3021ea34e293aced,kaggle:3021ea34e293aced,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/file-20210518-17-8a3lyq.jpg,,,
+train,kaggle,damaged,kaggle:file:4bb57a4465bdcb67,kaggle:4bb57a4465bdcb67,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-18thcentury-children-after-785x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:ead892628fb4e2c7,kaggle:ead892628fb4e2c7,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-constablelandscape-discolouration-before-1024x679.jpg,,,
+train,kaggle,damaged,kaggle:file:5e5a2601e59f57f1,kaggle:5e5a2601e59f57f1,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-crackedpaint-blackdress-before-833x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:92c6e413b51dc42c,kaggle:92c6e413b51dc42c,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-darkdiscolouration-before-881x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:8ab44ac5467caaba,kaggle:8ab44ac5467caaba,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-discoloured-flowers-before-801x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:8b073cba4e388d9c,kaggle:8b073cba4e388d9c,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-painting-cracks-groundlayer.jpg,,,
+train,kaggle,damaged,kaggle:file:b302295cb4a54697,kaggle:b302295cb4a54697,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-regencyportrait-discolouration-before-927x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:7e1e16b291fc4149,kaggle:7e1e16b291fc4149,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-rufflelady-before-818x1024.jpg,,,
+train,kaggle,damaged,kaggle:file:e68762ac6f19bf95,kaggle:e68762ac6f19bf95,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fine-art-restoration-waterdamaged-bluelady-before.jpg,,,
+train,kaggle,damaged,kaggle:file:61f4f51a398094d2,kaggle:61f4f51a398094d2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/fineart.jpg,,,
+train,kaggle,damaged,kaggle:file:d10b9987bc2989a0,kaggle:d10b9987bc2989a0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/flaking.jpg,,,
+train,kaggle,damaged,kaggle:file:df09387152b4dc68,kaggle:df09387152b4dc68,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/girlinsun.jpg,,,
+train,kaggle,damaged,kaggle:file:d697d212a2c3da09,kaggle:d697d212a2c3da09,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/glossary.jpg,,,
+train,kaggle,damaged,kaggle:file:5f6c3b16010324d5,kaggle:5f6c3b16010324d5,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/il_1080xN.1813934136_4rbv.jpg,,,
+train,kaggle,damaged,kaggle:file:8130c5c60b1328c9,kaggle:8130c5c60b1328c9,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/il_fullxfull.4654597027_2sq1.jpg,,,
+train,kaggle,damaged,kaggle:file:a56b6ac2b3870c3b,kaggle:a56b6ac2b3870c3b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images1-1.jpg,,,
+train,kaggle,damaged,kaggle:file:607a1031a10c83a3,kaggle:607a1031a10c83a3,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images1.jpg,,,
+train,kaggle,damaged,kaggle:file:07c588186c039e23,kaggle:07c588186c039e23,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images10.jpg,,,
+train,kaggle,damaged,kaggle:file:e8ef389cdb466b99,kaggle:e8ef389cdb466b99,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images11.jpg,,,
+train,kaggle,damaged,kaggle:file:fac8ccd050497ad1,kaggle:fbec3cdcb7f56549,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images12-after.png,,,
+train,kaggle,damaged,kaggle:file:304d917dc1d97054,kaggle:304d917dc1d97054,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images2.jpg,,,
+train,kaggle,damaged,kaggle:file:c1e5fee89a78f331,kaggle:c1e5fee89a78f331,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images27.jpg,,,
+train,kaggle,damaged,kaggle:file:2741465f1fd28506,kaggle:2741465f1fd28506,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images28.jpg,,,
+train,kaggle,damaged,kaggle:file:8233d6bbedde5222,kaggle:8233d6bbedde5222,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images3.jpg,,,
+train,kaggle,damaged,kaggle:file:89425273d4f69b6f,kaggle:89425273d4f69b6f,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images30.jpg,,,
+train,kaggle,damaged,kaggle:file:bef2da612e42a2de,kaggle:bef2da612e42a2de,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images4.jpg,,,
+train,kaggle,damaged,kaggle:file:2befe354635f9f3c,kaggle:2befe354635f9f3c,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images5.jpg,,,
+train,kaggle,damaged,kaggle:file:a981d29e5f1201e5,kaggle:a981d29e5f1201e5,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images6.jpg,,,
+train,kaggle,damaged,kaggle:file:a5fda7d5e913b223,kaggle:a5fda7d5e913b223,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images8.jpg,,,
+train,kaggle,damaged,kaggle:file:7cc901e177fa7d8b,kaggle:7cc901e177fa7d8b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images9.jpg,,,
+train,kaggle,damaged,kaggle:file:618e0a2c591b1aa0,kaggle:8791ec83dcee55c0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/imagesbr-after.png,,,
+train,kaggle,damaged,kaggle:file:2aad592b7ad73c5a,kaggle:a625e6524c91c309,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/imagesbw-after.png,,,
+train,kaggle,damaged,kaggle:file:dcfb034d8dd3a0c5,kaggle:dcfb034d8dd3a0c5,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/imagesfresco.jpg,,,
+train,kaggle,damaged,kaggle:file:12214d147e1a7f81,kaggle:12214d147e1a7f81,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/imagesgirl.jpg,,,
+train,kaggle,damaged,kaggle:file:87f6afabd5e708a1,kaggle:87f6afabd5e708a1,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/img_x1920_59307_659e6c24304bd7_56188895_70794219_master.jpg,,,
+train,kaggle,damaged,kaggle:file:44b6b0616212f472,kaggle:44b6b0616212f472,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/indian.jpg,,,
+train,kaggle,damaged,kaggle:file:374682d4b308d197,kaggle:374682d4b308d197,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/james.jpg,,,
+train,kaggle,damaged,kaggle:file:16b29f248b8dc3cf,kaggle:16b29f248b8dc3cf,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/knitting-before-restoration.jpg,,,
+train,kaggle,damaged,kaggle:file:881b59f26749cabb,kaggle:881b59f26749cabb,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/lastsupper.jpg,,,
+train,kaggle,damaged,kaggle:file:32f18fbeba723ad6,kaggle:32f18fbeba723ad6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/lot.jpg,,,
+train,kaggle,damaged,kaggle:file:9973bd80a812cee2,kaggle:9973bd80a812cee2,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/main-qimg-2b28bb0d5ab2dcc88a4bf78077deb1e5.jpg,,,
+train,kaggle,damaged,kaggle:file:dc473491360ed02a,kaggle:dc473491360ed02a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/main-qimg-3a0293b7716add3ab84474c718c0caf1-lq.jpg,,,
+train,kaggle,damaged,kaggle:file:6cba6dff19e2550d,kaggle:6cba6dff19e2550d,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/main-qimg-491d94e9b6837ae3ca7ae15f8b495638-lq.jpg,,,
+train,kaggle,damaged,kaggle:file:ed4752fed5e62a84,kaggle:ed4752fed5e62a84,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/master.jpg,,,
+train,kaggle,damaged,kaggle:file:bef94846671e486f,kaggle:bef94846671e486f,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/maxresdefault1.jpg,,,
+train,kaggle,damaged,kaggle:file:8cdbac79f0b8a23a,kaggle:8cdbac79f0b8a23a,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/mb7z5n3j2h2tgnhlb968.jpg,,,
+train,kaggle,damaged,kaggle:file:a263f835d239bc1b,kaggle:a263f835d239bc1b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/mona2.jpg,,,
+train,kaggle,damaged,kaggle:file:0dbaae1871716c8b,kaggle:0dbaae1871716c8b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/noahs_ark_on_mount_ararat-simon_de_myle-wikimedia_commons.jpg,,,
+train,kaggle,damaged,kaggle:file:4fd0b2a9af1833fe,kaggle:4fd0b2a9af1833fe,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/nocturne.jpg,,,
+train,kaggle,damaged,kaggle:file:b476685bd39393cd,kaggle:b476685bd39393cd,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/northern_ireland.jpg,,,
+train,kaggle,damaged,kaggle:file:53937300ec4e876b,kaggle:53937300ec4e876b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/oilsmall.jpg,,,
+train,kaggle,damaged,kaggle:file:c30b9458fd0e1162,kaggle:c30b9458fd0e1162,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/old man.jpg,,,
+train,kaggle,damaged,kaggle:file:62f2437ea8a081f3,kaggle:62f2437ea8a081f3,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/p0cm3fxb.jpg,,,
+train,kaggle,damaged,kaggle:file:5b9cc24669f89e79,kaggle:5b9cc24669f89e79,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/p0cm3gmj.jpg,,,
+train,kaggle,damaged,kaggle:file:af485b9222340889,kaggle:af485b9222340889,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/p0cm3ld1.jpg,,,
+train,kaggle,damaged,kaggle:file:3365144caa06b059,kaggle:3365144caa06b059,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/photo-colourisation-old-portrait-of-young-woman-02-before-300x400px.jpg,,,
+train,kaggle,damaged,kaggle:file:b8bde1f3dc6424cc,kaggle:b8bde1f3dc6424cc,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/photoshop-photo-restoration-michelle-spalding-18-5d1080d0d8ce1__700.jpg,,,
+train,kaggle,damaged,kaggle:file:2bf785cc72161686,kaggle:2bf785cc72161686,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/pieter-de-hooch-a-man-with-dead-birds-and-other-figures-in-a-stable-215704_thumb.jpg,,,
+train,kaggle,damaged,kaggle:file:3ec5da68eb8b557f,kaggle:3ec5da68eb8b557f,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/s-l1200(1).jpg,,,
+train,kaggle,damaged,kaggle:file:e7b127d87858239b,kaggle:e7b127d87858239b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/s-l12001.jpg,,,
+train,kaggle,damaged,kaggle:file:c173543b1c055e58,kaggle:c173543b1c055e58,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/saint-josephs-dream-late-xvii-century-oil-on-canvas-anonymous.jpg,,,
+train,kaggle,damaged,kaggle:file:c9fd5789c1073399,kaggle:c9fd5789c1073399,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/saint-peter-visited-by-the-angel-livio-mehus.jpg,,,
+train,kaggle,damaged,kaggle:file:8b6e65107c33c944,kaggle:8b6e65107c33c944,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/saint_apollonia_1952.5.19.jpg,,,
+train,kaggle,damaged,kaggle:file:4cce016babb72875,kaggle:4cce016babb72875,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/seated.jpg,,,
+train,kaggle,damaged,kaggle:file:6a9bd5861a92f1ec,kaggle:6a9bd5861a92f1ec,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/verodi.jpg,,,
+train,kaggle,damaged,kaggle:file:0101fd586317cbbc,kaggle:0101fd586317cbbc,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/visions.jpg,,,
+train,kaggle,damaged,kaggle:file:9ebd7c6ba511bec9,kaggle:9ebd7c6ba511bec9,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/waterdamage.jpg,,,
+train,kaggle,damaged,kaggle:file:50a6b51d4cdf64a6,kaggle:50a6b51d4cdf64a6,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/wedding-photo-restoration-11-before.jpg,,,
+train,kaggle,clean,kaggle:file:da45531ebc3138db,kaggle:da45531ebc3138db,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/015ded2737476720ff3dd9bd326e29c3.jpg,,,
+train,kaggle,clean,kaggle:file:b5bbe84b53248e51,kaggle:b5bbe84b53248e51,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/16d9debacf2f56c525d9f38dc7aa0fe0.jpg,,,
+train,kaggle,clean,kaggle:file:1797ba9d88228c24,kaggle:1797ba9d88228c24,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/17-famous-oil-painting.jpg,,,
+train,kaggle,clean,kaggle:file:500b79a45af75356,kaggle:500b79a45af75356,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/1st-art-oil-painting-reproduction.jpg,,,
+train,kaggle,clean,kaggle:file:e93b940cb90368c8,kaggle:e93b940cb90368c8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/27f57f3fe7892b9aaa059adfa97cd928.jpg,,,
+train,kaggle,clean,kaggle:file:cb323c5691d28e33,kaggle:cb323c5691d28e33,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/2a097cb79465dc62db47ff6ae6a20a2a.jpg,,,
+train,kaggle,clean,kaggle:file:88a1e1367478d7db,kaggle:88a1e1367478d7db,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/4-Pretty-Lady-DFG-13-Impressionist.jpg,,,
+train,kaggle,clean,kaggle:file:7051c332f8d46c6b,kaggle:7051c332f8d46c6b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/400px-Lorenzetti_ambeffect2.jpg,,,
+train,kaggle,clean,kaggle:file:5b57264a7954b230,kaggle:5b57264a7954b230,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/5-PD-18-Woman-Impressionist.jpg,,,
+train,kaggle,clean,kaggle:file:157ba1471a22ce31,kaggle:157ba1471a22ce31,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/667747b431cb19fb477990c0358a6754.jpg,,,
+train,kaggle,clean,kaggle:file:ede7d6843bcdb49f,kaggle:ede7d6843bcdb49f,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/7042c0eec1894571808055f6e3469f92.jpg,,,
+train,kaggle,clean,kaggle:file:b7b813082a356500,kaggle:b7b813082a356500,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/72e89072f509d8d27a4e3dfdeb40a5d3.jpg,,,
+train,kaggle,clean,kaggle:file:c30222bd96497b47,kaggle:c30222bd96497b47,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/81EynyZm23L_AC_UF10001000_QL80_.jpg,,,
+train,kaggle,clean,kaggle:file:f6946fa2941b0446,kaggle:f6946fa2941b0446,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/856a8f97ce63acd34bb74ce461d3671e.png,,,
+train,kaggle,clean,kaggle:file:fd33748d7951880f,kaggle:fd33748d7951880f,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/864c9253752bb4a1e86bc26f388f6b8d.jpg,,,
+train,kaggle,clean,kaggle:file:a1d712b27f323576,kaggle:a1d712b27f323576,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/8b754407dbd70f77763bf6461e65b012.jpg,,,
+train,kaggle,clean,kaggle:file:69cc69f99515541b,kaggle:69cc69f99515541b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/912e6776cc2ff3120aee0af8e04d1419.jpg,,,
+train,kaggle,clean,kaggle:file:6b7df3908e5d6cf8,kaggle:6b7df3908e5d6cf8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/916-Oil-Painting-of-19th-century--800x534w.jpg,,,
+train,kaggle,clean,kaggle:file:1d40d15a8be84e04,kaggle:1d40d15a8be84e04,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/A1Ydmwy3LML_AC_UF10001000_QL80_.jpg,,,
+train,kaggle,clean,kaggle:file:a3678e0d6a5459ca,kaggle:a3678e0d6a5459ca,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Alexander-Averin-wwwtuttartpitturasculturapoesiamusica-8.jpg,,,
+train,kaggle,clean,kaggle:file:72ee169d18664854,kaggle:72ee169d18664854,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Artemisia_Gentileschi_-_St_Catherine_of_Alexandria_-_WGA8560.jpg,,,
+train,kaggle,clean,kaggle:file:03eb955e26ef11d9,kaggle:03eb955e26ef11d9,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Classical-Greek-Art-and-Artists.jpg,,,
+train,kaggle,clean,kaggle:file:7dc04e7e9639f78a,kaggle:7dc04e7e9639f78a,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Grant_Wood_-_American_Gothic-1-e1611768598921.jpg,,,
+train,kaggle,clean,kaggle:file:f61aa42053593afd,kaggle:f61aa42053593afd,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Greek_Attic_red_figure_Kalpis.jpg,,,
+train,kaggle,clean,kaggle:file:f0fd3a264d514854,kaggle:f0fd3a264d514854,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Las-meninas-oil-canvas-Diego-Velazquez-Prado-1656.jpg,,,
+train,kaggle,clean,kaggle:file:b7f5853b4aba4c76,kaggle:b7f5853b4aba4c76,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Master-Of-Alkmaar-Scenes-from-the-Life-of-Joachim-and-Anna.jpg,,,
+train,kaggle,clean,kaggle:file:c93ca08d14d5a99e,kaggle:c93ca08d14d5a99e,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Medieval-Paintings.jpg,,,
+train,kaggle,clean,kaggle:file:0f88c21725562ada,kaggle:0f88c21725562ada,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Michael-Malm-A-New-Beginning.jpg,,,
+train,kaggle,clean,kaggle:file:8944eecd11a0cfc9,kaggle:8944eecd11a0cfc9,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Michael-TAYLOR-by-Catherine-La-Rose16.jpg,,,
+train,kaggle,clean,kaggle:file:774fdd8e9b43eb72,kaggle:774fdd8e9b43eb72,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Mona-Lisa-e1611694828532.jpg,,,
+train,kaggle,clean,kaggle:file:aa2f3b76744ac8d2,kaggle:aa2f3b76744ac8d2,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Portrait-Couple-oil-canvas-Isaac-Rebecca-Rembrandt.jpg,,,
+train,kaggle,clean,kaggle:file:4b163f3d0af20561,kaggle:4b163f3d0af20561,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Screenshot_2022-09-20_at_09.51.31.webp,,,
+train,kaggle,clean,kaggle:file:5a8aa6699f75f273,kaggle:5a8aa6699f75f273,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Whistlers-Mother-by-James-Abbott-McNeill-Whistler-1.jpg,,,
+train,kaggle,clean,kaggle:file:22fa314663ad00b6,kaggle:22fa314663ad00b6,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/b0a67a8b4e84d821768428cebdc987d1.jpg,,,
+train,kaggle,clean,kaggle:file:f45e9a1d607f58a7,kaggle:f45e9a1d607f58a7,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/base_24641855.jpg,,,
+train,kaggle,clean,kaggle:file:05d38a2845377f9e,kaggle:05d38a2845377f9e,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/d78fba800d6ea628e4538efb4174f587.jpg,,,
+train,kaggle,clean,kaggle:file:601cbe09b2aac9f6,kaggle:601cbe09b2aac9f6,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/ec6a431b132eddce5cac239b42fbd15a.jpg,,,
+train,kaggle,clean,kaggle:file:061563a94ed99177,kaggle:061563a94ed99177,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/f03cdfa1b0847079a56f9e8667ce206b.jpg,,,
+train,kaggle,clean,kaggle:file:cf73e2fa0e56eecc,kaggle:cf73e2fa0e56eecc,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/f17cc1a76b183d13680ca593794d9b2b.jpg,,,
+train,kaggle,clean,kaggle:file:7f763a3311197481,kaggle:7f763a3311197481,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/f4cd800ed9e681b7cd4cad918425ef1a.jpg,,,
+train,kaggle,clean,kaggle:file:6fde2f53e865eb94,kaggle:6fde2f53e865eb94,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/fece67920ca192298c1c448bfdd6feb3.jpg,,,
+train,kaggle,clean,kaggle:file:4e237e8927399da1,kaggle:4e237e8927399da1,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/gettyimages-464437305.jpg,,,
+train,kaggle,clean,kaggle:file:30ef7b5e7298d7b9,kaggle:30ef7b5e7298d7b9,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/glaneuse.jpg,,,
+train,kaggle,clean,kaggle:file:90e9bf1b2709a09f,kaggle:90e9bf1b2709a09f,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/historic-oil-paintings-500x500.jpg,,,
+train,kaggle,clean,kaggle:file:1ea68c272eae0660,kaggle:1ea68c272eae0660,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images.jpg,,,
+train,kaggle,clean,kaggle:file:8673ebde0fbc7990,kaggle:8673ebde0fbc7990,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images10.jpg,,,
+train,kaggle,clean,kaggle:file:1c7e3779b36dc405,kaggle:1c7e3779b36dc405,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images2.jpg,,,
+train,kaggle,clean,kaggle:file:2369626ee3da6930,kaggle:2369626ee3da6930,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images21.jpg,,,
+train,kaggle,clean,kaggle:file:b2353ac4be90e0d7,kaggle:b2353ac4be90e0d7,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images22.jpg,,,
+train,kaggle,clean,kaggle:file:06dedc327d59a67a,kaggle:06dedc327d59a67a,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images23.jpg,,,
+train,kaggle,clean,kaggle:file:f0ac16986e37c30d,kaggle:f0ac16986e37c30d,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images25.jpg,,,
+train,kaggle,clean,kaggle:file:5ff77e18dabd00ba,kaggle:5ff77e18dabd00ba,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images26.jpg,,,
+train,kaggle,clean,kaggle:file:3364007a826923e7,kaggle:3364007a826923e7,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images27.jpg,,,
+train,kaggle,clean,kaggle:file:908df684ad9a092d,kaggle:908df684ad9a092d,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images28.jpg,,,
+train,kaggle,clean,kaggle:file:94d1a341934563fb,kaggle:94d1a341934563fb,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images30.jpg,,,
+train,kaggle,clean,kaggle:file:3330f6de4fec5599,kaggle:3330f6de4fec5599,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images32.jpg,,,
+train,kaggle,clean,kaggle:file:9151eabc8687c863,kaggle:9151eabc8687c863,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images4.jpg,,,
+train,kaggle,clean,kaggle:file:31be39f5ba5daf0a,kaggle:31be39f5ba5daf0a,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images5.jpg,,,
+train,kaggle,clean,kaggle:file:3b93e9dd7e85986b,kaggle:3b93e9dd7e85986b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images6.jpg,,,
+train,kaggle,clean,kaggle:file:e8bebef47d0c3047,kaggle:e8bebef47d0c3047,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images8.jpg,,,
+train,kaggle,clean,kaggle:file:0e5094d4e2a9444b,kaggle:0e5094d4e2a9444b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/jan4.jpg,,,
+train,kaggle,clean,kaggle:file:39d83ba4e4b74f95,kaggle:39d83ba4e4b74f95,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/lady-of-the-lake-steve-henderson.jpg,,,
+train,kaggle,clean,kaggle:file:7a32d335013553c5,kaggle:7a32d335013553c5,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/lionesses-and-fashionables-1887-786ebd-640.jpg,,,
+train,kaggle,clean,kaggle:file:575df4cdbc98b2b9,kaggle:575df4cdbc98b2b9,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/main-image.jpg,,,
+train,kaggle,clean,kaggle:file:e88194206324f458,kaggle:e88194206324f458,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/main-qimg-3e6138b1185770e7d02eddc7a00e5391-lq.jpg,,,
+train,kaggle,clean,kaggle:file:73e49be881cf2298,kaggle:73e49be881cf2298,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/main-qimg-6d95506648f53a0617bc77114a09f036.jpg,,,
+train,kaggle,clean,kaggle:file:a752b5e28ae0ea79,kaggle:a752b5e28ae0ea79,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/modern-art-oil-painting-500x500.jpg,,,
+train,kaggle,clean,kaggle:file:2797712314b55d7c,kaggle:2797712314b55d7c,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/napoleon-crossing-the-alps-2.jpg,,,
+train,kaggle,clean,kaggle:file:d7b3794866f22f53,kaggle:d7b3794866f22f53,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/pasted-image-0.png,,,
+train,kaggle,clean,kaggle:file:50327cc3565589c9,kaggle:b5d0afbb374d7a09,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/s-l1600.jpg,,,
+train,kaggle,clean,kaggle:file:50327cc3565589c9,kaggle:50327cc3565589c9,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/s-l16001.jpg,,,
+train,kaggle,clean,kaggle:file:ec23f9a828292f86,kaggle:ec23f9a828292f86,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/s-l400.jpg,,,
+train,kaggle,clean,kaggle:file:fe188d5c978a70e4,kaggle:fe188d5c978a70e4,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/sm_b5df15ebabf5-revolt-of-cairo.jpg,,,
+train,kaggle,clean,kaggle:file:ef5a984e310a63d8,kaggle:ef5a984e310a63d8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/tiziano_vecellio_wikicommons_paintphotographs-1667739528.jpg,,,
+train,nga,clean,nga:104729,nga:104729,images/nga_104729.jpg,,Andries Stilte as a Standard Bearer,Johannes Cornelisz Verspronck
+train,nga,clean,nga:1097,nga:1097,images/nga_1097.jpg,,Leslie Pease Barnum,Frank Duveneck
+train,nga,clean,nga:109732,nga:109732,images/nga_109732.jpg,,Winter in the Country,George Henry Durrie
+train,nga,clean,nga:109784,nga:109784,images/nga_109784.jpg,,View of the Mill and Bridge on the Noordwest Buitensingel in The Hague,Jacob Maris
+train,nga,clean,nga:110114,nga:110114,images/nga_110114.jpg,,The Quarry of Monsieur Pascal near Nanterre,Jean-Charles Cazin
+train,nga,clean,nga:110279,nga:110279,images/nga_110279.jpg,,Still Life with Oranges and Goblet of Wine,John Frederick Peto
+train,nga,clean,nga:111194,nga:111194,images/nga_111194.jpg,,The Shipwreck,Claude-Joseph Vernet
+train,nga,clean,nga:1117,nga:1117,images/nga_1117.jpg,,Edward Stow,Gilbert Stuart
+train,nga,clean,nga:1172,nga:1172,images/nga_1172.jpg,,The Bedroom,Pieter de Hooch
+train,nga,clean,nga:1176,nga:1176,images/nga_1176.jpg,,Mrs. Robert Blencowe,Sir Thomas Lawrence
+train,nga,clean,nga:121096,nga:121096,images/nga_121096.jpg,,Weasels at Play,Franz Marc
+train,nga,clean,nga:121104,nga:121104,images/nga_121104.jpg,,White Beeches in Fall,Christian Rohlfs
+train,nga,clean,nga:12135,nga:12135,images/nga_12135.jpg,,Madonna and Child with Saints,Follower of Giovanni Bellini
+train,nga,clean,nga:12139,nga:12139,images/nga_12139.jpg,,"Francesco II Gonzaga, Fourth Marquis of Mantua",Baldassare d'Este
+train,nga,clean,nga:1217,nga:1217,images/nga_1217.jpg,,Lady Arabella Ward,George Romney
+train,nga,clean,nga:134485,nga:134485,images/nga_134485.jpg,,Forty-two Kids,George Bellows
+train,nga,clean,nga:136017,nga:136017,images/nga_136017.jpg,,Still Life with Grapes and a Carnation,Henri Fantin-Latour
+train,nga,clean,nga:140910,nga:140910,images/nga_140910.jpg,,Gathering Lilies,Eastman Johnson
+train,nga,clean,nga:162261,nga:162261,images/nga_162261.jpg,,View of Medinet El-Fayoum,Jean-Léon Gérôme
+train,nga,clean,nga:164946,nga:164946,images/nga_164946.jpg,,Spray of Flowers and Ferns,Titian Ramsay Peale
+train,nga,clean,nga:164954,nga:164954,images/nga_164954.jpg,,"In the Park, Paris",Maurice Prendergast
+train,nga,clean,nga:165300,nga:165300,images/nga_165300.jpg,,The Dance Class,Edgar Degas
+train,nga,clean,nga:166430,nga:166430,images/nga_166430.jpg,,Cottage Scenery,George Caleb Bingham
+train,nga,clean,nga:166432,nga:166432,images/nga_166432.jpg,,A Pastoral Visit,Richard Norris Brooke
+train,nga,clean,nga:166433,nga:166433,images/nga_166433.jpg,,The Longshoremen's Noon,John George Brown
+train,nga,clean,nga:166446,nga:166446,images/nga_166446.jpg,,Singing a Pathetic Song,Thomas Eakins
+train,nga,clean,nga:177670,nga:177670,images/nga_177670.jpg,,Mercy's Dream,Daniel Huntington
+train,nga,clean,nga:177779,nga:177779,images/nga_177779.jpg,,"Tourn Mountain, Head Quarters of Washington, Rockland Co., New York",Jasper Francis Cropsey
+train,nga,clean,nga:177912,nga:177912,images/nga_177912.jpg,,The Crowning at Rheims of the Dauphin (Joan of Arc series: V),Louis Maurice Boutet de Monvel
+train,nga,clean,nga:178141,nga:178141,images/nga_178141.jpg,,Washington before Yorktown,Rembrandt Peale
+train,nga,clean,nga:195077,nga:195077,images/nga_195077.jpg,,View on the Hudson in Autumn,Thomas Doughty
+train,nga,clean,nga:195109,nga:195109,images/nga_195109.jpg,,The Café Singer,Romà Ribera Cirera
+train,nga,clean,nga:195123,nga:195123,images/nga_195123.jpg,,The Truants,Eastman Johnson
+train,nga,clean,nga:195134,nga:195134,images/nga_195134.jpg,,Arab Encampment,Eugène Fromentin
+train,nga,clean,nga:195502,nga:195502,images/nga_195502.jpg,,Fruit,Harriet Cany Peale
+train,nga,clean,nga:195681,nga:195681,images/nga_195681.jpg,,Life on the East Side,Jerome Myers
+train,nga,clean,nga:203,nga:203,images/nga_203.jpg,,Cupids Disarming Sleeping Nymphs,Giuseppe Maria Crespi
+train,nga,clean,nga:212,nga:212,images/nga_212.jpg,,A Miracle of Saint Francis of Paola,Sebastiano Ricci
+train,nga,clean,nga:214134,nga:214134,images/nga_214134.jpg,,Vase of Morning Glories,Hannah Brown Skeele
+train,nga,clean,nga:225441,nga:225441,images/nga_225441.jpg,,Moses ter Borch Holding a Kolf Stick,Attributed to Gesina ter Borch and Gerard ter Borch the Younger
+train,nga,clean,nga:231681,nga:231681,images/nga_231681.jpg,,Low Tide at Scheveningen,Eugène Boudin
+train,nga,clean,nga:231682,nga:231682,images/nga_231682.jpg,,"Low Tide, Sailboats Run Aground",Eugène Boudin
+train,nga,clean,nga:231772,nga:231772,images/nga_231772.jpg,,The Artist as Lover,Ary de Vois
+train,nga,clean,nga:249,nga:249,images/nga_249.jpg,,A Girl with a Flower in Her Hair,Pietro Rotari
+train,nga,clean,nga:267,nga:267,images/nga_267.jpg,,The Annunciation to the Shepherds,Jacopo Bassano
+train,nga,clean,nga:272,nga:272,images/nga_272.jpg,,The Baptism of Christ,Giovanni Baronzio
+train,nga,clean,nga:297,nga:297,images/nga_297.jpg,,Allegory of Virtue and Vice,Lorenzo Lotto
+train,nga,clean,nga:30241,nga:30241,images/nga_30241.jpg,,Amos Lawrence,Chester Harding
+train,nga,clean,nga:3159,nga:3159,images/nga_3159.jpg,,"William Henry Cavendish Bentinck, 3rd Duke of Portland",Matthew Pratt
+train,nga,clean,nga:32579,nga:32579,images/nga_32579.jpg,,Soap Bubbles,Charles Amédée Philippe Van Loo
+train,nga,clean,nga:32697,nga:32697,images/nga_32697.jpg,,Fête Champêtre,Jean-Baptiste Joseph Pater
+train,nga,clean,nga:33753,nga:33753,images/nga_33753.jpg,,Hans Roth [obverse],Bernhard Strigel
+train,nga,clean,nga:33756,nga:33756,images/nga_33756.jpg,,Margarethe Vöhlin [reverse],Bernhard Strigel
+train,nga,clean,nga:34049,nga:34049,images/nga_34049.jpg,,Portrait of a Young Lady,Unknown 19th Century
+train,nga,clean,nga:34129,nga:34129,images/nga_34129.jpg,,The Reverend John Albert Ryan,John Neagle
+train,nga,clean,nga:34149,nga:34149,images/nga_34149.jpg,,"Elizabeth, Countess of Effingham",Benjamin West
+train,nga,clean,nga:34156,nga:34156,images/nga_34156.jpg,,Thomas Alston,Thomas Sully
+train,nga,clean,nga:364,nga:364,images/nga_364.jpg,,The Annunciation and Expulsion from Paradise,Giovanni di Paolo
+train,nga,clean,nga:37005,nga:37005,images/nga_37005.jpg,,Young Woman in White,Robert Henri
+train,nga,clean,nga:38935,nga:38935,images/nga_38935.jpg,,Thomas Paine,John Wesley Jarvis
+train,nga,clean,nga:39771,nga:39771,images/nga_39771.jpg,,Yellow Warbler,"Joseph Bartholomew Kidd, after John James Audubon"
+train,nga,clean,nga:41577,nga:41577,images/nga_41577.jpg,,Ellen Peabody Endicott (Mrs. William Crowninshield Endicott),John Singer Sargent
+train,nga,clean,nga:41601,nga:41601,images/nga_41601.jpg,,The Martyrdom of Saint Catherine,Antwerp 16th Century (Possibly Matthys Cock)
+train,nga,clean,nga:41638,nga:41638,images/nga_41638.jpg,,Cardinal Pietro Bembo,Titian
+train,nga,clean,nga:41643,nga:41643,images/nga_41643.jpg,,The Rule of Mars [right panel],Workshop of Albrecht Altdorfer
+train,nga,clean,nga:41668,nga:41668,images/nga_41668.jpg,,The Crucifixion,Benvenuto di Giovanni
+train,nga,clean,nga:41682,nga:41682,images/nga_41682.jpg,,The Infant Savior,Andrea Mantegna
+train,nga,clean,nga:41703,nga:41703,images/nga_41703.jpg,,Saint Jerome with Saint Paula and Saint Eustochium,Francisco de Zurbarán and Workshop
+train,nga,clean,nga:42425,nga:42425,images/nga_42425.jpg,,Portrait of a Man (Possibly Peter Vogelsang Sr.),American 19th Century
+train,nga,clean,nga:42453,nga:42453,images/nga_42453.jpg,,Possibly William Sheldon,Asahel Powers
+train,nga,clean,nga:42460,nga:42460,images/nga_42460.jpg,,Charles Adams Wheeler,The Beardsley Limner
+train,nga,clean,nga:42498,nga:42498,images/nga_42498.jpg,,The Trotter,Charles S. Humphreys
+train,nga,clean,nga:42851,nga:42851,images/nga_42851.jpg,,Violet,George Fuller
+train,nga,clean,nga:43432,nga:43432,images/nga_43432.jpg,,The Barnyard,Amzi Emmons Zeliff
+train,nga,clean,nga:43451,nga:43451,images/nga_43451.jpg,,Wife of Man with Vial,Erastus Salisbury Field
+train,nga,clean,nga:43640,nga:43640,images/nga_43640.jpg,,"Washington, the Mason",American 19th Century
+train,nga,clean,nga:44,nga:44,images/nga_44.jpg,,Portrait of a Lady,Bernardino Luini
+train,nga,clean,nga:447,nga:447,images/nga_447.jpg,,Madonna and Child with the Infant Saint John,Attributed to Fernando Yáñez de la Almedina
+train,nga,clean,nga:45864,nga:45864,images/nga_45864.jpg,,Twenty-two Houses and a Church,American 19th Century
+train,nga,clean,nga:45956,nga:45956,images/nga_45956.jpg,,Mary and Francis Wilcox,Joseph Whiting Stock
+train,nga,clean,nga:46005,nga:46005,images/nga_46005.jpg,,Country House in a Park,Jacob van Ruisdael
+train,nga,clean,nga:46007,nga:46007,images/nga_46007.jpg,,George Washington,Edward Savage
+train,nga,clean,nga:46034,nga:46034,images/nga_46034.jpg,,The Music Lesson,Studio of Gerard ter Borch the Younger
+train,nga,clean,nga:46049,nga:46049,images/nga_46049.jpg,,The Adoration of the Christ Child,Workshop of Bicci di Lorenzo
+train,nga,clean,nga:46078,nga:46078,images/nga_46078.jpg,,The Italian Comedians (copy),after Antoine Watteau
+train,nga,clean,nga:46100,nga:46100,images/nga_46100.jpg,,Saint Sebastian,Amico Aspertini
+train,nga,clean,nga:46102,nga:46102,images/nga_46102.jpg,,Madonna and Child Enthroned with Saint Peter and Saint Paul,Domenico di Bartolo
+train,nga,clean,nga:46107,nga:46107,images/nga_46107.jpg,,Madonna and Child,Vittore Carpaccio
+train,nga,clean,nga:46113,nga:46113,images/nga_46113.jpg,,Madame David,Jacques-Louis David
+train,nga,clean,nga:46118,nga:46118,images/nga_46118.jpg,,The Small Crucifixion,Matthias Grünewald
+train,nga,clean,nga:46126,nga:46126,images/nga_46126.jpg,,The Card Players,after Lucas van Leyden
+train,nga,clean,nga:46127,nga:46127,images/nga_46127.jpg,,The Presentation in the Temple,"Master of the Prado ""Adoration of the Magi"""
+train,nga,clean,nga:46135,nga:46135,images/nga_46135.jpg,,The Rest on the Flight into Egypt,Maerten van Heemskerck
+train,nga,clean,nga:46142,nga:46142,images/nga_46142.jpg,,The Conversion of Saint Paul,Jacopo Tintoretto
+train,nga,clean,nga:46144,nga:46144,images/nga_46144.jpg,,Doge Andrea Gritti,Titian
+train,nga,clean,nga:46156,nga:46156,images/nga_46156.jpg,,Allegorical Portrait of Dante,Florentine 16th Century
+train,nga,clean,nga:46303,nga:46303,images/nga_46303.jpg,,Young Girl Reading,Jean Honoré Fragonard
+train,nga,clean,nga:46434,nga:46434,images/nga_46434.jpg,,The Lute Player,Orazio Gentileschi
+train,nga,clean,nga:46519,nga:46519,images/nga_46519.jpg,,Café Singer,Amedeo Modigliani
+train,nga,clean,nga:46529,nga:46529,images/nga_46529.jpg,,The Bather,Camille Pissarro
+train,nga,clean,nga:46534,nga:46534,images/nga_46534.jpg,,Marie Murer,Auguste Renoir
+train,nga,clean,nga:46596,nga:46596,images/nga_46596.jpg,,Madame Camus,Edgar Degas
+train,nga,clean,nga:46678,nga:46678,images/nga_46678.jpg,,Evocation of Roussel,Odilon Redon
+train,nga,clean,nga:486,nga:486,images/nga_486.jpg,,Scenes from a Legend,Giovanni Larciani (Master of the Kress Landscapes)
+train,nga,clean,nga:50217,nga:50217,images/nga_50217.jpg,,Eleanora O'Donnell Iselin (Mrs. Adrian Iselin),John Singer Sargent
+train,nga,clean,nga:50246,nga:50246,images/nga_50246.jpg,,Marina delle Torri,after Salvator Rosa
+train,nga,clean,nga:50257,nga:50257,images/nga_50257.jpg,,Winter Harmony,John Henry Twachtman
+train,nga,clean,nga:50259,nga:50259,images/nga_50259.jpg,,Mrs. Samuel Chandler,Winthrop Chandler
+train,nga,clean,nga:50280,nga:50280,images/nga_50280.jpg,,The Assumption of the Virgin,Michel Sittow
+train,nga,clean,nga:50326,nga:50326,images/nga_50326.jpg,,Bivouac of a Sioux War Party at Sunrise,George Catlin
+train,nga,clean,nga:50340,nga:50340,images/nga_50340.jpg,,Assinneboine Warrior and His Family,George Catlin
+train,nga,clean,nga:50346,nga:50346,images/nga_50346.jpg,,Cheyenne Village,George Catlin
+train,nga,clean,nga:50348,nga:50348,images/nga_50348.jpg,,Facsimile of a Cheyenne Robe,George Catlin
+train,nga,clean,nga:50369,nga:50369,images/nga_50369.jpg,,A Pawnee Chief with Two Warriors,George Catlin
+train,nga,clean,nga:50380,nga:50380,images/nga_50380.jpg,,Mandan War Chief with His Favorite Wife,George Catlin
+train,nga,clean,nga:50408,nga:50408,images/nga_50408.jpg,,Two Ottoe Chiefs and a Woman,George Catlin
+train,nga,clean,nga:50414,nga:50414,images/nga_50414.jpg,,Puncah Chief Surrounded by His Family,George Catlin
+train,nga,clean,nga:50488,nga:50488,images/nga_50488.jpg,,Bulls Fighting,George Catlin
+train,nga,clean,nga:50519,nga:50519,images/nga_50519.jpg,,Caddoe Indians Gathering Wild Strawberries,George Catlin
+train,nga,clean,nga:50526,nga:50526,images/nga_50526.jpg,,Grizzly Bears Attacking Buffalo,George Catlin
+train,nga,clean,nga:50597,nga:50597,images/nga_50597.jpg,,Indian Camp in the Forest,George Catlin
+train,nga,clean,nga:50600,nga:50600,images/nga_50600.jpg,,"Ignis Fatuus, Rio Uruguay",George Catlin
+train,nga,clean,nga:50623,nga:50623,images/nga_50623.jpg,,War Dance of the Apachees,George Catlin
+train,nga,clean,nga:50626,nga:50626,images/nga_50626.jpg,,Portage Around the Falls of Niagara at Table Rock,George Catlin
+train,nga,clean,nga:50627,nga:50627,images/nga_50627.jpg,,"La Salle Driving the First Bolt for the Griffin.  January 26, 1679",George Catlin
+train,nga,clean,nga:50644,nga:50644,images/nga_50644.jpg,,"La Salle Claiming Louisiana for France.  April 9, 1682",George Catlin
+train,nga,clean,nga:50647,nga:50647,images/nga_50647.jpg,,Expedition Encamped on a Texas Prairie.  April 1686,George Catlin
+train,nga,clean,nga:50822,nga:50822,images/nga_50822.jpg,,A City of Fantasy,American 19th Century
+train,nga,clean,nga:52158,nga:52158,images/nga_52158.jpg,,The Beach,Eugène Boudin
+train,nga,clean,nga:52194,nga:52194,images/nga_52194.jpg,,Girl in a Boat with Geese,Berthe Morisot
+train,nga,clean,nga:52197,nga:52197,images/nga_52197.jpg,,Hampton Court Green,Camille Pissarro
+train,nga,clean,nga:52216,nga:52216,images/nga_52216.jpg,,Landscape at Vétheuil,Auguste Renoir
+train,nga,clean,nga:52237,nga:52237,images/nga_52237.jpg,,Woman in Black,Edouard Vuillard
+train,nga,clean,nga:52239,nga:52239,images/nga_52239.jpg,,The Yellow Curtain,Edouard Vuillard
+train,nga,clean,nga:52246,nga:52246,images/nga_52246.jpg,,Hunting Scene with a Pond,American 18th Century
+train,nga,clean,nga:52260,nga:52260,images/nga_52260.jpg,,Roses in a Vase,French 19th Century
+train,nga,clean,nga:52445,nga:52445,images/nga_52445.jpg,,Bizarre,Allen Tucker
+train,nga,clean,nga:52457,nga:52457,images/nga_52457.jpg,,"Deborah Kip, Wife of Sir Balthasar Gerbier, and Her Children",Sir Peter Paul Rubens (and possibly Jacob Jordaens)
+train,nga,clean,nga:52624,nga:52624,images/nga_52624.jpg,,The Seine,Henry Ossawa Tanner
+train,nga,clean,nga:52949,nga:52949,images/nga_52949.jpg,,Biel Le Doyt,Erastus Salisbury Field
+train,nga,clean,nga:53125,nga:53125,images/nga_53125.jpg,,"Boats on a Beach, Etretat",Gustave Courbet
+train,nga,clean,nga:53141,nga:53141,images/nga_53141.jpg,,Peasants Celebrating Twelfth Night,David Teniers the Younger
+train,nga,clean,nga:53376,nga:53376,images/nga_53376.jpg,,Saint Matthew and the Angel,Simone Cantarini
+train,nga,clean,nga:55,nga:55,images/nga_55.jpg,,Susanna Fourment and Her Daughter,Sir Anthony van Dyck
+train,nga,clean,nga:56,nga:56,images/nga_56.jpg,,Marchesa Balbi,Sir Anthony van Dyck
+train,nga,clean,nga:56148,nga:56148,images/nga_56148.jpg,,Saint Anne with the Virgin and the Christ Child,Master of Frankfurt
+train,nga,clean,nga:565,nga:565,images/nga_565.jpg,,George Washington (Vaughan-Sinclair portrait),Gilbert Stuart
+train,nga,clean,nga:56702,nga:56702,images/nga_56702.jpg,,Lady with a Lute,Thomas Wilmer Dewing
+train,nga,clean,nga:56729,nga:56729,images/nga_56729.jpg,,"Man Named Hubbard Reading ""Boston Atlas""",American 19th Century
+train,nga,clean,nga:56737,nga:56737,images/nga_56737.jpg,,Little Girl Holding Apple,Sturtevant J. Hamblin
+train,nga,clean,nga:568,nga:568,images/nga_568.jpg,,John Randolph,Gilbert Stuart
+train,nga,clean,nga:569,nga:569,images/nga_569.jpg,,Colonel Guy Johnson and Karonghyontye (Captain David Hill),Benjamin West
+train,nga,clean,nga:59885,nga:59885,images/nga_59885.jpg,,Young Lady with a Fan,The Gansevoort Limner (Possibly Pieter Vanderlyn)
+train,nga,clean,nga:59886,nga:59886,images/nga_59886.jpg,,"Bucks County Farm Outside Doylestown, Pennsylvania",American 19th Century
+train,nga,clean,nga:59899,nga:59899,images/nga_59899.jpg,,Mrs. John Lothrop,John Durand
+train,nga,clean,nga:59913,nga:59913,images/nga_59913.jpg,,Basket of Fruit with Parrot,A.M. Randall
+train,nga,clean,nga:60,nga:60,images/nga_60.jpg,,Girl with the Red Hat,Johannes Vermeer
+train,nga,clean,nga:61365,nga:61365,images/nga_61365.jpg,,Washerwoman near Trouville,Eugène Boudin
+train,nga,clean,nga:65827,nga:65827,images/nga_65827.jpg,,Still Life with Ham,Gerret Willemsz Heda
+train,nga,clean,nga:66413,nga:66413,images/nga_66413.jpg,,"Study for ""The Dancing Lesson"": The Boy",Thomas Eakins
+train,nga,clean,nga:66431,nga:66431,images/nga_66431.jpg,,Salem Cove,Maurice Prendergast
+train,nga,clean,nga:71369,nga:71369,images/nga_71369.jpg,,Moonlit Landscape with Bridge,Aert van der Neer
+train,nga,clean,nga:72164,nga:72164,images/nga_72164.jpg,,Rear Admiral George W. Melville,Thomas Eakins
+train,nga,clean,nga:75206,nga:75206,images/nga_75206.jpg,,The Jolly Flatboatmen,George Caleb Bingham
+train,nga,clean,nga:82649,nga:82649,images/nga_82649.jpg,,Italian Coast Scene with Ruined Tower,Thomas Cole
+train,nga,clean,nga:92999,nga:92999,images/nga_92999.jpg,,Landscape of the Ile-de-France,Edouard Vuillard
+train,nga,clean,nga:93667,nga:93667,images/nga_93667.jpg,,Yarmouth Jetty,John Constable
+train,nga,clean,nga:96655,nga:96655,images/nga_96655.jpg,,Still Life with Flowers and Fruit,Jan van Huysum
+train,nga,clean,nga:97,nga:97,images/nga_97.jpg,,The House of Cards,Jean Siméon Chardin
+train,nga,clean,nga:97063,nga:97063,images/nga_97063.jpg,,Marie Buloz Pailleron (Madame Édouard Pailleron),John Singer Sargent
+train,nga,clean,nga:992,nga:992,images/nga_992.jpg,,Baron Graham,John Singleton Copley
+train,wikiart,clean,wikiart:wikiart_00000000,wikiart:wikiart_00000000,images/wikiart_00000000.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000002,wikiart:wikiart_00000002,images/wikiart_00000002.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000004,wikiart:wikiart_00000004,images/wikiart_00000004.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000005,wikiart:wikiart_00000005,images/wikiart_00000005.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000006,wikiart:wikiart_00000006,images/wikiart_00000006.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000007,wikiart:wikiart_00000007,images/wikiart_00000007.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000008,wikiart:wikiart_00000008,images/wikiart_00000008.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000009,wikiart:wikiart_00000009,images/wikiart_00000009.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000010,wikiart:wikiart_00000010,images/wikiart_00000010.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000012,wikiart:wikiart_00000012,images/wikiart_00000012.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000013,wikiart:wikiart_00000013,images/wikiart_00000013.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000014,wikiart:wikiart_00000014,images/wikiart_00000014.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000015,wikiart:wikiart_00000015,images/wikiart_00000015.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000018,wikiart:wikiart_00000018,images/wikiart_00000018.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000020,wikiart:wikiart_00000020,images/wikiart_00000020.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000021,wikiart:wikiart_00000021,images/wikiart_00000021.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000022,wikiart:wikiart_00000022,images/wikiart_00000022.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000024,wikiart:wikiart_00000024,images/wikiart_00000024.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000025,wikiart:wikiart_00000025,images/wikiart_00000025.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000026,wikiart:wikiart_00000026,images/wikiart_00000026.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000027,wikiart:wikiart_00000027,images/wikiart_00000027.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000028,wikiart:wikiart_00000028,images/wikiart_00000028.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000029,wikiart:wikiart_00000029,images/wikiart_00000029.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000030,wikiart:wikiart_00000030,images/wikiart_00000030.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000031,wikiart:wikiart_00000031,images/wikiart_00000031.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000032,wikiart:wikiart_00000032,images/wikiart_00000032.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000033,wikiart:wikiart_00000033,images/wikiart_00000033.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000035,wikiart:wikiart_00000035,images/wikiart_00000035.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000036,wikiart:wikiart_00000036,images/wikiart_00000036.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000037,wikiart:wikiart_00000037,images/wikiart_00000037.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000038,wikiart:wikiart_00000038,images/wikiart_00000038.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000039,wikiart:wikiart_00000039,images/wikiart_00000039.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000042,wikiart:wikiart_00000042,images/wikiart_00000042.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000043,wikiart:wikiart_00000043,images/wikiart_00000043.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000044,wikiart:wikiart_00000044,images/wikiart_00000044.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000045,wikiart:wikiart_00000045,images/wikiart_00000045.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000046,wikiart:wikiart_00000046,images/wikiart_00000046.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000047,wikiart:wikiart_00000047,images/wikiart_00000047.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000048,wikiart:wikiart_00000048,images/wikiart_00000048.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000049,wikiart:wikiart_00000049,images/wikiart_00000049.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000050,wikiart:wikiart_00000050,images/wikiart_00000050.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000055,wikiart:wikiart_00000055,images/wikiart_00000055.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000056,wikiart:wikiart_00000056,images/wikiart_00000056.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000058,wikiart:wikiart_00000058,images/wikiart_00000058.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000059,wikiart:wikiart_00000059,images/wikiart_00000059.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000060,wikiart:wikiart_00000060,images/wikiart_00000060.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000061,wikiart:wikiart_00000061,images/wikiart_00000061.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000062,wikiart:wikiart_00000062,images/wikiart_00000062.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000063,wikiart:wikiart_00000063,images/wikiart_00000063.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000065,wikiart:wikiart_00000065,images/wikiart_00000065.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000066,wikiart:wikiart_00000066,images/wikiart_00000066.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000067,wikiart:wikiart_00000067,images/wikiart_00000067.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000068,wikiart:wikiart_00000068,images/wikiart_00000068.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000069,wikiart:wikiart_00000069,images/wikiart_00000069.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000070,wikiart:wikiart_00000070,images/wikiart_00000070.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000071,wikiart:wikiart_00000071,images/wikiart_00000071.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000072,wikiart:wikiart_00000072,images/wikiart_00000072.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000073,wikiart:wikiart_00000073,images/wikiart_00000073.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000074,wikiart:wikiart_00000074,images/wikiart_00000074.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000076,wikiart:wikiart_00000076,images/wikiart_00000076.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000077,wikiart:wikiart_00000077,images/wikiart_00000077.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000078,wikiart:wikiart_00000078,images/wikiart_00000078.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000079,wikiart:wikiart_00000079,images/wikiart_00000079.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000080,wikiart:wikiart_00000080,images/wikiart_00000080.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000081,wikiart:wikiart_00000081,images/wikiart_00000081.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000082,wikiart:wikiart_00000082,images/wikiart_00000082.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000083,wikiart:wikiart_00000083,images/wikiart_00000083.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000084,wikiart:wikiart_00000084,images/wikiart_00000084.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000085,wikiart:wikiart_00000085,images/wikiart_00000085.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000087,wikiart:wikiart_00000087,images/wikiart_00000087.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000088,wikiart:wikiart_00000088,images/wikiart_00000088.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000089,wikiart:wikiart_00000089,images/wikiart_00000089.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000090,wikiart:wikiart_00000090,images/wikiart_00000090.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000091,wikiart:wikiart_00000091,images/wikiart_00000091.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000092,wikiart:wikiart_00000092,images/wikiart_00000092.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000094,wikiart:wikiart_00000094,images/wikiart_00000094.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000095,wikiart:wikiart_00000095,images/wikiart_00000095.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000096,wikiart:wikiart_00000096,images/wikiart_00000096.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000098,wikiart:wikiart_00000098,images/wikiart_00000098.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000099,wikiart:wikiart_00000099,images/wikiart_00000099.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000101,wikiart:wikiart_00000101,images/wikiart_00000101.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000102,wikiart:wikiart_00000102,images/wikiart_00000102.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000103,wikiart:wikiart_00000103,images/wikiart_00000103.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000104,wikiart:wikiart_00000104,images/wikiart_00000104.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000105,wikiart:wikiart_00000105,images/wikiart_00000105.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000106,wikiart:wikiart_00000106,images/wikiart_00000106.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000107,wikiart:wikiart_00000107,images/wikiart_00000107.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000110,wikiart:wikiart_00000110,images/wikiart_00000110.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000111,wikiart:wikiart_00000111,images/wikiart_00000111.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000112,wikiart:wikiart_00000112,images/wikiart_00000112.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000113,wikiart:wikiart_00000113,images/wikiart_00000113.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000114,wikiart:wikiart_00000114,images/wikiart_00000114.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000115,wikiart:wikiart_00000115,images/wikiart_00000115.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000116,wikiart:wikiart_00000116,images/wikiart_00000116.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000118,wikiart:wikiart_00000118,images/wikiart_00000118.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000119,wikiart:wikiart_00000119,images/wikiart_00000119.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000120,wikiart:wikiart_00000120,images/wikiart_00000120.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000121,wikiart:wikiart_00000121,images/wikiart_00000121.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000122,wikiart:wikiart_00000122,images/wikiart_00000122.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000123,wikiart:wikiart_00000123,images/wikiart_00000123.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000124,wikiart:wikiart_00000124,images/wikiart_00000124.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000125,wikiart:wikiart_00000125,images/wikiart_00000125.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000126,wikiart:wikiart_00000126,images/wikiart_00000126.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000127,wikiart:wikiart_00000127,images/wikiart_00000127.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000128,wikiart:wikiart_00000128,images/wikiart_00000128.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000129,wikiart:wikiart_00000129,images/wikiart_00000129.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000130,wikiart:wikiart_00000130,images/wikiart_00000130.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000131,wikiart:wikiart_00000131,images/wikiart_00000131.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000132,wikiart:wikiart_00000132,images/wikiart_00000132.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000133,wikiart:wikiart_00000133,images/wikiart_00000133.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000134,wikiart:wikiart_00000134,images/wikiart_00000134.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000136,wikiart:wikiart_00000136,images/wikiart_00000136.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000137,wikiart:wikiart_00000137,images/wikiart_00000137.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000138,wikiart:wikiart_00000138,images/wikiart_00000138.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000139,wikiart:wikiart_00000139,images/wikiart_00000139.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000144,wikiart:wikiart_00000144,images/wikiart_00000144.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000145,wikiart:wikiart_00000145,images/wikiart_00000145.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000146,wikiart:wikiart_00000146,images/wikiart_00000146.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000147,wikiart:wikiart_00000147,images/wikiart_00000147.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000148,wikiart:wikiart_00000148,images/wikiart_00000148.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000149,wikiart:wikiart_00000149,images/wikiart_00000149.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000150,wikiart:wikiart_00000150,images/wikiart_00000150.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000151,wikiart:wikiart_00000151,images/wikiart_00000151.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000152,wikiart:wikiart_00000152,images/wikiart_00000152.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000154,wikiart:wikiart_00000154,images/wikiart_00000154.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000155,wikiart:wikiart_00000155,images/wikiart_00000155.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000156,wikiart:wikiart_00000156,images/wikiart_00000156.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000157,wikiart:wikiart_00000157,images/wikiart_00000157.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000159,wikiart:wikiart_00000159,images/wikiart_00000159.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000160,wikiart:wikiart_00000160,images/wikiart_00000160.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000161,wikiart:wikiart_00000161,images/wikiart_00000161.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000162,wikiart:wikiart_00000162,images/wikiart_00000162.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000163,wikiart:wikiart_00000163,images/wikiart_00000163.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000164,wikiart:wikiart_00000164,images/wikiart_00000164.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000165,wikiart:wikiart_00000165,images/wikiart_00000165.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000167,wikiart:wikiart_00000167,images/wikiart_00000167.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000168,wikiart:wikiart_00000168,images/wikiart_00000168.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000169,wikiart:wikiart_00000169,images/wikiart_00000169.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000170,wikiart:wikiart_00000170,images/wikiart_00000170.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000171,wikiart:wikiart_00000171,images/wikiart_00000171.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000172,wikiart:wikiart_00000172,images/wikiart_00000172.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000174,wikiart:wikiart_00000174,images/wikiart_00000174.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000175,wikiart:wikiart_00000175,images/wikiart_00000175.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000176,wikiart:wikiart_00000176,images/wikiart_00000176.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000177,wikiart:wikiart_00000177,images/wikiart_00000177.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000178,wikiart:wikiart_00000178,images/wikiart_00000178.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000179,wikiart:wikiart_00000179,images/wikiart_00000179.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000180,wikiart:wikiart_00000180,images/wikiart_00000180.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000181,wikiart:wikiart_00000181,images/wikiart_00000181.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000182,wikiart:wikiart_00000182,images/wikiart_00000182.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000184,wikiart:wikiart_00000184,images/wikiart_00000184.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000185,wikiart:wikiart_00000185,images/wikiart_00000185.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000186,wikiart:wikiart_00000186,images/wikiart_00000186.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000187,wikiart:wikiart_00000187,images/wikiart_00000187.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000188,wikiart:wikiart_00000188,images/wikiart_00000188.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000189,wikiart:wikiart_00000189,images/wikiart_00000189.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000190,wikiart:wikiart_00000190,images/wikiart_00000190.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000191,wikiart:wikiart_00000191,images/wikiart_00000191.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000192,wikiart:wikiart_00000192,images/wikiart_00000192.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000193,wikiart:wikiart_00000193,images/wikiart_00000193.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000196,wikiart:wikiart_00000196,images/wikiart_00000196.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000197,wikiart:wikiart_00000197,images/wikiart_00000197.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000198,wikiart:wikiart_00000198,images/wikiart_00000198.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000199,wikiart:wikiart_00000199,images/wikiart_00000199.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000201,wikiart:wikiart_00000201,images/wikiart_00000201.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000202,wikiart:wikiart_00000202,images/wikiart_00000202.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000203,wikiart:wikiart_00000203,images/wikiart_00000203.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000206,wikiart:wikiart_00000206,images/wikiart_00000206.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000208,wikiart:wikiart_00000208,images/wikiart_00000208.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000209,wikiart:wikiart_00000209,images/wikiart_00000209.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000210,wikiart:wikiart_00000210,images/wikiart_00000210.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000211,wikiart:wikiart_00000211,images/wikiart_00000211.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000212,wikiart:wikiart_00000212,images/wikiart_00000212.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000213,wikiart:wikiart_00000213,images/wikiart_00000213.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000214,wikiart:wikiart_00000214,images/wikiart_00000214.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000217,wikiart:wikiart_00000217,images/wikiart_00000217.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000218,wikiart:wikiart_00000218,images/wikiart_00000218.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000219,wikiart:wikiart_00000219,images/wikiart_00000219.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000220,wikiart:wikiart_00000220,images/wikiart_00000220.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000221,wikiart:wikiart_00000221,images/wikiart_00000221.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000224,wikiart:wikiart_00000224,images/wikiart_00000224.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000225,wikiart:wikiart_00000225,images/wikiart_00000225.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000226,wikiart:wikiart_00000226,images/wikiart_00000226.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000227,wikiart:wikiart_00000227,images/wikiart_00000227.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000228,wikiart:wikiart_00000228,images/wikiart_00000228.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000229,wikiart:wikiart_00000229,images/wikiart_00000229.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000230,wikiart:wikiart_00000230,images/wikiart_00000230.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000231,wikiart:wikiart_00000231,images/wikiart_00000231.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00000233,wikiart:wikiart_00000233,images/wikiart_00000233.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000235,wikiart:wikiart_00000235,images/wikiart_00000235.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000236,wikiart:wikiart_00000236,images/wikiart_00000236.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000237,wikiart:wikiart_00000237,images/wikiart_00000237.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000238,wikiart:wikiart_00000238,images/wikiart_00000238.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000239,wikiart:wikiart_00000239,images/wikiart_00000239.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000240,wikiart:wikiart_00000240,images/wikiart_00000240.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000241,wikiart:wikiart_00000241,images/wikiart_00000241.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000242,wikiart:wikiart_00000242,images/wikiart_00000242.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000243,wikiart:wikiart_00000243,images/wikiart_00000243.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000245,wikiart:wikiart_00000245,images/wikiart_00000245.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000246,wikiart:wikiart_00000246,images/wikiart_00000246.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000247,wikiart:wikiart_00000247,images/wikiart_00000247.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000248,wikiart:wikiart_00000248,images/wikiart_00000248.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000250,wikiart:wikiart_00000250,images/wikiart_00000250.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000251,wikiart:wikiart_00000251,images/wikiart_00000251.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000252,wikiart:wikiart_00000252,images/wikiart_00000252.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000253,wikiart:wikiart_00000253,images/wikiart_00000253.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000254,wikiart:wikiart_00000254,images/wikiart_00000254.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000255,wikiart:wikiart_00000255,images/wikiart_00000255.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000256,wikiart:wikiart_00000256,images/wikiart_00000256.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000257,wikiart:wikiart_00000257,images/wikiart_00000257.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000258,wikiart:wikiart_00000258,images/wikiart_00000258.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000259,wikiart:wikiart_00000259,images/wikiart_00000259.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000260,wikiart:wikiart_00000260,images/wikiart_00000260.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000262,wikiart:wikiart_00000262,images/wikiart_00000262.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000263,wikiart:wikiart_00000263,images/wikiart_00000263.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000264,wikiart:wikiart_00000264,images/wikiart_00000264.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000265,wikiart:wikiart_00000265,images/wikiart_00000265.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000266,wikiart:wikiart_00000266,images/wikiart_00000266.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000267,wikiart:wikiart_00000267,images/wikiart_00000267.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000268,wikiart:wikiart_00000268,images/wikiart_00000268.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000269,wikiart:wikiart_00000269,images/wikiart_00000269.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000273,wikiart:wikiart_00000273,images/wikiart_00000273.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000274,wikiart:wikiart_00000274,images/wikiart_00000274.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000275,wikiart:wikiart_00000275,images/wikiart_00000275.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000277,wikiart:wikiart_00000277,images/wikiart_00000277.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000278,wikiart:wikiart_00000278,images/wikiart_00000278.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000279,wikiart:wikiart_00000279,images/wikiart_00000279.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000280,wikiart:wikiart_00000280,images/wikiart_00000280.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000281,wikiart:wikiart_00000281,images/wikiart_00000281.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000282,wikiart:wikiart_00000282,images/wikiart_00000282.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000283,wikiart:wikiart_00000283,images/wikiart_00000283.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000284,wikiart:wikiart_00000284,images/wikiart_00000284.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000285,wikiart:wikiart_00000285,images/wikiart_00000285.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000287,wikiart:wikiart_00000287,images/wikiart_00000287.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000288,wikiart:wikiart_00000288,images/wikiart_00000288.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000289,wikiart:wikiart_00000289,images/wikiart_00000289.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000290,wikiart:wikiart_00000290,images/wikiart_00000290.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000291,wikiart:wikiart_00000291,images/wikiart_00000291.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000292,wikiart:wikiart_00000292,images/wikiart_00000292.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000293,wikiart:wikiart_00000293,images/wikiart_00000293.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000294,wikiart:wikiart_00000294,images/wikiart_00000294.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000295,wikiart:wikiart_00000295,images/wikiart_00000295.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000296,wikiart:wikiart_00000296,images/wikiart_00000296.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000297,wikiart:wikiart_00000297,images/wikiart_00000297.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000299,wikiart:wikiart_00000299,images/wikiart_00000299.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000300,wikiart:wikiart_00000300,images/wikiart_00000300.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000302,wikiart:wikiart_00000302,images/wikiart_00000302.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000303,wikiart:wikiart_00000303,images/wikiart_00000303.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000304,wikiart:wikiart_00000304,images/wikiart_00000304.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000305,wikiart:wikiart_00000305,images/wikiart_00000305.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000306,wikiart:wikiart_00000306,images/wikiart_00000306.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000307,wikiart:wikiart_00000307,images/wikiart_00000307.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000308,wikiart:wikiart_00000308,images/wikiart_00000308.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000309,wikiart:wikiart_00000309,images/wikiart_00000309.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000311,wikiart:wikiart_00000311,images/wikiart_00000311.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000312,wikiart:wikiart_00000312,images/wikiart_00000312.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000313,wikiart:wikiart_00000313,images/wikiart_00000313.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000314,wikiart:wikiart_00000314,images/wikiart_00000314.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000316,wikiart:wikiart_00000316,images/wikiart_00000316.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000317,wikiart:wikiart_00000317,images/wikiart_00000317.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000318,wikiart:wikiart_00000318,images/wikiart_00000318.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000320,wikiart:wikiart_00000320,images/wikiart_00000320.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000321,wikiart:wikiart_00000321,images/wikiart_00000321.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000322,wikiart:wikiart_00000322,images/wikiart_00000322.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000323,wikiart:wikiart_00000323,images/wikiart_00000323.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000324,wikiart:wikiart_00000324,images/wikiart_00000324.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000325,wikiart:wikiart_00000325,images/wikiart_00000325.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000326,wikiart:wikiart_00000326,images/wikiart_00000326.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000327,wikiart:wikiart_00000327,images/wikiart_00000327.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000329,wikiart:wikiart_00000329,images/wikiart_00000329.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000330,wikiart:wikiart_00000330,images/wikiart_00000330.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000331,wikiart:wikiart_00000331,images/wikiart_00000331.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000332,wikiart:wikiart_00000332,images/wikiart_00000332.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000333,wikiart:wikiart_00000333,images/wikiart_00000333.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000334,wikiart:wikiart_00000334,images/wikiart_00000334.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000336,wikiart:wikiart_00000336,images/wikiart_00000336.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000337,wikiart:wikiart_00000337,images/wikiart_00000337.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000338,wikiart:wikiart_00000338,images/wikiart_00000338.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00000339,wikiart:wikiart_00000339,images/wikiart_00000339.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000340,wikiart:wikiart_00000340,images/wikiart_00000340.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000341,wikiart:wikiart_00000341,images/wikiart_00000341.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000342,wikiart:wikiart_00000342,images/wikiart_00000342.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000343,wikiart:wikiart_00000343,images/wikiart_00000343.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000344,wikiart:wikiart_00000344,images/wikiart_00000344.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000345,wikiart:wikiart_00000345,images/wikiart_00000345.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000346,wikiart:wikiart_00000346,images/wikiart_00000346.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000347,wikiart:wikiart_00000347,images/wikiart_00000347.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000348,wikiart:wikiart_00000348,images/wikiart_00000348.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000349,wikiart:wikiart_00000349,images/wikiart_00000349.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00000350,wikiart:wikiart_00000350,images/wikiart_00000350.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000351,wikiart:wikiart_00000351,images/wikiart_00000351.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000352,wikiart:wikiart_00000352,images/wikiart_00000352.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000353,wikiart:wikiart_00000353,images/wikiart_00000353.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000354,wikiart:wikiart_00000354,images/wikiart_00000354.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000355,wikiart:wikiart_00000355,images/wikiart_00000355.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000357,wikiart:wikiart_00000357,images/wikiart_00000357.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000358,wikiart:wikiart_00000358,images/wikiart_00000358.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000360,wikiart:wikiart_00000360,images/wikiart_00000360.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000361,wikiart:wikiart_00000361,images/wikiart_00000361.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000363,wikiart:wikiart_00000363,images/wikiart_00000363.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000364,wikiart:wikiart_00000364,images/wikiart_00000364.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000365,wikiart:wikiart_00000365,images/wikiart_00000365.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000367,wikiart:wikiart_00000367,images/wikiart_00000367.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000368,wikiart:wikiart_00000368,images/wikiart_00000368.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000370,wikiart:wikiart_00000370,images/wikiart_00000370.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000371,wikiart:wikiart_00000371,images/wikiart_00000371.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000372,wikiart:wikiart_00000372,images/wikiart_00000372.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000373,wikiart:wikiart_00000373,images/wikiart_00000373.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000376,wikiart:wikiart_00000376,images/wikiart_00000376.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000377,wikiart:wikiart_00000377,images/wikiart_00000377.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000378,wikiart:wikiart_00000378,images/wikiart_00000378.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000381,wikiart:wikiart_00000381,images/wikiart_00000381.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000382,wikiart:wikiart_00000382,images/wikiart_00000382.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000384,wikiart:wikiart_00000384,images/wikiart_00000384.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000385,wikiart:wikiart_00000385,images/wikiart_00000385.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000387,wikiart:wikiart_00000387,images/wikiart_00000387.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000388,wikiart:wikiart_00000388,images/wikiart_00000388.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000389,wikiart:wikiart_00000389,images/wikiart_00000389.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000390,wikiart:wikiart_00000390,images/wikiart_00000390.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000391,wikiart:wikiart_00000391,images/wikiart_00000391.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000393,wikiart:wikiart_00000393,images/wikiart_00000393.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000394,wikiart:wikiart_00000394,images/wikiart_00000394.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000395,wikiart:wikiart_00000395,images/wikiart_00000395.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000396,wikiart:wikiart_00000396,images/wikiart_00000396.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000397,wikiart:wikiart_00000397,images/wikiart_00000397.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000398,wikiart:wikiart_00000398,images/wikiart_00000398.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000399,wikiart:wikiart_00000399,images/wikiart_00000399.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000400,wikiart:wikiart_00000400,images/wikiart_00000400.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000402,wikiart:wikiart_00000402,images/wikiart_00000402.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000404,wikiart:wikiart_00000404,images/wikiart_00000404.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000405,wikiart:wikiart_00000405,images/wikiart_00000405.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000407,wikiart:wikiart_00000407,images/wikiart_00000407.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000408,wikiart:wikiart_00000408,images/wikiart_00000408.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000411,wikiart:wikiart_00000411,images/wikiart_00000411.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000412,wikiart:wikiart_00000412,images/wikiart_00000412.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000413,wikiart:wikiart_00000413,images/wikiart_00000413.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000415,wikiart:wikiart_00000415,images/wikiart_00000415.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000417,wikiart:wikiart_00000417,images/wikiart_00000417.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000418,wikiart:wikiart_00000418,images/wikiart_00000418.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000419,wikiart:wikiart_00000419,images/wikiart_00000419.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000420,wikiart:wikiart_00000420,images/wikiart_00000420.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000421,wikiart:wikiart_00000421,images/wikiart_00000421.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000422,wikiart:wikiart_00000422,images/wikiart_00000422.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000423,wikiart:wikiart_00000423,images/wikiart_00000423.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000424,wikiart:wikiart_00000424,images/wikiart_00000424.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000426,wikiart:wikiart_00000426,images/wikiart_00000426.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000427,wikiart:wikiart_00000427,images/wikiart_00000427.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000428,wikiart:wikiart_00000428,images/wikiart_00000428.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000429,wikiart:wikiart_00000429,images/wikiart_00000429.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000430,wikiart:wikiart_00000430,images/wikiart_00000430.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000431,wikiart:wikiart_00000431,images/wikiart_00000431.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000432,wikiart:wikiart_00000432,images/wikiart_00000432.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000433,wikiart:wikiart_00000433,images/wikiart_00000433.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000434,wikiart:wikiart_00000434,images/wikiart_00000434.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000435,wikiart:wikiart_00000435,images/wikiart_00000435.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000436,wikiart:wikiart_00000436,images/wikiart_00000436.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000438,wikiart:wikiart_00000438,images/wikiart_00000438.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000439,wikiart:wikiart_00000439,images/wikiart_00000439.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000440,wikiart:wikiart_00000440,images/wikiart_00000440.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000441,wikiart:wikiart_00000441,images/wikiart_00000441.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000442,wikiart:wikiart_00000442,images/wikiart_00000442.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000443,wikiart:wikiart_00000443,images/wikiart_00000443.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000444,wikiart:wikiart_00000444,images/wikiart_00000444.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000446,wikiart:wikiart_00000446,images/wikiart_00000446.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000447,wikiart:wikiart_00000447,images/wikiart_00000447.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000448,wikiart:wikiart_00000448,images/wikiart_00000448.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000449,wikiart:wikiart_00000449,images/wikiart_00000449.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000450,wikiart:wikiart_00000450,images/wikiart_00000450.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000451,wikiart:wikiart_00000451,images/wikiart_00000451.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000452,wikiart:wikiart_00000452,images/wikiart_00000452.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000453,wikiart:wikiart_00000453,images/wikiart_00000453.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000454,wikiart:wikiart_00000454,images/wikiart_00000454.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000455,wikiart:wikiart_00000455,images/wikiart_00000455.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000457,wikiart:wikiart_00000457,images/wikiart_00000457.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000459,wikiart:wikiart_00000459,images/wikiart_00000459.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000460,wikiart:wikiart_00000460,images/wikiart_00000460.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000461,wikiart:wikiart_00000461,images/wikiart_00000461.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000463,wikiart:wikiart_00000463,images/wikiart_00000463.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000464,wikiart:wikiart_00000464,images/wikiart_00000464.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000465,wikiart:wikiart_00000465,images/wikiart_00000465.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000466,wikiart:wikiart_00000466,images/wikiart_00000466.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000467,wikiart:wikiart_00000467,images/wikiart_00000467.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000468,wikiart:wikiart_00000468,images/wikiart_00000468.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000469,wikiart:wikiart_00000469,images/wikiart_00000469.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000470,wikiart:wikiart_00000470,images/wikiart_00000470.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000472,wikiart:wikiart_00000472,images/wikiart_00000472.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000474,wikiart:wikiart_00000474,images/wikiart_00000474.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000475,wikiart:wikiart_00000475,images/wikiart_00000475.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000476,wikiart:wikiart_00000476,images/wikiart_00000476.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000477,wikiart:wikiart_00000477,images/wikiart_00000477.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000478,wikiart:wikiart_00000478,images/wikiart_00000478.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000479,wikiart:wikiart_00000479,images/wikiart_00000479.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000483,wikiart:wikiart_00000483,images/wikiart_00000483.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000484,wikiart:wikiart_00000484,images/wikiart_00000484.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000486,wikiart:wikiart_00000486,images/wikiart_00000486.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000487,wikiart:wikiart_00000487,images/wikiart_00000487.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000488,wikiart:wikiart_00000488,images/wikiart_00000488.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000489,wikiart:wikiart_00000489,images/wikiart_00000489.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000490,wikiart:wikiart_00000490,images/wikiart_00000490.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000491,wikiart:wikiart_00000491,images/wikiart_00000491.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000492,wikiart:wikiart_00000492,images/wikiart_00000492.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000493,wikiart:wikiart_00000493,images/wikiart_00000493.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000494,wikiart:wikiart_00000494,images/wikiart_00000494.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000495,wikiart:wikiart_00000495,images/wikiart_00000495.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000498,wikiart:wikiart_00000498,images/wikiart_00000498.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000499,wikiart:wikiart_00000499,images/wikiart_00000499.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000500,wikiart:wikiart_00000500,images/wikiart_00000500.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000501,wikiart:wikiart_00000501,images/wikiart_00000501.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000503,wikiart:wikiart_00000503,images/wikiart_00000503.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000504,wikiart:wikiart_00000504,images/wikiart_00000504.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000505,wikiart:wikiart_00000505,images/wikiart_00000505.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000506,wikiart:wikiart_00000506,images/wikiart_00000506.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000507,wikiart:wikiart_00000507,images/wikiart_00000507.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000509,wikiart:wikiart_00000509,images/wikiart_00000509.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000510,wikiart:wikiart_00000510,images/wikiart_00000510.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000511,wikiart:wikiart_00000511,images/wikiart_00000511.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000513,wikiart:wikiart_00000513,images/wikiart_00000513.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000514,wikiart:wikiart_00000514,images/wikiart_00000514.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000515,wikiart:wikiart_00000515,images/wikiart_00000515.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000516,wikiart:wikiart_00000516,images/wikiart_00000516.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000517,wikiart:wikiart_00000517,images/wikiart_00000517.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000519,wikiart:wikiart_00000519,images/wikiart_00000519.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000520,wikiart:wikiart_00000520,images/wikiart_00000520.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000521,wikiart:wikiart_00000521,images/wikiart_00000521.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000522,wikiart:wikiart_00000522,images/wikiart_00000522.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000524,wikiart:wikiart_00000524,images/wikiart_00000524.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000525,wikiart:wikiart_00000525,images/wikiart_00000525.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000526,wikiart:wikiart_00000526,images/wikiart_00000526.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000527,wikiart:wikiart_00000527,images/wikiart_00000527.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000528,wikiart:wikiart_00000528,images/wikiart_00000528.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000529,wikiart:wikiart_00000529,images/wikiart_00000529.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000530,wikiart:wikiart_00000530,images/wikiart_00000530.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000531,wikiart:wikiart_00000531,images/wikiart_00000531.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000532,wikiart:wikiart_00000532,images/wikiart_00000532.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000533,wikiart:wikiart_00000533,images/wikiart_00000533.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000534,wikiart:wikiart_00000534,images/wikiart_00000534.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000535,wikiart:wikiart_00000535,images/wikiart_00000535.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000536,wikiart:wikiart_00000536,images/wikiart_00000536.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000537,wikiart:wikiart_00000537,images/wikiart_00000537.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000538,wikiart:wikiart_00000538,images/wikiart_00000538.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000539,wikiart:wikiart_00000539,images/wikiart_00000539.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000540,wikiart:wikiart_00000540,images/wikiart_00000540.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000541,wikiart:wikiart_00000541,images/wikiart_00000541.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000543,wikiart:wikiart_00000543,images/wikiart_00000543.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000544,wikiart:wikiart_00000544,images/wikiart_00000544.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000545,wikiart:wikiart_00000545,images/wikiart_00000545.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000546,wikiart:wikiart_00000546,images/wikiart_00000546.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000547,wikiart:wikiart_00000547,images/wikiart_00000547.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000548,wikiart:wikiart_00000548,images/wikiart_00000548.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000549,wikiart:wikiart_00000549,images/wikiart_00000549.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000550,wikiart:wikiart_00000550,images/wikiart_00000550.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000551,wikiart:wikiart_00000551,images/wikiart_00000551.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000553,wikiart:wikiart_00000553,images/wikiart_00000553.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000554,wikiart:wikiart_00000554,images/wikiart_00000554.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000555,wikiart:wikiart_00000555,images/wikiart_00000555.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000557,wikiart:wikiart_00000557,images/wikiart_00000557.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000558,wikiart:wikiart_00000558,images/wikiart_00000558.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000559,wikiart:wikiart_00000559,images/wikiart_00000559.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000560,wikiart:wikiart_00000560,images/wikiart_00000560.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000564,wikiart:wikiart_00000564,images/wikiart_00000564.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00000565,wikiart:wikiart_00000565,images/wikiart_00000565.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000566,wikiart:wikiart_00000566,images/wikiart_00000566.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000567,wikiart:wikiart_00000567,images/wikiart_00000567.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000569,wikiart:wikiart_00000569,images/wikiart_00000569.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000570,wikiart:wikiart_00000570,images/wikiart_00000570.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000572,wikiart:wikiart_00000572,images/wikiart_00000572.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000574,wikiart:wikiart_00000574,images/wikiart_00000574.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000575,wikiart:wikiart_00000575,images/wikiart_00000575.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000578,wikiart:wikiart_00000578,images/wikiart_00000578.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000579,wikiart:wikiart_00000579,images/wikiart_00000579.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000580,wikiart:wikiart_00000580,images/wikiart_00000580.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000581,wikiart:wikiart_00000581,images/wikiart_00000581.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000582,wikiart:wikiart_00000582,images/wikiart_00000582.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000583,wikiart:wikiart_00000583,images/wikiart_00000583.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000587,wikiart:wikiart_00000587,images/wikiart_00000587.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000589,wikiart:wikiart_00000589,images/wikiart_00000589.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000590,wikiart:wikiart_00000590,images/wikiart_00000590.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000591,wikiart:wikiart_00000591,images/wikiart_00000591.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000594,wikiart:wikiart_00000594,images/wikiart_00000594.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000596,wikiart:wikiart_00000596,images/wikiart_00000596.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000597,wikiart:wikiart_00000597,images/wikiart_00000597.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000598,wikiart:wikiart_00000598,images/wikiart_00000598.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000599,wikiart:wikiart_00000599,images/wikiart_00000599.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000600,wikiart:wikiart_00000600,images/wikiart_00000600.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000601,wikiart:wikiart_00000601,images/wikiart_00000601.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000602,wikiart:wikiart_00000602,images/wikiart_00000602.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000604,wikiart:wikiart_00000604,images/wikiart_00000604.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000605,wikiart:wikiart_00000605,images/wikiart_00000605.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000607,wikiart:wikiart_00000607,images/wikiart_00000607.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000608,wikiart:wikiart_00000608,images/wikiart_00000608.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000609,wikiart:wikiart_00000609,images/wikiart_00000609.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000610,wikiart:wikiart_00000610,images/wikiart_00000610.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000611,wikiart:wikiart_00000611,images/wikiart_00000611.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000612,wikiart:wikiart_00000612,images/wikiart_00000612.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000613,wikiart:wikiart_00000613,images/wikiart_00000613.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000614,wikiart:wikiart_00000614,images/wikiart_00000614.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000615,wikiart:wikiart_00000615,images/wikiart_00000615.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000616,wikiart:wikiart_00000616,images/wikiart_00000616.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000617,wikiart:wikiart_00000617,images/wikiart_00000617.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000619,wikiart:wikiart_00000619,images/wikiart_00000619.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000620,wikiart:wikiart_00000620,images/wikiart_00000620.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000621,wikiart:wikiart_00000621,images/wikiart_00000621.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000623,wikiart:wikiart_00000623,images/wikiart_00000623.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000624,wikiart:wikiart_00000624,images/wikiart_00000624.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000625,wikiart:wikiart_00000625,images/wikiart_00000625.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000626,wikiart:wikiart_00000626,images/wikiart_00000626.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000627,wikiart:wikiart_00000627,images/wikiart_00000627.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000628,wikiart:wikiart_00000628,images/wikiart_00000628.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000629,wikiart:wikiart_00000629,images/wikiart_00000629.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000632,wikiart:wikiart_00000632,images/wikiart_00000632.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000634,wikiart:wikiart_00000634,images/wikiart_00000634.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000635,wikiart:wikiart_00000635,images/wikiart_00000635.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000636,wikiart:wikiart_00000636,images/wikiart_00000636.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000637,wikiart:wikiart_00000637,images/wikiart_00000637.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000638,wikiart:wikiart_00000638,images/wikiart_00000638.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000639,wikiart:wikiart_00000639,images/wikiart_00000639.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000640,wikiart:wikiart_00000640,images/wikiart_00000640.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000641,wikiart:wikiart_00000641,images/wikiart_00000641.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000642,wikiart:wikiart_00000642,images/wikiart_00000642.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000643,wikiart:wikiart_00000643,images/wikiart_00000643.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000644,wikiart:wikiart_00000644,images/wikiart_00000644.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000645,wikiart:wikiart_00000645,images/wikiart_00000645.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000646,wikiart:wikiart_00000646,images/wikiart_00000646.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000647,wikiart:wikiart_00000647,images/wikiart_00000647.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000649,wikiart:wikiart_00000649,images/wikiart_00000649.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000650,wikiart:wikiart_00000650,images/wikiart_00000650.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000651,wikiart:wikiart_00000651,images/wikiart_00000651.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000652,wikiart:wikiart_00000652,images/wikiart_00000652.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000653,wikiart:wikiart_00000653,images/wikiart_00000653.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000654,wikiart:wikiart_00000654,images/wikiart_00000654.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000655,wikiart:wikiart_00000655,images/wikiart_00000655.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000656,wikiart:wikiart_00000656,images/wikiart_00000656.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000657,wikiart:wikiart_00000657,images/wikiart_00000657.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000659,wikiart:wikiart_00000659,images/wikiart_00000659.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000660,wikiart:wikiart_00000660,images/wikiart_00000660.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000662,wikiart:wikiart_00000662,images/wikiart_00000662.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000663,wikiart:wikiart_00000663,images/wikiart_00000663.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000664,wikiart:wikiart_00000664,images/wikiart_00000664.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000665,wikiart:wikiart_00000665,images/wikiart_00000665.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000666,wikiart:wikiart_00000666,images/wikiart_00000666.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000667,wikiart:wikiart_00000667,images/wikiart_00000667.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000668,wikiart:wikiart_00000668,images/wikiart_00000668.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000669,wikiart:wikiart_00000669,images/wikiart_00000669.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000671,wikiart:wikiart_00000671,images/wikiart_00000671.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000672,wikiart:wikiart_00000672,images/wikiart_00000672.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000673,wikiart:wikiart_00000673,images/wikiart_00000673.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000674,wikiart:wikiart_00000674,images/wikiart_00000674.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000676,wikiart:wikiart_00000676,images/wikiart_00000676.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000677,wikiart:wikiart_00000677,images/wikiart_00000677.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000680,wikiart:wikiart_00000680,images/wikiart_00000680.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000681,wikiart:wikiart_00000681,images/wikiart_00000681.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000682,wikiart:wikiart_00000682,images/wikiart_00000682.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000683,wikiart:wikiart_00000683,images/wikiart_00000683.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000684,wikiart:wikiart_00000684,images/wikiart_00000684.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000686,wikiart:wikiart_00000686,images/wikiart_00000686.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000687,wikiart:wikiart_00000687,images/wikiart_00000687.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000689,wikiart:wikiart_00000689,images/wikiart_00000689.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000690,wikiart:wikiart_00000690,images/wikiart_00000690.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000691,wikiart:wikiart_00000691,images/wikiart_00000691.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000693,wikiart:wikiart_00000693,images/wikiart_00000693.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000694,wikiart:wikiart_00000694,images/wikiart_00000694.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000695,wikiart:wikiart_00000695,images/wikiart_00000695.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000696,wikiart:wikiart_00000696,images/wikiart_00000696.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000697,wikiart:wikiart_00000697,images/wikiart_00000697.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000698,wikiart:wikiart_00000698,images/wikiart_00000698.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000700,wikiart:wikiart_00000700,images/wikiart_00000700.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000701,wikiart:wikiart_00000701,images/wikiart_00000701.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000702,wikiart:wikiart_00000702,images/wikiart_00000702.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000703,wikiart:wikiart_00000703,images/wikiart_00000703.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000704,wikiart:wikiart_00000704,images/wikiart_00000704.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000706,wikiart:wikiart_00000706,images/wikiart_00000706.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000707,wikiart:wikiart_00000707,images/wikiart_00000707.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000708,wikiart:wikiart_00000708,images/wikiart_00000708.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000709,wikiart:wikiart_00000709,images/wikiart_00000709.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000710,wikiart:wikiart_00000710,images/wikiart_00000710.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000714,wikiart:wikiart_00000714,images/wikiart_00000714.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000715,wikiart:wikiart_00000715,images/wikiart_00000715.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000717,wikiart:wikiart_00000717,images/wikiart_00000717.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000719,wikiart:wikiart_00000719,images/wikiart_00000719.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000720,wikiart:wikiart_00000720,images/wikiart_00000720.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000721,wikiart:wikiart_00000721,images/wikiart_00000721.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000722,wikiart:wikiart_00000722,images/wikiart_00000722.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000723,wikiart:wikiart_00000723,images/wikiart_00000723.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000724,wikiart:wikiart_00000724,images/wikiart_00000724.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000725,wikiart:wikiart_00000725,images/wikiart_00000725.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000726,wikiart:wikiart_00000726,images/wikiart_00000726.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000727,wikiart:wikiart_00000727,images/wikiart_00000727.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000728,wikiart:wikiart_00000728,images/wikiart_00000728.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000729,wikiart:wikiart_00000729,images/wikiart_00000729.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000730,wikiart:wikiart_00000730,images/wikiart_00000730.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000731,wikiart:wikiart_00000731,images/wikiart_00000731.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000732,wikiart:wikiart_00000732,images/wikiart_00000732.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000733,wikiart:wikiart_00000733,images/wikiart_00000733.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000734,wikiart:wikiart_00000734,images/wikiart_00000734.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000735,wikiart:wikiart_00000735,images/wikiart_00000735.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000736,wikiart:wikiart_00000736,images/wikiart_00000736.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000737,wikiart:wikiart_00000737,images/wikiart_00000737.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000738,wikiart:wikiart_00000738,images/wikiart_00000738.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000739,wikiart:wikiart_00000739,images/wikiart_00000739.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000741,wikiart:wikiart_00000741,images/wikiart_00000741.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000744,wikiart:wikiart_00000744,images/wikiart_00000744.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000745,wikiart:wikiart_00000745,images/wikiart_00000745.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000747,wikiart:wikiart_00000747,images/wikiart_00000747.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000748,wikiart:wikiart_00000748,images/wikiart_00000748.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000749,wikiart:wikiart_00000749,images/wikiart_00000749.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000750,wikiart:wikiart_00000750,images/wikiart_00000750.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000751,wikiart:wikiart_00000751,images/wikiart_00000751.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000752,wikiart:wikiart_00000752,images/wikiart_00000752.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000755,wikiart:wikiart_00000755,images/wikiart_00000755.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000756,wikiart:wikiart_00000756,images/wikiart_00000756.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000757,wikiart:wikiart_00000757,images/wikiart_00000757.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000758,wikiart:wikiart_00000758,images/wikiart_00000758.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000759,wikiart:wikiart_00000759,images/wikiart_00000759.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000762,wikiart:wikiart_00000762,images/wikiart_00000762.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000763,wikiart:wikiart_00000763,images/wikiart_00000763.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000764,wikiart:wikiart_00000764,images/wikiart_00000764.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000765,wikiart:wikiart_00000765,images/wikiart_00000765.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000767,wikiart:wikiart_00000767,images/wikiart_00000767.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000768,wikiart:wikiart_00000768,images/wikiart_00000768.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000770,wikiart:wikiart_00000770,images/wikiart_00000770.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000771,wikiart:wikiart_00000771,images/wikiart_00000771.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000772,wikiart:wikiart_00000772,images/wikiart_00000772.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000773,wikiart:wikiart_00000773,images/wikiart_00000773.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000774,wikiart:wikiart_00000774,images/wikiart_00000774.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000777,wikiart:wikiart_00000777,images/wikiart_00000777.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000778,wikiart:wikiart_00000778,images/wikiart_00000778.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000779,wikiart:wikiart_00000779,images/wikiart_00000779.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000781,wikiart:wikiart_00000781,images/wikiart_00000781.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000783,wikiart:wikiart_00000783,images/wikiart_00000783.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000786,wikiart:wikiart_00000786,images/wikiart_00000786.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000787,wikiart:wikiart_00000787,images/wikiart_00000787.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000793,wikiart:wikiart_00000793,images/wikiart_00000793.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000795,wikiart:wikiart_00000795,images/wikiart_00000795.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000797,wikiart:wikiart_00000797,images/wikiart_00000797.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000799,wikiart:wikiart_00000799,images/wikiart_00000799.jpg,,,rembrandt
