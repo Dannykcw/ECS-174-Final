@@ -10,13 +10,13 @@ from __future__ import annotations
 
 import argparse
 import csv
-from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
 import os
 import random
 import shutil
 import sys
 import time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
