@@ -1,0 +1,39 @@
+{
+  "recipe": "medium",
+  "effects": [
+    "MissingPaint",
+    "Cracks",
+    "Scratches",
+    "Stains",
+    "Fading",
+    "Yellowing",
+    "Noise"
+  ],
+  "mean_severity": {
+    "Cracks": 0.3504,
+    "Fading": 0.4006,
+    "MissingPaint": 0.1989,
+    "Noise": 0.2243,
+    "Scratches": 0.3497,
+    "Stains": 0.2495,
+    "Yellowing": 0.3493
+  },
+  "crop_size": 256,
+  "patches_per_image": 4,
+  "seed": 42,
+  "format": "png",
+  "mask_scope": "localized",
+  "hflip": false,
+  "source_images": 1210,
+  "triplets": 4840,
+  "patches_written": 3995,
+  "patches_already_present": 845,
+  "source_images_failed": 0,
+  "patches_per_split": {
+    "train": 3892,
+    "val": 464,
+    "test": 484
+  },
+  "mean_mask_coverage": 0.0172,
+  "note": "Synthetic pairs. kind=paired means spatially aligned, not a verified restoration pair; regenerate with the same --seed instead of copying."
+}

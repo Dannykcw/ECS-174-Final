@@ -1,0 +1,21 @@
+# Runtime dependencies for the Linux GPU box (inference, 2080 Ti).
+# requirements.txt is a macOS freeze including the Jupyter stack and a CPU
+# torch build; this file is the subset the data pipeline and training need.
+# Install the CUDA torch wheel first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch==2.15.0
+numpy==2.5.5
+pillow==13.0.0
+pandas==3.1.1
+tqdm==4.70.1
+opencv-python-headless==5.1.0.95
+datasets==5.2.0
+huggingface-hub==2.4.0
+kaggle==2.2.5
+# kaggle 2.2.5 imports six without declaring it.
+six==1.17.0
+# Dev tooling for the Makefile targets. Pinned because ruff's default rule
+# set moves between releases; pyproject.toml fixes the rest.
+pytest==9.2.0
+ruff==0.17.6
+mypy==2.4.1

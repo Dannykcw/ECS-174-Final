@@ -1,0 +1,154 @@
+split,source,kind,painting_id,image_id,path,target_path,title,artist
+val,kaggle,damaged,kaggle:file:f0216486aad1017a,kaggle:f0216486aad1017a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/ArchimedesConservation_05-before.png,,,
+val,kaggle,damaged,kaggle:file:39533e52aa886ca6,kaggle:39533e52aa886ca6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Before-and-after-Salvador-Mundi-before.png,,,
+val,kaggle,damaged,kaggle:file:e9ff4972b7cc0e91,kaggle:e9ff4972b7cc0e91,AI_for_Art_Restoration_2/paired_dataset_art/damaged/boston_oil_before.png,,,
+val,kaggle,damaged,kaggle:file:5c2e7537787bd495,kaggle:5c2e7537787bd495,AI_for_Art_Restoration_2/paired_dataset_art/damaged/christ-before.jpg,,,
+val,kaggle,damaged,kaggle:file:781b8cf85874485a,kaggle:781b8cf85874485a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/crows-before.jpg,,,
+val,kaggle,damaged,kaggle:file:327833d2b0cb44fa,kaggle:327833d2b0cb44fa,AI_for_Art_Restoration_2/paired_dataset_art/damaged/family-portrait-before.png,,,
+val,kaggle,damaged,kaggle:file:062352265a3740e7,kaggle:062352265a3740e7,AI_for_Art_Restoration_2/paired_dataset_art/damaged/family2-before.png,,,
+val,kaggle,damaged,kaggle:file:95d5bfe9611abff6,kaggle:95d5bfe9611abff6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/landscape5-before.jpg,,,
+val,kaggle,damaged,kaggle:file:3cf8967732c5881a,kaggle:3cf8967732c5881a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/lee-before.jpg,,,
+val,kaggle,damaged,kaggle:file:a342822fcf40be16,kaggle:a342822fcf40be16,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man2-before.jpg,,,
+val,kaggle,damaged,kaggle:file:f8d6cb87f2576f7f,kaggle:f8d6cb87f2576f7f,AI_for_Art_Restoration_2/paired_dataset_art/damaged/man5-before.jpg,,,
+val,kaggle,damaged,kaggle:file:ad67549bf797010d,kaggle:ad67549bf797010d,AI_for_Art_Restoration_2/paired_dataset_art/damaged/momd-before.jpg,,,
+val,kaggle,damaged,kaggle:file:d5ec545708bb4a6e,kaggle:d5ec545708bb4a6e,AI_for_Art_Restoration_2/paired_dataset_art/damaged/paint2-before.png,,,
+val,kaggle,clean,kaggle:file:372f73f018ad8903,kaggle:372f73f018ad8903,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/angel-after.jpg,,,
+val,kaggle,clean,kaggle:file:33d40c5c2637c882,kaggle:33d40c5c2637c882,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/bonnet-lady-after.png,,,
+val,kaggle,clean,kaggle:file:0eb377b4df241792,kaggle:0eb377b4df241792,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/christ3-after.jpg,,,
+val,kaggle,clean,kaggle:file:127cf5757f6591da,kaggle:a5f36970dbe5dcc7,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/desc_img_02-0678372a15-after.png,,,
+val,kaggle,clean,kaggle:file:e5b64a1a54bbb1d1,kaggle:e5b64a1a54bbb1d1,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/gethe-after.jpg,,,
+val,kaggle,clean,kaggle:file:73fb9925c9620033,kaggle:73fb9925c9620033,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/girl-640w-after.png,,,
+val,kaggle,clean,kaggle:file:6204220d2b676c92,kaggle:6204220d2b676c92,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/henry-after.jpg,,,
+val,kaggle,clean,kaggle:file:7e2f7af3d2f92c96,kaggle:7e2f7af3d2f92c96,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lady2-after.jpg,,,
+val,kaggle,clean,kaggle:file:597b8ffa548332cf,kaggle:597b8ffa548332cf,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/lady4-after.jpg,,,
+val,kaggle,clean,kaggle:file:304ef2bebe244ecf,kaggle:304ef2bebe244ecf,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/landscape1-after.jpg,,,
+val,kaggle,clean,kaggle:file:a2505cafec739a6e,kaggle:a2505cafec739a6e,AI_for_Art_Restoration_2/paired_dataset_art/undamaged/sb_Charles_Buttz_550_after.png,,,
+val,kaggle,damaged,kaggle:file:ee43d2f9b6fc7f37,kaggle:ee43d2f9b6fc7f37,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/0_viHgQfqD25iKdTJ0.jpg,,,
+val,kaggle,damaged,kaggle:file:017da75c151f2386,kaggle:017da75c151f2386,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/1a29b6135899373.61f0091585878.jpg,,,
+val,kaggle,damaged,kaggle:file:36982253907169f9,kaggle:36982253907169f9,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/40494_2024_1189_Fig7_HTML.jpg,,,
+val,kaggle,damaged,kaggle:file:987b2a8990b6af72,kaggle:987b2a8990b6af72,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/5197.jpg,,,
+val,kaggle,damaged,kaggle:file:f8d3a9aa33f4b464,kaggle:f8d3a9aa33f4b464,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Devica_Marija_z_otrokom.jpg,,,
+val,kaggle,damaged,kaggle:file:dfacb04bc8aa18b1,kaggle:dfacb04bc8aa18b1,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Flagellation_of_Christ_Entombment_and_unidentified_scene_(Ascension_)_(painted_surface_heavily_damaged)_(SM_sg360r).png,,,
+val,kaggle,damaged,kaggle:file:a259143911b97a58,kaggle:a259143911b97a58,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Jose_Nicolas_de_Escalera.jpg,,,
+val,kaggle,damaged,kaggle:file:b2fbabf99653734e,kaggle:b2fbabf99653734e,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/640px-Retrat_del_bisbe_Francesc_dAssis_Aguilar_i_Serrat_sala_capitular_de_la_catedral_de_Sogorb.jpg,,,
+val,kaggle,damaged,kaggle:file:1103b132c7832fce,kaggle:1103b132c7832fce,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/71498086.jpg,,,
+val,kaggle,damaged,kaggle:file:42efcfd0568fcee0,kaggle:42efcfd0568fcee0,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/88651e7eb4d56dabc0d2e6cfa0858dbe.jpg,,,
+val,kaggle,damaged,kaggle:file:ba76f209ea308f53,kaggle:ba76f209ea308f53,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Damaged_medieval_fresco_France.jpg,,,
+val,kaggle,damaged,kaggle:file:9e743a03339eb56b,kaggle:9e743a03339eb56b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Flashback-Photo-Restoration-missing-area-3-before-400px.jpg,,,
+val,kaggle,damaged,kaggle:file:c95df993e5bd9a0b,kaggle:c95df993e5bd9a0b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/H4023-L40239331.jpg,,,
+val,kaggle,damaged,kaggle:file:ed1f3a124c420f82,kaggle:ed1f3a124c420f82,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/IMG_7360_copy_master.jpg,,,
+val,kaggle,damaged,kaggle:file:0356fd0ec33174ce,kaggle:0356fd0ec33174ce,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/Screen-Shot.png,,,
+val,kaggle,damaged,kaggle:file:fa810c54faa94690,kaggle:fa810c54faa94690,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/before2.jpg,,,
+val,kaggle,damaged,kaggle:file:127cf5757f6591da,kaggle:127cf5757f6591da,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/desc_img_02-0678372a15-after.png,,,
+val,kaggle,damaged,kaggle:file:d38e0da03369bf35,kaggle:d38e0da03369bf35,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/destiny3.jpg,,,
+val,kaggle,damaged,kaggle:file:5183ae457bb9d758,kaggle:5183ae457bb9d758,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images29.jpg,,,
+val,kaggle,damaged,kaggle:file:ba509729cd1b7091,kaggle:ba509729cd1b7091,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/images7.jpg,,,
+val,kaggle,damaged,kaggle:file:66702795f112cb5b,kaggle:66702795f112cb5b,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/mid-19th-century-family-oil-portrait-c1840-3703.jpg,,,
+val,kaggle,damaged,kaggle:file:e68c7b9fe66d128d,kaggle:e68c7b9fe66d128d,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/portrait_of_a_woman_1956.12.1.jpg,,,
+val,kaggle,damaged,kaggle:file:4ab35acd8bad9d81,kaggle:4ab35acd8bad9d81,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/s-l1200.jpg,,,
+val,kaggle,damaged,kaggle:file:d67a1e3a81003f6d,kaggle:d67a1e3a81003f6d,AI_for_Art_Restoration_2/unpaired_dataset_art/damaged/xJesusBefore.jpg,,,
+val,kaggle,clean,kaggle:file:5cd97124b2abc45d,kaggle:5cd97124b2abc45d,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/24f0d2a8a5e75b35bace2918fbcf2fe5.jpg,,,
+val,kaggle,clean,kaggle:file:87ab7309420fef4b,kaggle:87ab7309420fef4b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Irises-Vincent_van_Gogh-1-e1611769550566.jpg,,,
+val,kaggle,clean,kaggle:file:f304657ffd32bcc1,kaggle:f304657ffd32bcc1,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Medieval-Art-Examples.jpg,,,
+val,kaggle,clean,kaggle:file:401b78b15c290fd0,kaggle:401b78b15c290fd0,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Screenshot_2022_600x600.jpg,,,
+val,kaggle,clean,kaggle:file:4179065955f06a96,kaggle:4179065955f06a96,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/Simon_Maris_001_MAIN.jpg,,,
+val,kaggle,clean,kaggle:file:69765387d0f916e5,kaggle:69765387d0f916e5,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/e63a2b7548facc23d854300c4acb3fee.jpg,,,
+val,kaggle,clean,kaggle:file:6ed9d58ea2c44445,kaggle:6ed9d58ea2c44445,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/hq720.jpg,,,
+val,kaggle,clean,kaggle:file:d9c3e6104516de68,kaggle:d9c3e6104516de68,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images29.jpg,,,
+val,kaggle,clean,kaggle:file:bdad9acb0086568b,kaggle:bdad9acb0086568b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images3.jpg,,,
+val,kaggle,clean,kaggle:file:0261432055bdaeb8,kaggle:0261432055bdaeb8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images31.jpg,,,
+val,kaggle,clean,kaggle:file:217d42f3bb1177cc,kaggle:217d42f3bb1177cc,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images9.jpg,,,
+val,nga,clean,nga:12147,nga:12147,images/nga_12147.jpg,,Circe and Her Lovers in a Landscape,Dosso Dossi
+val,nga,clean,nga:124519,nga:124519,images/nga_124519.jpg,,Niche with Falconry Gear,Christoffel Pierson
+val,nga,clean,nga:195807,nga:195807,images/nga_195807.jpg,,Notre Dame de Paris,Robert William Vonnoh
+val,nga,clean,nga:32577,nga:32577,images/nga_32577.jpg,,Lady with a Harp: Eliza Ridgely,Thomas Sully
+val,nga,clean,nga:41625,nga:41625,images/nga_41625.jpg,,Saint James Minor,Master of Saint Francis
+val,nga,clean,nga:42398,nga:42398,images/nga_42398.jpg,,Portrait of a Man,Attributed to Bartholomaeus Bruyn the Elder
+val,nga,clean,nga:42483,nga:42483,images/nga_42483.jpg,,Samuel Griffin,Attributed to William Dunlap
+val,nga,clean,nga:46111,nga:46111,images/nga_46111.jpg,,Saint Helena,Cima da Conegliano
+val,nga,clean,nga:46191,nga:46191,images/nga_46191.jpg,,Three Figures Dressed for a Masquerade,Louis-Joseph Le Lorrain
+val,nga,clean,nga:50501,nga:50501,images/nga_50501.jpg,,"Grassy Bluffs, Upper Missouri",George Catlin
+val,nga,clean,nga:52160,nga:52160,images/nga_52160.jpg,,Yacht Basin at Trouville-Deauville,Eugène Boudin
+val,nga,clean,nga:53585,nga:53585,images/nga_53585.jpg,,The Leland Sisters,Thomas Sully
+val,nga,clean,nga:55818,nga:55818,images/nga_55818.jpg,,The Sanctuary of Hercules,Arnold Böcklin
+val,wikiart,clean,wikiart:wikiart_00000001,wikiart:wikiart_00000001,images/wikiart_00000001.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00000019,wikiart:wikiart_00000019,images/wikiart_00000019.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00000040,wikiart:wikiart_00000040,images/wikiart_00000040.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000041,wikiart:wikiart_00000041,images/wikiart_00000041.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000052,wikiart:wikiart_00000052,images/wikiart_00000052.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000075,wikiart:wikiart_00000075,images/wikiart_00000075.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000100,wikiart:wikiart_00000100,images/wikiart_00000100.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00000108,wikiart:wikiart_00000108,images/wikiart_00000108.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00000109,wikiart:wikiart_00000109,images/wikiart_00000109.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000117,wikiart:wikiart_00000117,images/wikiart_00000117.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000142,wikiart:wikiart_00000142,images/wikiart_00000142.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000143,wikiart:wikiart_00000143,images/wikiart_00000143.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00000158,wikiart:wikiart_00000158,images/wikiart_00000158.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00000166,wikiart:wikiart_00000166,images/wikiart_00000166.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00000173,wikiart:wikiart_00000173,images/wikiart_00000173.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000183,wikiart:wikiart_00000183,images/wikiart_00000183.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00000194,wikiart:wikiart_00000194,images/wikiart_00000194.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00000200,wikiart:wikiart_00000200,images/wikiart_00000200.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000205,wikiart:wikiart_00000205,images/wikiart_00000205.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00000207,wikiart:wikiart_00000207,images/wikiart_00000207.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000223,wikiart:wikiart_00000223,images/wikiart_00000223.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000232,wikiart:wikiart_00000232,images/wikiart_00000232.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00000244,wikiart:wikiart_00000244,images/wikiart_00000244.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000249,wikiart:wikiart_00000249,images/wikiart_00000249.jpg,,,boris-kustodiev
+val,wikiart,clean,wikiart:wikiart_00000261,wikiart:wikiart_00000261,images/wikiart_00000261.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00000270,wikiart:wikiart_00000270,images/wikiart_00000270.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000271,wikiart:wikiart_00000271,images/wikiart_00000271.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000272,wikiart:wikiart_00000272,images/wikiart_00000272.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00000276,wikiart:wikiart_00000276,images/wikiart_00000276.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000301,wikiart:wikiart_00000301,images/wikiart_00000301.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000315,wikiart:wikiart_00000315,images/wikiart_00000315.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00000328,wikiart:wikiart_00000328,images/wikiart_00000328.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00000335,wikiart:wikiart_00000335,images/wikiart_00000335.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00000356,wikiart:wikiart_00000356,images/wikiart_00000356.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00000362,wikiart:wikiart_00000362,images/wikiart_00000362.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00000366,wikiart:wikiart_00000366,images/wikiart_00000366.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00000375,wikiart:wikiart_00000375,images/wikiart_00000375.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00000380,wikiart:wikiart_00000380,images/wikiart_00000380.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000383,wikiart:wikiart_00000383,images/wikiart_00000383.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000386,wikiart:wikiart_00000386,images/wikiart_00000386.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000401,wikiart:wikiart_00000401,images/wikiart_00000401.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000403,wikiart:wikiart_00000403,images/wikiart_00000403.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000410,wikiart:wikiart_00000410,images/wikiart_00000410.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000414,wikiart:wikiart_00000414,images/wikiart_00000414.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000445,wikiart:wikiart_00000445,images/wikiart_00000445.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00000456,wikiart:wikiart_00000456,images/wikiart_00000456.jpg,,,Unknown Artist
+val,wikiart,clean,wikiart:wikiart_00000462,wikiart:wikiart_00000462,images/wikiart_00000462.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000480,wikiart:wikiart_00000480,images/wikiart_00000480.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00000481,wikiart:wikiart_00000481,images/wikiart_00000481.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00000502,wikiart:wikiart_00000502,images/wikiart_00000502.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000518,wikiart:wikiart_00000518,images/wikiart_00000518.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00000552,wikiart:wikiart_00000552,images/wikiart_00000552.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00000556,wikiart:wikiart_00000556,images/wikiart_00000556.jpg,,,boris-kustodiev
+val,wikiart,clean,wikiart:wikiart_00000562,wikiart:wikiart_00000562,images/wikiart_00000562.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00000568,wikiart:wikiart_00000568,images/wikiart_00000568.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000571,wikiart:wikiart_00000571,images/wikiart_00000571.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000573,wikiart:wikiart_00000573,images/wikiart_00000573.jpg,,,ivan-shishkin
+val,wikiart,clean,wikiart:wikiart_00000584,wikiart:wikiart_00000584,images/wikiart_00000584.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00000588,wikiart:wikiart_00000588,images/wikiart_00000588.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00000593,wikiart:wikiart_00000593,images/wikiart_00000593.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00000595,wikiart:wikiart_00000595,images/wikiart_00000595.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00000622,wikiart:wikiart_00000622,images/wikiart_00000622.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00000631,wikiart:wikiart_00000631,images/wikiart_00000631.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000633,wikiart:wikiart_00000633,images/wikiart_00000633.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000658,wikiart:wikiart_00000658,images/wikiart_00000658.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00000670,wikiart:wikiart_00000670,images/wikiart_00000670.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000679,wikiart:wikiart_00000679,images/wikiart_00000679.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000688,wikiart:wikiart_00000688,images/wikiart_00000688.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000692,wikiart:wikiart_00000692,images/wikiart_00000692.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00000711,wikiart:wikiart_00000711,images/wikiart_00000711.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00000716,wikiart:wikiart_00000716,images/wikiart_00000716.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00000740,wikiart:wikiart_00000740,images/wikiart_00000740.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000743,wikiart:wikiart_00000743,images/wikiart_00000743.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00000746,wikiart:wikiart_00000746,images/wikiart_00000746.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00000753,wikiart:wikiart_00000753,images/wikiart_00000753.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000761,wikiart:wikiart_00000761,images/wikiart_00000761.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00000769,wikiart:wikiart_00000769,images/wikiart_00000769.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00000775,wikiart:wikiart_00000775,images/wikiart_00000775.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00000782,wikiart:wikiart_00000782,images/wikiart_00000782.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000789,wikiart:wikiart_00000789,images/wikiart_00000789.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00000798,wikiart:wikiart_00000798,images/wikiart_00000798.jpg,,,john-singer-sargent

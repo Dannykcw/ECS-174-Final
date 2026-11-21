@@ -1,0 +1,9 @@
+{
+  "dataset": "huggan/wikiart",
+  "revision": "main",
+  "seed": 42,
+  "shuffle_buffer": 0,
+  "start_index": 0,
+  "min_side": 256,
+  "max_side": 1536
+}

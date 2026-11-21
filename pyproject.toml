@@ -1,0 +1,21 @@
+# Tooling config only; the project is run as scripts and notebooks, not
+# installed as a package. Pinning the rule sets here keeps `make lint` and
+# `make typecheck` giving the same answers on the Mac and on the GPU box,
+# which run different ruff and mypy versions.
+
+[tool.ruff]
+line-length = 110
+target-version = "py313"
+extend-exclude = [".venv", "data", "scripts/data", "notebooks"]
+
+[tool.ruff.lint]
+# Pyflakes, the pycodestyle errors worth enforcing, import sorting and
+# bugbear. Deliberately not the upgrade/style rules: they churn working code
+# and the repo has four authors.
+select = ["E4", "E7", "E9", "F", "I", "B"]
+
+[tool.mypy]
+python_version = "3.13"
+mypy_path = "."
+explicit_package_bases = true
+ignore_missing_imports = true

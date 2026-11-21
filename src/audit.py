@@ -12,9 +12,9 @@ import json
 import random
 import re
 import textwrap
-from itertools import combinations
 from collections import Counter
 from dataclasses import dataclass, field
+from itertools import combinations
 from pathlib import Path
 from typing import Mapping
 

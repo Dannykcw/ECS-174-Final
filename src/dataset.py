@@ -18,8 +18,8 @@ from __future__ import annotations
 import csv
 import hashlib
 import random
+from collections.abc import Callable, Mapping
 from pathlib import Path
-from typing import Callable, Mapping
 
 import numpy as np
 import torch
@@ -80,20 +80,25 @@ def _resize_if_small(images: list[Image.Image], crop_size: int) -> list[Image.Im
 
 
 def _aligned_crop(images: list[Image.Image], *, crop_size: int, training: bool,
-                  hflip: bool) -> list[Image.Image]:
-    """One crop and flip for ALL members of a spatially aligned pair."""
+                  hflip: bool, rng: random.Random | None = None) -> list[Image.Image]:
+    """One crop and flip for ALL members of a spatially aligned pair.
+
+    Pass the same RNG used for the damage so a val/test patch is fully
+    reproducible; without one the module-global RNG picks the crop.
+    """
     if any(img.size != images[0].size for img in images):
         raise ValueError("Paired image dimensions differ. Verify alignment before supervised training.")
     images = _resize_if_small(images, crop_size)
     width, height = images[0].size
+    picker = rng if rng is not None else random
     if training:
-        left = random.randint(0, width - crop_size)
-        top = random.randint(0, height - crop_size)
+        left = picker.randint(0, width - crop_size)
+        top = picker.randint(0, height - crop_size)
     else:
         left = (width - crop_size) // 2
         top = (height - crop_size) // 2
     cropped = [img.crop((left, top, left + crop_size, top + crop_size)) for img in images]
-    if training and hflip and random.random() < 0.5:
+    if training and hflip and picker.random() < 0.5:
         cropped = [img.transpose(Image.Transpose.FLIP_LEFT_RIGHT) for img in cropped]
     return cropped
 
@@ -113,11 +118,11 @@ def _to_mask_tensor(mask: Image.Image, size: tuple[int, int]) -> torch.Tensor:
     return torch.from_numpy(arr).unsqueeze(0)
 
 
-def _rng_for_damage(row: dict[str, str], split: str, seed: int) -> random.Random:
+def _rng_for_row(row: dict[str, str], split: str, seed: int) -> random.Random:
     if split == "train":
         # DataLoader workers have separately seeded Python RNGs.
         return random.Random(random.getrandbits(64))
-    key = f"{seed}|{row['source']}|{row['image_id']}".encode("utf-8")
+    key = f"{seed}|{row['source']}|{row['image_id']}".encode()
     return random.Random(int.from_bytes(hashlib.sha256(key).digest()[:8], "big"))
 
 
@@ -166,18 +171,19 @@ class ArtworkDataset(Dataset):
     def __getitem__(self, idx: int) -> dict[str, torch.Tensor | str | bool]:
         row = self.rows[idx]
         input_path = _file_path(row, self.roots)
+        rng = _rng_for_row(row, self.split, self.seed)
         if row["kind"] == "paired":
             clean_path = _file_path(row, self.roots, "target_path")
             damaged, clean = _aligned_crop([_image(input_path), _image(clean_path)],
                                            crop_size=self.crop_size, training=self.split == "train",
-                                           hflip=self.hflip)
+                                           hflip=self.hflip, rng=rng)
             mask = None
         else:
             (clean,) = _aligned_crop([_image(input_path)], crop_size=self.crop_size,
-                                     training=self.split == "train", hflip=self.hflip)
+                                     training=self.split == "train", hflip=self.hflip, rng=rng)
             damaged, mask = clean.copy(), None
             if self.damage_transform is not None:
-                changed = self.damage_transform(clean.copy(), _rng_for_damage(row, self.split, self.seed))
+                changed = self.damage_transform(clean.copy(), rng)
                 if isinstance(changed, tuple):
                     if len(changed) != 2:
                         raise ValueError("damage_transform tuple must be (damaged_image, damage_mask)")
@@ -207,12 +213,14 @@ class UnpairedArtworkDataset(Dataset):
 
     Returns A/B and A_paths/B_paths consistent with typical CUT-style loaders.
     B is an independently sampled CLEAN reference, NEVER pixel ground truth.
-    For CUT use ``normalization='minus_one_one'``.
+    For CUT use ``normalization='minus_one_one'``. Val and test sampling and
+    crops are derived from ``seed``, so an evaluation run repeats exactly.
     """
 
     def __init__(self, manifest_path: str | Path, roots: Mapping[str, str | Path], *,
                  split: str = "train", crop_size: int = 256,
-                 normalization: str = "minus_one_one", hflip: bool = False):
+                 normalization: str = "minus_one_one", hflip: bool = False,
+                 seed: int = 42):
         if normalization not in {"zero_one", "minus_one_one"} or crop_size < 1:
             raise ValueError("Unsupported normalization or crop_size")
         if split not in {"train", "val", "test"}:
@@ -220,6 +228,7 @@ class UnpairedArtworkDataset(Dataset):
         self.roots = _root_map(roots)
         self.split, self.crop_size, self.normalization, self.hflip = (
             split, crop_size, normalization, hflip)
+        self.seed = seed
         rows = _load_manifest(manifest_path, split)
         self.damaged = [row for row in rows if row["kind"] in {"damaged", "paired"}]
         self.clean = [row for row in rows if row["kind"] == "clean"]
@@ -240,14 +249,15 @@ class UnpairedArtworkDataset(Dataset):
 
     def __getitem__(self, idx: int) -> dict[str, torch.Tensor | str]:
         a = self.damaged[idx % len(self.damaged)]
-        b = self.clean[(random.randrange(len(self.clean)) if self.split == "train"
+        rng = _rng_for_row(a, self.split, self.seed)
+        b = self.clean[(rng.randrange(len(self.clean)) if self.split == "train"
                         else idx % len(self.clean))]
         path_a = _file_path(a, self.roots)
         path_b = _file_path(b, self.roots)
         (image_a,) = _aligned_crop([_image(path_a)], crop_size=self.crop_size,
-                                   training=self.split == "train", hflip=self.hflip)
+                                   training=self.split == "train", hflip=self.hflip, rng=rng)
         (image_b,) = _aligned_crop([_image(path_b)], crop_size=self.crop_size,
-                                   training=self.split == "train", hflip=self.hflip)
+                                   training=self.split == "train", hflip=self.hflip, rng=rng)
         return {"A": _to_tensor(image_a, self.normalization),
                 "B": _to_tensor(image_b, self.normalization),
                 "A_paths": str(path_a), "B_paths": str(path_b),
