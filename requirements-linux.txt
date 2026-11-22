@@ -19,3 +19,4 @@ six==1.17.0
 pytest==9.2.0
 ruff==0.17.6
 mypy==2.4.1
+matplotlib==3.11.2
