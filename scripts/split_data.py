@@ -16,7 +16,6 @@ import csv
 import hashlib
 import json
 import os
-import random
 import re
 import sys
 from collections import Counter
@@ -216,18 +215,46 @@ def group_records(records: list[dict[str, str]], roots: dict[str, Path],
 
 
 def assign_splits(records: list[dict[str, str]], seed: int,
-                  train_frac: float, val_frac: float) -> dict[str, str]:
-    group_ids = sorted({r["painting_id"] for r in records})
-    random.Random(seed).shuffle(group_ids)
-    n = len(group_ids)
-    n_train = round(n * train_frac)
-    n_val = round(n * val_frac)
-    if n_train + n_val > n:
-        n_val = n - n_train
+                  train_frac: float, val_frac: float,
+                  prior: dict[str, str] | None = None) -> dict[str, str]:
+    """Map each painting to a split, by hashing its id rather than shuffling.
+
+    A painting's split depends only on its own id and the seed, so adding more
+    source images later leaves every existing painting where it is. Shuffling a
+    sorted list instead would reshuffle everything whenever the corpus grew,
+    silently moving paintings between train and test and invalidating any
+    measurement taken against the previous manifest.
+
+    The fractions are therefore approximate rather than exact counts: hashing
+    gives each painting an independent draw, so the realised split sizes vary by
+    a little around train_frac / val_frac.
+
+    ``prior`` pins paintings that already have an assignment, so switching to
+    this function, or regrouping, does not move anything that was already placed.
+    """
+    prior = prior or {}
     mapping = {}
-    for i, group in enumerate(group_ids):
-        mapping[group] = "train" if i < n_train else "val" if i < n_train + n_val else "test"
+    for group in sorted({r["painting_id"] for r in records}):
+        if group in prior:
+            mapping[group] = prior[group]          # never move a painting already assigned
+            continue
+        digest = hashlib.sha256(f"{seed}|{group}".encode()).digest()[:8]
+        point = int.from_bytes(digest, "big") / 2**64
+        mapping[group] = ("train" if point < train_frac
+                          else "val" if point < train_frac + val_frac
+                          else "test")
     return mapping
+
+
+def read_prior_splits(path: Path) -> dict[str, str]:
+    """Existing painting -> split assignments, so a rebuild never moves them."""
+    if not path.is_file():
+        return {}
+    with path.open(newline="", encoding="utf-8-sig") as f:
+        reader = csv.DictReader(f)
+        if not reader.fieldnames or not {"painting_id", "split"}.issubset(reader.fieldnames):
+            return {}
+        return {r["painting_id"]: r["split"] for r in reader if r.get("split")}
 
 
 def write_csv(path: Path, rows: list[dict[str, str]], fields: list[str]) -> None:
@@ -303,7 +330,8 @@ def main() -> int:
         print(f"Cannot build split: {exc}", file=sys.stderr)
         return 1
 
-    mapping = assign_splits(records, args.seed, args.train, args.val)
+    prior = read_prior_splits(args.output / "all.csv")
+    mapping = assign_splits(records, args.seed, args.train, args.val, prior)
     for row in records:
         row["split"] = mapping[row["painting_id"]]
     records.sort(key=lambda r: (r["split"], r["source"], r["path"]))
