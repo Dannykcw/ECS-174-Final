@@ -1,22 +1,27 @@
 {
-  "recipe": "medium",
+  "recipe": null,
+  "recipes": [
+    "light",
+    "medium",
+    "heavy"
+  ],
   "effects": [
-    "MissingPaint",
     "Cracks",
+    "Fading",
+    "MissingPaint",
+    "Noise",
     "Scratches",
     "Stains",
-    "Fading",
-    "Yellowing",
-    "Noise"
+    "Yellowing"
   ],
   "mean_severity": {
-    "Cracks": 0.3504,
-    "Fading": 0.4006,
-    "MissingPaint": 0.1989,
-    "Noise": 0.2243,
-    "Scratches": 0.3497,
-    "Stains": 0.2495,
-    "Yellowing": 0.3493
+    "Cracks": 0.3885,
+    "Fading": 0.4206,
+    "MissingPaint": 0.2386,
+    "Noise": 0.2564,
+    "Scratches": 0.3798,
+    "Stains": 0.2629,
+    "Yellowing": 0.3714
   },
   "crop_size": 256,
   "patches_per_image": 4,
@@ -24,16 +29,16 @@
   "format": "png",
   "mask_scope": "localized",
   "hflip": false,
-  "source_images": 1210,
-  "triplets": 4840,
-  "patches_written": 3995,
-  "patches_already_present": 845,
+  "source_images": 2710,
+  "triplets": 10840,
+  "patches_written": 10840,
+  "patches_already_present": 0,
   "source_images_failed": 0,
   "patches_per_split": {
-    "train": 3892,
-    "val": 464,
-    "test": 484
+    "train": 8664,
+    "val": 1096,
+    "test": 1080
   },
-  "mean_mask_coverage": 0.0172,
+  "mean_mask_coverage": 0.0267,
   "note": "Synthetic pairs. kind=paired means spatially aligned, not a verified restoration pair; regenerate with the same --seed instead of copying."
 }

@@ -58,19 +58,50 @@ val,kaggle,clean,kaggle:file:d9c3e6104516de68,kaggle:d9c3e6104516de68,AI_for_Art
 val,kaggle,clean,kaggle:file:bdad9acb0086568b,kaggle:bdad9acb0086568b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images3.jpg,,,
 val,kaggle,clean,kaggle:file:0261432055bdaeb8,kaggle:0261432055bdaeb8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images31.jpg,,,
 val,kaggle,clean,kaggle:file:217d42f3bb1177cc,kaggle:217d42f3bb1177cc,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images9.jpg,,,
+val,nga,clean,nga:1122,nga:1122,images/nga_1122.jpg,,Luke White,Gilbert Stuart
+val,nga,clean,nga:1135,nga:1135,images/nga_1135.jpg,,A Gentleman of the Morris Family,John Wollaston
+val,nga,clean,nga:1150,nga:1150,images/nga_1150.jpg,,View near Epernon,Jean-Baptiste-Camille Corot
 val,nga,clean,nga:12147,nga:12147,images/nga_12147.jpg,,Circe and Her Lovers in a Landscape,Dosso Dossi
+val,nga,clean,nga:121618,nga:121618,images/nga_121618.jpg,,"The Artist Sketching at Mount Desert, Maine",Sanford Robinson Gifford
 val,nga,clean,nga:124519,nga:124519,images/nga_124519.jpg,,Niche with Falconry Gear,Christoffel Pierson
+val,nga,clean,nga:131028,nga:131028,images/nga_131028.jpg,,Young Girl with an Apron,Berthe Morisot
+val,nga,clean,nga:176848,nga:176848,images/nga_176848.jpg,,Sunlight,Théodore Rousseau
+val,nga,clean,nga:195003,nga:195003,images/nga_195003.jpg,,Henry Clay,Charles Bird King
 val,nga,clean,nga:195807,nga:195807,images/nga_195807.jpg,,Notre Dame de Paris,Robert William Vonnoh
+val,nga,clean,nga:214255,nga:214255,images/nga_214255.jpg,,Trailing Arbutus,Fidelia Bridges
+val,nga,clean,nga:214903,nga:214903,images/nga_214903.jpg,,Peonies in a Vase,Charles Ethan Porter
+val,nga,clean,nga:217102,nga:217102,images/nga_217102.jpg,,Still Life with Flowers Surrounded by Insects and a Snail,Clara Peeters
+val,nga,clean,nga:3199,nga:3199,images/nga_3199.jpg,,Portrait of a Nobleman,French 16th Century
 val,nga,clean,nga:32577,nga:32577,images/nga_32577.jpg,,Lady with a Harp: Eliza Ridgely,Thomas Sully
 val,nga,clean,nga:41625,nga:41625,images/nga_41625.jpg,,Saint James Minor,Master of Saint Francis
+val,nga,clean,nga:41688,nga:41688,images/nga_41688.jpg,,The Death of Saint Anthony,Master of the Osservanza (Sano di Pietro?)
 val,nga,clean,nga:42398,nga:42398,images/nga_42398.jpg,,Portrait of a Man,Attributed to Bartholomaeus Bruyn the Elder
+val,nga,clean,nga:42473,nga:42473,images/nga_42473.jpg,,Little Girl with Pet Rabbit,Sturtevant J. Hamblin
 val,nga,clean,nga:42483,nga:42483,images/nga_42483.jpg,,Samuel Griffin,Attributed to William Dunlap
+val,nga,clean,nga:42493,nga:42493,images/nga_42493.jpg,,Imaginary Regatta of America's Cup Winners,American 19th Century
+val,nga,clean,nga:42921,nga:42921,images/nga_42921.jpg,,Captain Robert Calder,Lemuel Francis Abbott
+val,nga,clean,nga:45853,nga:45853,images/nga_45853.jpg,,U.S. Mail Boat,Leila T. Bauman
+val,nga,clean,nga:45866,nga:45866,images/nga_45866.jpg,,Château Noir,Paul Cezanne
+val,nga,clean,nga:46056,nga:46056,images/nga_46056.jpg,,Saint Peter,Studio of Sir Peter Paul Rubens
+val,nga,clean,nga:46092,nga:46092,images/nga_46092.jpg,,Lieutenant-General Sir Thomas Picton,Sir William Beechey
 val,nga,clean,nga:46111,nga:46111,images/nga_46111.jpg,,Saint Helena,Cima da Conegliano
+val,nga,clean,nga:46149,nga:46149,images/nga_46149.jpg,,Ceres (Summer),Antoine Watteau
 val,nga,clean,nga:46191,nga:46191,images/nga_46191.jpg,,Three Figures Dressed for a Masquerade,Louis-Joseph Le Lorrain
+val,nga,clean,nga:46581,nga:46581,images/nga_46581.jpg,,Chrysanthemums,Unknown or Possibly American 19th Century
+val,nga,clean,nga:50248,nga:50248,images/nga_50248.jpg,,Still Life: Flowers,Henri de Saint-Jean
 val,nga,clean,nga:50501,nga:50501,images/nga_50501.jpg,,"Grassy Bluffs, Upper Missouri",George Catlin
+val,nga,clean,nga:50568,nga:50568,images/nga_50568.jpg,,A Fight with Peccaries - Caribbe,George Catlin
+val,nga,clean,nga:51136,nga:51136,images/nga_51136.jpg,,Mlle Charlotte Berthier,Auguste Renoir
 val,nga,clean,nga:52160,nga:52160,images/nga_52160.jpg,,Yacht Basin at Trouville-Deauville,Eugène Boudin
+val,nga,clean,nga:52203,nga:52203,images/nga_52203.jpg,,Regatta at Argenteuil,Auguste Renoir
+val,nga,clean,nga:53124,nga:53124,images/nga_53124.jpg,,Still Life with a White Mug,Jean Siméon Chardin
+val,nga,clean,nga:53140,nga:53140,images/nga_53140.jpg,,Lady with a Dog,Henri de Toulouse-Lautrec
 val,nga,clean,nga:53585,nga:53585,images/nga_53585.jpg,,The Leland Sisters,Thomas Sully
 val,nga,clean,nga:55818,nga:55818,images/nga_55818.jpg,,The Sanctuary of Hercules,Arnold Böcklin
+val,nga,clean,nga:56394,nga:56394,images/nga_56394.jpg,,Lady Borlase,Gerard Soest
+val,nga,clean,nga:61253,nga:61253,images/nga_61253.jpg,,Tropical Forest with Monkeys,Henri Rousseau
+val,nga,clean,nga:71868,nga:71868,images/nga_71868.jpg,,Saint Anthony Abbot and Saint Bernardino of Siena,Jacopo Bellini
+val,nga,clean,nga:75164,nga:75164,images/nga_75164.jpg,,The Levite at Gibeah,Gerbrand van den Eeckhout
 val,wikiart,clean,wikiart:wikiart_00000001,wikiart:wikiart_00000001,images/wikiart_00000001.jpg,,,rembrandt
 val,wikiart,clean,wikiart:wikiart_00000019,wikiart:wikiart_00000019,images/wikiart_00000019.jpg,,,gustave-dore
 val,wikiart,clean,wikiart:wikiart_00000040,wikiart:wikiart_00000040,images/wikiart_00000040.jpg,,,pierre-auguste-renoir
@@ -152,3 +183,130 @@ val,wikiart,clean,wikiart:wikiart_00000775,wikiart:wikiart_00000775,images/wikia
 val,wikiart,clean,wikiart:wikiart_00000782,wikiart:wikiart_00000782,images/wikiart_00000782.jpg,,,pierre-auguste-renoir
 val,wikiart,clean,wikiart:wikiart_00000789,wikiart:wikiart_00000789,images/wikiart_00000789.jpg,,,childe-hassam
 val,wikiart,clean,wikiart:wikiart_00000798,wikiart:wikiart_00000798,images/wikiart_00000798.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00000800,wikiart:wikiart_00000800,images/wikiart_00000800.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000808,wikiart:wikiart_00000808,images/wikiart_00000808.jpg,,,boris-kustodiev
+val,wikiart,clean,wikiart:wikiart_00000809,wikiart:wikiart_00000809,images/wikiart_00000809.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000813,wikiart:wikiart_00000813,images/wikiart_00000813.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000836,wikiart:wikiart_00000836,images/wikiart_00000836.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00000845,wikiart:wikiart_00000845,images/wikiart_00000845.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00000847,wikiart:wikiart_00000847,images/wikiart_00000847.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000861,wikiart:wikiart_00000861,images/wikiart_00000861.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000887,wikiart:wikiart_00000887,images/wikiart_00000887.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00000900,wikiart:wikiart_00000900,images/wikiart_00000900.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000913,wikiart:wikiart_00000913,images/wikiart_00000913.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000922,wikiart:wikiart_00000922,images/wikiart_00000922.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000924,wikiart:wikiart_00000924,images/wikiart_00000924.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00000932,wikiart:wikiart_00000932,images/wikiart_00000932.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00000944,wikiart:wikiart_00000944,images/wikiart_00000944.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000950,wikiart:wikiart_00000950,images/wikiart_00000950.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00000952,wikiart:wikiart_00000952,images/wikiart_00000952.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000963,wikiart:wikiart_00000963,images/wikiart_00000963.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00000967,wikiart:wikiart_00000967,images/wikiart_00000967.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00000969,wikiart:wikiart_00000969,images/wikiart_00000969.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000976,wikiart:wikiart_00000976,images/wikiart_00000976.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00000988,wikiart:wikiart_00000988,images/wikiart_00000988.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00000999,wikiart:wikiart_00000999,images/wikiart_00000999.jpg,,,boris-kustodiev
+val,wikiart,clean,wikiart:wikiart_00001012,wikiart:wikiart_00001012,images/wikiart_00001012.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001013,wikiart:wikiart_00001013,images/wikiart_00001013.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001014,wikiart:wikiart_00001014,images/wikiart_00001014.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00001015,wikiart:wikiart_00001015,images/wikiart_00001015.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001042,wikiart:wikiart_00001042,images/wikiart_00001042.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001045,wikiart:wikiart_00001045,images/wikiart_00001045.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001049,wikiart:wikiart_00001049,images/wikiart_00001049.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001050,wikiart:wikiart_00001050,images/wikiart_00001050.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001067,wikiart:wikiart_00001067,images/wikiart_00001067.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001071,wikiart:wikiart_00001071,images/wikiart_00001071.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001077,wikiart:wikiart_00001077,images/wikiart_00001077.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00001079,wikiart:wikiart_00001079,images/wikiart_00001079.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001087,wikiart:wikiart_00001087,images/wikiart_00001087.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001110,wikiart:wikiart_00001110,images/wikiart_00001110.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001112,wikiart:wikiart_00001112,images/wikiart_00001112.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001118,wikiart:wikiart_00001118,images/wikiart_00001118.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00001132,wikiart:wikiart_00001132,images/wikiart_00001132.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00001141,wikiart:wikiart_00001141,images/wikiart_00001141.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00001156,wikiart:wikiart_00001156,images/wikiart_00001156.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001168,wikiart:wikiart_00001168,images/wikiart_00001168.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001196,wikiart:wikiart_00001196,images/wikiart_00001196.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00001197,wikiart:wikiart_00001197,images/wikiart_00001197.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00001213,wikiart:wikiart_00001213,images/wikiart_00001213.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001221,wikiart:wikiart_00001221,images/wikiart_00001221.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001256,wikiart:wikiart_00001256,images/wikiart_00001256.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001259,wikiart:wikiart_00001259,images/wikiart_00001259.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001260,wikiart:wikiart_00001260,images/wikiart_00001260.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00001263,wikiart:wikiart_00001263,images/wikiart_00001263.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001267,wikiart:wikiart_00001267,images/wikiart_00001267.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001269,wikiart:wikiart_00001269,images/wikiart_00001269.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00001275,wikiart:wikiart_00001275,images/wikiart_00001275.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00001285,wikiart:wikiart_00001285,images/wikiart_00001285.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001306,wikiart:wikiart_00001306,images/wikiart_00001306.jpg,,,Unknown Artist
+val,wikiart,clean,wikiart:wikiart_00001323,wikiart:wikiart_00001323,images/wikiart_00001323.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00001325,wikiart:wikiart_00001325,images/wikiart_00001325.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001327,wikiart:wikiart_00001327,images/wikiart_00001327.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00001335,wikiart:wikiart_00001335,images/wikiart_00001335.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001336,wikiart:wikiart_00001336,images/wikiart_00001336.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001354,wikiart:wikiart_00001354,images/wikiart_00001354.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001356,wikiart:wikiart_00001356,images/wikiart_00001356.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001372,wikiart:wikiart_00001372,images/wikiart_00001372.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001379,wikiart:wikiart_00001379,images/wikiart_00001379.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001393,wikiart:wikiart_00001393,images/wikiart_00001393.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001394,wikiart:wikiart_00001394,images/wikiart_00001394.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001414,wikiart:wikiart_00001414,images/wikiart_00001414.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001415,wikiart:wikiart_00001415,images/wikiart_00001415.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001423,wikiart:wikiart_00001423,images/wikiart_00001423.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00001436,wikiart:wikiart_00001436,images/wikiart_00001436.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001459,wikiart:wikiart_00001459,images/wikiart_00001459.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001464,wikiart:wikiart_00001464,images/wikiart_00001464.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001467,wikiart:wikiart_00001467,images/wikiart_00001467.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001469,wikiart:wikiart_00001469,images/wikiart_00001469.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001480,wikiart:wikiart_00001480,images/wikiart_00001480.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001483,wikiart:wikiart_00001483,images/wikiart_00001483.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001490,wikiart:wikiart_00001490,images/wikiart_00001490.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001497,wikiart:wikiart_00001497,images/wikiart_00001497.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001502,wikiart:wikiart_00001502,images/wikiart_00001502.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001537,wikiart:wikiart_00001537,images/wikiart_00001537.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001541,wikiart:wikiart_00001541,images/wikiart_00001541.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001542,wikiart:wikiart_00001542,images/wikiart_00001542.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00001554,wikiart:wikiart_00001554,images/wikiart_00001554.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001563,wikiart:wikiart_00001563,images/wikiart_00001563.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00001567,wikiart:wikiart_00001567,images/wikiart_00001567.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001574,wikiart:wikiart_00001574,images/wikiart_00001574.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001598,wikiart:wikiart_00001598,images/wikiart_00001598.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001600,wikiart:wikiart_00001600,images/wikiart_00001600.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00001603,wikiart:wikiart_00001603,images/wikiart_00001603.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001614,wikiart:wikiart_00001614,images/wikiart_00001614.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00001636,wikiart:wikiart_00001636,images/wikiart_00001636.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00001648,wikiart:wikiart_00001648,images/wikiart_00001648.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001649,wikiart:wikiart_00001649,images/wikiart_00001649.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00001658,wikiart:wikiart_00001658,images/wikiart_00001658.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001660,wikiart:wikiart_00001660,images/wikiart_00001660.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001684,wikiart:wikiart_00001684,images/wikiart_00001684.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001692,wikiart:wikiart_00001692,images/wikiart_00001692.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001715,wikiart:wikiart_00001715,images/wikiart_00001715.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001730,wikiart:wikiart_00001730,images/wikiart_00001730.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001733,wikiart:wikiart_00001733,images/wikiart_00001733.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001763,wikiart:wikiart_00001763,images/wikiart_00001763.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001766,wikiart:wikiart_00001766,images/wikiart_00001766.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001776,wikiart:wikiart_00001776,images/wikiart_00001776.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001815,wikiart:wikiart_00001815,images/wikiart_00001815.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001833,wikiart:wikiart_00001833,images/wikiart_00001833.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001846,wikiart:wikiart_00001846,images/wikiart_00001846.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00001848,wikiart:wikiart_00001848,images/wikiart_00001848.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001851,wikiart:wikiart_00001851,images/wikiart_00001851.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001862,wikiart:wikiart_00001862,images/wikiart_00001862.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001894,wikiart:wikiart_00001894,images/wikiart_00001894.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001900,wikiart:wikiart_00001900,images/wikiart_00001900.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001908,wikiart:wikiart_00001908,images/wikiart_00001908.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001913,wikiart:wikiart_00001913,images/wikiart_00001913.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001917,wikiart:wikiart_00001917,images/wikiart_00001917.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001922,wikiart:wikiart_00001922,images/wikiart_00001922.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001928,wikiart:wikiart_00001928,images/wikiart_00001928.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001935,wikiart:wikiart_00001935,images/wikiart_00001935.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00001942,wikiart:wikiart_00001942,images/wikiart_00001942.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001946,wikiart:wikiart_00001946,images/wikiart_00001946.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001959,wikiart:wikiart_00001959,images/wikiart_00001959.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001961,wikiart:wikiart_00001961,images/wikiart_00001961.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001971,wikiart:wikiart_00001971,images/wikiart_00001971.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00001973,wikiart:wikiart_00001973,images/wikiart_00001973.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001977,wikiart:wikiart_00001977,images/wikiart_00001977.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001986,wikiart:wikiart_00001986,images/wikiart_00001986.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001991,wikiart:wikiart_00001991,images/wikiart_00001991.jpg,,,albrecht-durer
