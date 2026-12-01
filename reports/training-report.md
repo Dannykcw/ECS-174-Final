@@ -4,9 +4,9 @@
 > allows AI for implementation only, so the 4-page PDF must be written by hand. Use this as a
 > source of numbers, figures and findings — do not paste it.
 >
-> Generated 2026-11-30 from `notebooks/crack_focused_model.ipynb`. Every number traces to
-> `checkpoints/crack_focused/test_summary.csv`, `test_results.csv` (1,080 test patches × 6
-> methods) or the per-epoch `*_history.json`.
+> Generated 2026-11-30 from `notebooks/crack_focused_model.ipynb` and
+> `notebooks/crack_focused_model_v2.ipynb`. Every number traces to a `test_summary.csv`,
+> `test_results.csv` or per-epoch `*_history.json` under `reports/` and `reports/v2/`.
 
 ## What was run
 
@@ -115,6 +115,73 @@ are uniform, so this is not a domain artifact of one collection.
 `masked_residual` is worse on whole-image PSNR for 27 patches while never being worse inside the
 mask — consistent with it trading a little global fidelity for local repair.
 
+## v2: detect, then repair
+
+A second notebook adds a **gated** architecture with a segmentation head that predicts the damage
+map, plus an **edge-preservation** loss term on real edges outside the damage, and optional Sobel
+and SSIM terms. Three experiments, 60 epochs each, same seed, schedule and corpus as above:
+
+| run | arch | seg | grad | ssim | isolates |
+|---|---|---|---|---|---|
+| `v2_gated` | gated | 1.0 | — | — | gating + damage detection |
+| `v2_ungated` | residual | — | — | — | the edge loss **without** gating |
+| `v2_gated_sharp` | gated | 1.0 | 1.0 | 0.5 | the sharpness terms |
+
+### Results
+
+This table re-scores **every** model, old and new, under one set of metrics, so it supersedes the
+earlier table for cross-model comparison. Note its "L1 inside damage" uses a dilated mask and is
+therefore not numerically identical to the "L1 inside mask" column above.
+
+| method | PSNR ↑ | SSIM ↑ | L1 inside damage ↓ | L1 real edges ↓ | L1 undamaged ↓ | sharpness (1 = clean) |
+|---|---|---|---|---|---|---|
+| identity | 22.15 | 0.665 | 0.1279 | 0.0664 | 0.0706 | 0.899 |
+| median 5×5 | 21.02 | 0.586 | 0.1242 | 0.0809 | 0.0804 | 0.451 |
+| inpaint, oracle mask | 22.47 | 0.673 | 0.0904 | 0.0664 | 0.0706 | 0.858 |
+| `original` | 25.10 | 0.809 | 0.1091 | 0.0444 | 0.0441 | 1.029 |
+| `v1` (masked_residual) | 28.12 | 0.853 | 0.0419 | 0.0360 | 0.0318 | 0.907 |
+| `v2_gated` | 27.41 | 0.727 | 0.0438 | 0.0377 | 0.0359 | 0.960 |
+| **`v2_ungated`** | **29.57** | **0.877** | 0.0429 | **0.0283** | **0.0264** | 0.957 |
+| `v2_gated_sharp` | 28.75 | 0.849 | **0.0418** | 0.0323 | 0.0300 | 0.896 |
+
+**`v2_ungated` is the best model.** Top PSNR, SSIM, real-edge error and undamaged-region error:
+**+1.45 dB** and **21% better on edges** than v1 — and it is the simplest of the three v2 variants.
+
+### The gating is a regression, and the ablation shows why that claim is safe
+
+`v2_gated` is the weakest v2 variant — 27.41 dB and SSIM **0.727**, *below* v1's 0.853 — while its
+segmentation head locates damage perfectly competently: **precision 0.830, recall 0.812, IoU 0.701**.
+So detection is not the problem. The gate multiplies the predicted correction by that mask, so every
+detection error reaches the output directly, and at `base=32` the head competes with the restoration
+task for capacity.
+
+`v2_ungated` is the control that makes this conclusive: it keeps v2's edge-preservation loss and
+drops the gating, and it wins. **What v2 actually buys is the loss term, not the architecture it was
+designed around.** This is the ablation doing its job — without `v2_ungated` the obvious reading
+would have been "v2 beats v1, so gating works."
+
+### The sharpness terms half-work
+
+`v2_gated_sharp` recovers most of the SSIM the gating costs (0.727 → **0.849**) and takes the best
+inside-damage score (0.0418). But its global sharpness is **0.896** against plain `v2_gated`'s
+**0.960** — *softer*, the opposite of the terms' intent. The SSIM term appears to reward smoothing.
+Worth reporting precisely because it is counterintuitive.
+
+### v1's softness is confirmed and fixed
+
+Sharpness is output/clean gradient energy, where 1.0 is as sharp as the original. v1 sits at
+**0.907**; `v2_ungated` reaches **0.957**. The limitation identified in v1 is largely resolved.
+
+### A caution: the two metrics disagree on full paintings
+
+Scored on 18 whole paintings (`data/eval/gallery-v2/`), mean L1 inside the mask is **v1 0.0652**,
+`v2_ungated` 0.0715, `v2_gated_sharp` 0.0723, `v2_gated` 0.0731 — v1 wins. That metric scores only
+damaged pixels, the one axis where v1 was already strong, and ignores the edge, undamaged-region and
+sharpness advantages where `v2_ungated` wins decisively. Visually `v2_ungated` is clearly closer to
+truth: on the Botticelli panel v1 renders the stone arch grey-blue while `v2_ungated` gets it brown,
+matching the target. Lead with `v2_ungated`, and state honestly that v1 edges it on the mask-only
+measure.
+
 ## Qualitative findings
 
 Verified by inspecting full paintings (`data/eval/compare/`, panels
@@ -174,12 +241,20 @@ given one, which is what makes beating it meaningful.
 
 **Softness.** See the qualitative section — no high-frequency fidelity term is used.
 
-**Tile-boundary and hallucination artifacts** appear when `plain` runs on full paintings at 1024px
-via 256px tiles with feathered overlap. Both models were trained only at 256px.
+**The models are scale-specific**, which is the dominant full-painting artifact and was initially
+mis-attributed to tile boundaries. Damage geometry in `src/augmentation.py` scales with image size
+(`width = max(1, round(scale / 128))` for scratches), so a 1280px painting gets **8–10px** strokes
+against the **2px** seen in 256px training crops. Rendered at native size, both models degrade and
+on the largest paintings do worse than doing nothing. Normalising paintings to a ~320px short side,
+so strokes are ~2px, removes the effect entirely: over the same 18 paintings, mean L1 inside the
+mask goes identity 0.1529 → plain 0.1124 → v1 0.0652, with no regressions. Real craquelure is a few
+pixels wide regardless of scan resolution, so a deployed system needs multi-scale training or a
+fixed working resolution. Evidence: `data/eval/gallery/01-full-paintings/` versus
+`02-full-oversized/`.
 
 ## Figures
 
-In `reports/figures/`, produced by the notebook:
+In `reports/figures/` (v1) and `reports/figures-v2/` (v2), produced by the notebooks:
 
 | file | what it shows |
 |---|---|
@@ -190,6 +265,9 @@ In `reports/figures/`, produced by the notebook:
 | `fig_failures_mask.png` | worst patches by inside-mask error against identity |
 | `fig_failures_psnr.png` | worst patches by PSNR drop against identity |
 | `fig_real_damage.png` | both models on genuinely damaged paintings (no ground truth) |
+| `figures-v2/fig_damage_detection.png` | how well `v2_gated` *finds* the damage (precision/recall/IoU) |
+| `figures-v2/fig_fix_vs_preserve.png` | repairing damage vs preserving real lines, per patch |
+| `figures-v2/fig_failures_edges.png` | worst patches for edge preservation |
 
 ## Reproduction
 
@@ -197,7 +275,8 @@ In `reports/figures/`, produced by the notebook:
 make venv
 make data                      # wikiart + nga downloads, then splits
 make damage RECIPES=light,medium,heavy
-python -m nbclient notebooks/crack_focused_model.ipynb
+python -m nbclient notebooks/crack_focused_model.ipynb      # plain, masked_residual (v1)
+python -m nbclient notebooks/crack_focused_model_v2.ipynb   # the three v2 variants
 ```
 
 Settings live in the notebook's first code cell. `EPOCHS = 60`, `RESUME = True`; raise `EPOCHS`
