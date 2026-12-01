@@ -9,6 +9,10 @@ BIN           := .venv/bin
 PY            := $(BIN)/python
 DATA          ?= data
 RECIPE        ?= medium
+# Set RECIPES to sample a severity per patch, e.g. RECIPES=light,medium,heavy.
+# Overrides RECIPE. Each patch records the one it drew, so evaluation can group
+# by damage level instead of assuming a single one.
+RECIPES       ?=
 PATCHES       ?= 4
 CROP          ?= 256
 SEED          ?= 42
@@ -22,6 +26,7 @@ ROOTS         ?= nga=$(DATA)/raw/nga wikiart=$(DATA)/raw/wikiart kaggle=$(DATA)/
 # split_data.py refuses to overwrite fixed evaluation splits; pass
 # SPLIT_FLAGS=--force deliberately when the sources have changed.
 SPLIT_FLAGS   ?=
+DAMAGE_FLAGS  ?=
 # Files this half of the project owns; lint and typecheck stay scoped to them
 # so a teammate's work in progress never fails our checks.
 OWNED         := src/augmentation.py src/dataset.py scripts/make_damaged.py tests
@@ -88,8 +93,9 @@ splits: ## build painting-level train/val/test manifests
 
 damage: ## generate the damaged/clean/mask corpus
 	$(PY) scripts/make_damaged.py --manifest $(DATA)/splits/all.csv --roots $(ROOTS) \
-		--output $(DATA)/damaged --recipe $(RECIPE) --patches-per-image $(PATCHES) \
-		--crop-size $(CROP) --seed $(SEED) --limit $(LIMIT)
+		--output $(DATA)/damaged --recipe $(RECIPE) $(if $(RECIPES),--recipes $(RECIPES)) \
+		--patches-per-image $(PATCHES) --crop-size $(CROP) --seed $(SEED) \
+		--limit $(LIMIT) $(DAMAGE_FLAGS)
 
 sample: ## regenerate a 6-image sample for eyeballing
 	$(PY) scripts/make_damaged.py --manifest $(DATA)/splits/all.csv --roots $(ROOTS) \

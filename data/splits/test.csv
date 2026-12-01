@@ -53,22 +53,60 @@ test,kaggle,clean,kaggle:file:69732d8aff8034e1,kaggle:69732d8aff8034e1,AI_for_Ar
 test,kaggle,clean,kaggle:file:6a704b0a808444bb,kaggle:6a704b0a808444bb,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/il_570xN.1851005852_8zzr.jpg,,,
 test,kaggle,clean,kaggle:file:57d4708b46bd364c,kaggle:57d4708b46bd364c,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images33.jpg,,,
 test,kaggle,clean,kaggle:file:5b8c5c8b215dac73,kaggle:5b8c5c8b215dac73,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/large-oil-paintings-686314.jpg,,,
+test,nga,clean,nga:102,nga:102,images/nga_102.jpg,,Lady Elizabeth Delmé and Her Children,Sir Joshua Reynolds
+test,nga,clean,nga:110263,nga:110263,images/nga_110263.jpg,,Rowing Scene: Crowds Watching from the River Banks,Émile Lévy
+test,nga,clean,nga:110274,nga:110274,images/nga_110274.jpg,,Nora McMullen Mellon (Mrs. Andrew W. Mellon),James Jebusa Shannon
+test,nga,clean,nga:1126,nga:1126,images/nga_1126.jpg,,Ann Biddle Hopkinson (Mrs. Francis Hopkinson),Thomas Sully
+test,nga,clean,nga:1149,nga:1149,images/nga_1149.jpg,,The Forest of Coubron,Jean-Baptiste-Camille Corot
+test,nga,clean,nga:1190,nga:1190,images/nga_1190.jpg,,Portrait of a Young Woman,Florentine 16th Century
+test,nga,clean,nga:1211,nga:1211,images/nga_1211.jpg,,The Dancer,Auguste Renoir
 test,nga,clean,nga:12145,nga:12145,images/nga_12145.jpg,,Madonna and Child with Angels,Attributed to Sandro Botticelli
 test,nga,clean,nga:1226,nga:1226,images/nga_1226.jpg,,The Junction of the Thames and the Medway,Joseph Mallord William Turner
 test,nga,clean,nga:1235,nga:1235,images/nga_1235.jpg,,Portrait of a Young Man,Venetian 16th Century
 test,nga,clean,nga:139765,nga:139765,images/nga_139765.jpg,,Alexander Condemning False Praise,Francesco de Mura
 test,nga,clean,nga:154657,nga:154657,images/nga_154657.jpg,,"The Nativity, with God the Father Surrounded by Angels and Cherubim",Francesco di Giorgio Martini
 test,nga,clean,nga:164955,nga:164955,images/nga_164955.jpg,,Riders on the Beach at Dieppe,René Pierre Charles Princeteau
+test,nga,clean,nga:166465,nga:166465,images/nga_166465.jpg,,Richard Mentor Johnson,John Neagle
+test,nga,clean,nga:166494,nga:166494,images/nga_166494.jpg,,The New York Window,Childe Hassam
 test,nga,clean,nga:195106,nga:195106,images/nga_195106.jpg,,The Vision and Inspiration (Joan of Arc series: I),Louis Maurice Boutet de Monvel
 test,nga,clean,nga:195698,nga:195698,images/nga_195698.jpg,,Samuel McKenney,George Cooke
+test,nga,clean,nga:206071,nga:206071,images/nga_206071.jpg,,The Annunciation with Saint Francis and Saint Louis of Toulouse [four panels],Cosmè Tura
+test,nga,clean,nga:214114,nga:214114,images/nga_214114.jpg,,"Still Life, Wineglass, Two Peaches",Robert Spear Dunning
+test,nga,clean,nga:220,nga:220,images/nga_220.jpg,,Ugolino Martelli,Florentine 16th Century
+test,nga,clean,nga:32682,nga:32682,images/nga_32682.jpg,,Family Portrait,François-Hubert Drouais
+test,nga,clean,nga:32696,nga:32696,images/nga_32696.jpg,,Madame Moitessier,Jean-Auguste-Dominique Ingres
 test,nga,clean,nga:34151,nga:34151,images/nga_34151.jpg,,John Stevens (?),John Wollaston
+test,nga,clean,nga:35082,nga:35082,images/nga_35082.jpg,,Allegory,Pietro degli Ingannati
 test,nga,clean,nga:41605,nga:41605,images/nga_41605.jpg,,Picnic after the Hunt,Nicolas Lancret
+test,nga,clean,nga:41663,nga:41663,images/nga_41663.jpg,,The Marriage of the Virgin,Bernard van Orley
+test,nga,clean,nga:42452,nga:42452,images/nga_42452.jpg,,The Sargent Family,American 19th Century
+test,nga,clean,nga:42927,nga:42927,images/nga_42927.jpg,,Moonlight,Julian Alden Weir
+test,nga,clean,nga:43704,nga:43704,images/nga_43704.jpg,,Agostino Barbarigo,Follower of Veronese
+test,nga,clean,nga:45,nga:45,images/nga_45.jpg,,The Finding of Moses,Veronese
+test,nga,clean,nga:46436,nga:46436,images/nga_46436.jpg,,Margaretha Boghe,Joos van Cleve
+test,nga,clean,nga:46524,nga:46524,images/nga_46524.jpg,,"Rouen Cathedral, West Façade",Claude Monet
 test,nga,clean,nga:46557,nga:46557,images/nga_46557.jpg,,Blue Morning,George Bellows
 test,nga,clean,nga:46677,nga:46677,images/nga_46677.jpg,,Spring Woods,Henry Ward Ranger
+test,nga,clean,nga:47,nga:47,images/nga_47.jpg,,The Nativity,Petrus Christus
+test,nga,clean,nga:50372,nga:50372,images/nga_50372.jpg,,Pawnee Indians Approaching Buffalo,George Catlin
+test,nga,clean,nga:50378,nga:50378,images/nga_50378.jpg,,Facsimile of an Omaha Robe,George Catlin
 test,nga,clean,nga:50508,nga:50508,images/nga_50508.jpg,,An Apachee Village,George Catlin
+test,nga,clean,nga:50544,nga:50544,images/nga_50544.jpg,,Three Omagua Men,George Catlin
+test,nga,clean,nga:50653,nga:50653,images/nga_50653.jpg,,Buffalo Lancing in the Snow Drifts - Sioux,George Catlin
+test,nga,clean,nga:52212,nga:52212,images/nga_52212.jpg,,Woman in a Park,Auguste Renoir
+test,nga,clean,nga:52279,nga:52279,images/nga_52279.jpg,,Rotterdam Ferry-Boat,Joseph Mallord William Turner
+test,nga,clean,nga:52623,nga:52623,images/nga_52623.jpg,,Vista from a Grotto,David Teniers the Younger
 test,nga,clean,nga:53130,nga:53130,images/nga_53130.jpg,,Parau na te Varua ino (Words of the Devil),Paul Gauguin
 test,nga,clean,nga:56101,nga:56101,images/nga_56101.jpg,,Fantômas,Juan Gris
+test,nga,clean,nga:56574,nga:56574,images/nga_56574.jpg,,Beach at Beverly,John Frederick Kensett
 test,nga,clean,nga:57102,nga:57102,images/nga_57102.jpg,,Wooded Landscape with Travelers,Adam Pynacker
+test,nga,clean,nga:59929,nga:59929,images/nga_59929.jpg,,Portrait of a Man in Red,The Sherman Limner
+test,nga,clean,nga:59939,nga:59939,images/nga_59939.jpg,,Lady Wearing a Large White Cap,American 18th Century
+test,nga,clean,nga:61361,nga:61361,images/nga_61361.jpg,,Coast of Brittany,Eugène Boudin
+test,nga,clean,nga:61375,nga:61375,images/nga_61375.jpg,,The Cradle - Camille with the Artist's Son Jean,Claude Monet
+test,nga,clean,nga:71554,nga:71554,images/nga_71554.jpg,,View of an Italian Port,Nicolaes Pietersz Berchem
+test,nga,clean,nga:72037,nga:72037,images/nga_72037.jpg,,The Martyrdom of Saint Bartholomew,Jusepe de Ribera
+test,nga,clean,nga:80803,nga:80803,images/nga_80803.jpg,,Silvio with the Wounded Dorinda,Louis Vallée
 test,wikiart,clean,wikiart:wikiart_00000003,wikiart:wikiart_00000003,images/wikiart_00000003.jpg,,,pierre-auguste-renoir
 test,wikiart,clean,wikiart:wikiart_00000011,wikiart:wikiart_00000011,images/wikiart_00000011.jpg,,,nicholas-roerich
 test,wikiart,clean,wikiart:wikiart_00000016,wikiart:wikiart_00000016,images/wikiart_00000016.jpg,,,vincent-van-gogh
@@ -153,3 +191,114 @@ test,wikiart,clean,wikiart:wikiart_00000791,wikiart:wikiart_00000791,images/wiki
 test,wikiart,clean,wikiart:wikiart_00000792,wikiart:wikiart_00000792,images/wikiart_00000792.jpg,,,childe-hassam
 test,wikiart,clean,wikiart:wikiart_00000794,wikiart:wikiart_00000794,images/wikiart_00000794.jpg,,,pierre-auguste-renoir
 test,wikiart,clean,wikiart:wikiart_00000796,wikiart:wikiart_00000796,images/wikiart_00000796.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00000824,wikiart:wikiart_00000824,images/wikiart_00000824.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00000825,wikiart:wikiart_00000825,images/wikiart_00000825.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00000839,wikiart:wikiart_00000839,images/wikiart_00000839.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00000854,wikiart:wikiart_00000854,images/wikiart_00000854.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00000871,wikiart:wikiart_00000871,images/wikiart_00000871.jpg,,,raphael-kirchner
+test,wikiart,clean,wikiart:wikiart_00000885,wikiart:wikiart_00000885,images/wikiart_00000885.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00000894,wikiart:wikiart_00000894,images/wikiart_00000894.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00000897,wikiart:wikiart_00000897,images/wikiart_00000897.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00000926,wikiart:wikiart_00000926,images/wikiart_00000926.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00000945,wikiart:wikiart_00000945,images/wikiart_00000945.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00000951,wikiart:wikiart_00000951,images/wikiart_00000951.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00000956,wikiart:wikiart_00000956,images/wikiart_00000956.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00000968,wikiart:wikiart_00000968,images/wikiart_00000968.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00000984,wikiart:wikiart_00000984,images/wikiart_00000984.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00000986,wikiart:wikiart_00000986,images/wikiart_00000986.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00000990,wikiart:wikiart_00000990,images/wikiart_00000990.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001001,wikiart:wikiart_00001001,images/wikiart_00001001.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001005,wikiart:wikiart_00001005,images/wikiart_00001005.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001020,wikiart:wikiart_00001020,images/wikiart_00001020.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001029,wikiart:wikiart_00001029,images/wikiart_00001029.jpg,,,edgar-degas
+test,wikiart,clean,wikiart:wikiart_00001034,wikiart:wikiart_00001034,images/wikiart_00001034.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001057,wikiart:wikiart_00001057,images/wikiart_00001057.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001061,wikiart:wikiart_00001061,images/wikiart_00001061.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001126,wikiart:wikiart_00001126,images/wikiart_00001126.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001133,wikiart:wikiart_00001133,images/wikiart_00001133.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001147,wikiart:wikiart_00001147,images/wikiart_00001147.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001153,wikiart:wikiart_00001153,images/wikiart_00001153.jpg,,,salvador-dali
+test,wikiart,clean,wikiart:wikiart_00001162,wikiart:wikiart_00001162,images/wikiart_00001162.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001171,wikiart:wikiart_00001171,images/wikiart_00001171.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001188,wikiart:wikiart_00001188,images/wikiart_00001188.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001211,wikiart:wikiart_00001211,images/wikiart_00001211.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001214,wikiart:wikiart_00001214,images/wikiart_00001214.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001215,wikiart:wikiart_00001215,images/wikiart_00001215.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001222,wikiart:wikiart_00001222,images/wikiart_00001222.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001235,wikiart:wikiart_00001235,images/wikiart_00001235.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001242,wikiart:wikiart_00001242,images/wikiart_00001242.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00001245,wikiart:wikiart_00001245,images/wikiart_00001245.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001246,wikiart:wikiart_00001246,images/wikiart_00001246.jpg,,,childe-hassam
+test,wikiart,clean,wikiart:wikiart_00001271,wikiart:wikiart_00001271,images/wikiart_00001271.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001272,wikiart:wikiart_00001272,images/wikiart_00001272.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001277,wikiart:wikiart_00001277,images/wikiart_00001277.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001293,wikiart:wikiart_00001293,images/wikiart_00001293.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001309,wikiart:wikiart_00001309,images/wikiart_00001309.jpg,,,rembrandt
+test,wikiart,clean,wikiart:wikiart_00001310,wikiart:wikiart_00001310,images/wikiart_00001310.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001318,wikiart:wikiart_00001318,images/wikiart_00001318.jpg,,,salvador-dali
+test,wikiart,clean,wikiart:wikiart_00001322,wikiart:wikiart_00001322,images/wikiart_00001322.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001329,wikiart:wikiart_00001329,images/wikiart_00001329.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001340,wikiart:wikiart_00001340,images/wikiart_00001340.jpg,,,eugene-boudin
+test,wikiart,clean,wikiart:wikiart_00001350,wikiart:wikiart_00001350,images/wikiart_00001350.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001351,wikiart:wikiart_00001351,images/wikiart_00001351.jpg,,,ivan-shishkin
+test,wikiart,clean,wikiart:wikiart_00001353,wikiart:wikiart_00001353,images/wikiart_00001353.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001365,wikiart:wikiart_00001365,images/wikiart_00001365.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001371,wikiart:wikiart_00001371,images/wikiart_00001371.jpg,,,ivan-shishkin
+test,wikiart,clean,wikiart:wikiart_00001385,wikiart:wikiart_00001385,images/wikiart_00001385.jpg,,,childe-hassam
+test,wikiart,clean,wikiart:wikiart_00001412,wikiart:wikiart_00001412,images/wikiart_00001412.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001420,wikiart:wikiart_00001420,images/wikiart_00001420.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001430,wikiart:wikiart_00001430,images/wikiart_00001430.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001455,wikiart:wikiart_00001455,images/wikiart_00001455.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001462,wikiart:wikiart_00001462,images/wikiart_00001462.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001484,wikiart:wikiart_00001484,images/wikiart_00001484.jpg,,,rembrandt
+test,wikiart,clean,wikiart:wikiart_00001488,wikiart:wikiart_00001488,images/wikiart_00001488.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001520,wikiart:wikiart_00001520,images/wikiart_00001520.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001524,wikiart:wikiart_00001524,images/wikiart_00001524.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001527,wikiart:wikiart_00001527,images/wikiart_00001527.jpg,,,edgar-degas
+test,wikiart,clean,wikiart:wikiart_00001530,wikiart:wikiart_00001530,images/wikiart_00001530.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001533,wikiart:wikiart_00001533,images/wikiart_00001533.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001538,wikiart:wikiart_00001538,images/wikiart_00001538.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001539,wikiart:wikiart_00001539,images/wikiart_00001539.jpg,,,ivan-aivazovsky
+test,wikiart,clean,wikiart:wikiart_00001546,wikiart:wikiart_00001546,images/wikiart_00001546.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001556,wikiart:wikiart_00001556,images/wikiart_00001556.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001565,wikiart:wikiart_00001565,images/wikiart_00001565.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001572,wikiart:wikiart_00001572,images/wikiart_00001572.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001578,wikiart:wikiart_00001578,images/wikiart_00001578.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001579,wikiart:wikiart_00001579,images/wikiart_00001579.jpg,,,rembrandt
+test,wikiart,clean,wikiart:wikiart_00001583,wikiart:wikiart_00001583,images/wikiart_00001583.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001593,wikiart:wikiart_00001593,images/wikiart_00001593.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001596,wikiart:wikiart_00001596,images/wikiart_00001596.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001608,wikiart:wikiart_00001608,images/wikiart_00001608.jpg,,,raphael-kirchner
+test,wikiart,clean,wikiart:wikiart_00001620,wikiart:wikiart_00001620,images/wikiart_00001620.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001629,wikiart:wikiart_00001629,images/wikiart_00001629.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001631,wikiart:wikiart_00001631,images/wikiart_00001631.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001634,wikiart:wikiart_00001634,images/wikiart_00001634.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001678,wikiart:wikiart_00001678,images/wikiart_00001678.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001697,wikiart:wikiart_00001697,images/wikiart_00001697.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001701,wikiart:wikiart_00001701,images/wikiart_00001701.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001734,wikiart:wikiart_00001734,images/wikiart_00001734.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001740,wikiart:wikiart_00001740,images/wikiart_00001740.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001754,wikiart:wikiart_00001754,images/wikiart_00001754.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001767,wikiart:wikiart_00001767,images/wikiart_00001767.jpg,,,paul-cezanne
+test,wikiart,clean,wikiart:wikiart_00001769,wikiart:wikiart_00001769,images/wikiart_00001769.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001782,wikiart:wikiart_00001782,images/wikiart_00001782.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001797,wikiart:wikiart_00001797,images/wikiart_00001797.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001798,wikiart:wikiart_00001798,images/wikiart_00001798.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001801,wikiart:wikiart_00001801,images/wikiart_00001801.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001802,wikiart:wikiart_00001802,images/wikiart_00001802.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001825,wikiart:wikiart_00001825,images/wikiart_00001825.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001835,wikiart:wikiart_00001835,images/wikiart_00001835.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001840,wikiart:wikiart_00001840,images/wikiart_00001840.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001859,wikiart:wikiart_00001859,images/wikiart_00001859.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001870,wikiart:wikiart_00001870,images/wikiart_00001870.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001871,wikiart:wikiart_00001871,images/wikiart_00001871.jpg,,,eugene-boudin
+test,wikiart,clean,wikiart:wikiart_00001886,wikiart:wikiart_00001886,images/wikiart_00001886.jpg,,,ivan-shishkin
+test,wikiart,clean,wikiart:wikiart_00001895,wikiart:wikiart_00001895,images/wikiart_00001895.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001910,wikiart:wikiart_00001910,images/wikiart_00001910.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001925,wikiart:wikiart_00001925,images/wikiart_00001925.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001937,wikiart:wikiart_00001937,images/wikiart_00001937.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001943,wikiart:wikiart_00001943,images/wikiart_00001943.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001949,wikiart:wikiart_00001949,images/wikiart_00001949.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001962,wikiart:wikiart_00001962,images/wikiart_00001962.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001993,wikiart:wikiart_00001993,images/wikiart_00001993.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00001999,wikiart:wikiart_00001999,images/wikiart_00001999.jpg,,,eugene-boudin

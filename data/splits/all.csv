@@ -53,22 +53,60 @@ test,kaggle,clean,kaggle:file:69732d8aff8034e1,kaggle:69732d8aff8034e1,AI_for_Ar
 test,kaggle,clean,kaggle:file:6a704b0a808444bb,kaggle:6a704b0a808444bb,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/il_570xN.1851005852_8zzr.jpg,,,
 test,kaggle,clean,kaggle:file:57d4708b46bd364c,kaggle:57d4708b46bd364c,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images33.jpg,,,
 test,kaggle,clean,kaggle:file:5b8c5c8b215dac73,kaggle:5b8c5c8b215dac73,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/large-oil-paintings-686314.jpg,,,
+test,nga,clean,nga:102,nga:102,images/nga_102.jpg,,Lady Elizabeth Delmé and Her Children,Sir Joshua Reynolds
+test,nga,clean,nga:110263,nga:110263,images/nga_110263.jpg,,Rowing Scene: Crowds Watching from the River Banks,Émile Lévy
+test,nga,clean,nga:110274,nga:110274,images/nga_110274.jpg,,Nora McMullen Mellon (Mrs. Andrew W. Mellon),James Jebusa Shannon
+test,nga,clean,nga:1126,nga:1126,images/nga_1126.jpg,,Ann Biddle Hopkinson (Mrs. Francis Hopkinson),Thomas Sully
+test,nga,clean,nga:1149,nga:1149,images/nga_1149.jpg,,The Forest of Coubron,Jean-Baptiste-Camille Corot
+test,nga,clean,nga:1190,nga:1190,images/nga_1190.jpg,,Portrait of a Young Woman,Florentine 16th Century
+test,nga,clean,nga:1211,nga:1211,images/nga_1211.jpg,,The Dancer,Auguste Renoir
 test,nga,clean,nga:12145,nga:12145,images/nga_12145.jpg,,Madonna and Child with Angels,Attributed to Sandro Botticelli
 test,nga,clean,nga:1226,nga:1226,images/nga_1226.jpg,,The Junction of the Thames and the Medway,Joseph Mallord William Turner
 test,nga,clean,nga:1235,nga:1235,images/nga_1235.jpg,,Portrait of a Young Man,Venetian 16th Century
 test,nga,clean,nga:139765,nga:139765,images/nga_139765.jpg,,Alexander Condemning False Praise,Francesco de Mura
 test,nga,clean,nga:154657,nga:154657,images/nga_154657.jpg,,"The Nativity, with God the Father Surrounded by Angels and Cherubim",Francesco di Giorgio Martini
 test,nga,clean,nga:164955,nga:164955,images/nga_164955.jpg,,Riders on the Beach at Dieppe,René Pierre Charles Princeteau
+test,nga,clean,nga:166465,nga:166465,images/nga_166465.jpg,,Richard Mentor Johnson,John Neagle
+test,nga,clean,nga:166494,nga:166494,images/nga_166494.jpg,,The New York Window,Childe Hassam
 test,nga,clean,nga:195106,nga:195106,images/nga_195106.jpg,,The Vision and Inspiration (Joan of Arc series: I),Louis Maurice Boutet de Monvel
 test,nga,clean,nga:195698,nga:195698,images/nga_195698.jpg,,Samuel McKenney,George Cooke
+test,nga,clean,nga:206071,nga:206071,images/nga_206071.jpg,,The Annunciation with Saint Francis and Saint Louis of Toulouse [four panels],Cosmè Tura
+test,nga,clean,nga:214114,nga:214114,images/nga_214114.jpg,,"Still Life, Wineglass, Two Peaches",Robert Spear Dunning
+test,nga,clean,nga:220,nga:220,images/nga_220.jpg,,Ugolino Martelli,Florentine 16th Century
+test,nga,clean,nga:32682,nga:32682,images/nga_32682.jpg,,Family Portrait,François-Hubert Drouais
+test,nga,clean,nga:32696,nga:32696,images/nga_32696.jpg,,Madame Moitessier,Jean-Auguste-Dominique Ingres
 test,nga,clean,nga:34151,nga:34151,images/nga_34151.jpg,,John Stevens (?),John Wollaston
+test,nga,clean,nga:35082,nga:35082,images/nga_35082.jpg,,Allegory,Pietro degli Ingannati
 test,nga,clean,nga:41605,nga:41605,images/nga_41605.jpg,,Picnic after the Hunt,Nicolas Lancret
+test,nga,clean,nga:41663,nga:41663,images/nga_41663.jpg,,The Marriage of the Virgin,Bernard van Orley
+test,nga,clean,nga:42452,nga:42452,images/nga_42452.jpg,,The Sargent Family,American 19th Century
+test,nga,clean,nga:42927,nga:42927,images/nga_42927.jpg,,Moonlight,Julian Alden Weir
+test,nga,clean,nga:43704,nga:43704,images/nga_43704.jpg,,Agostino Barbarigo,Follower of Veronese
+test,nga,clean,nga:45,nga:45,images/nga_45.jpg,,The Finding of Moses,Veronese
+test,nga,clean,nga:46436,nga:46436,images/nga_46436.jpg,,Margaretha Boghe,Joos van Cleve
+test,nga,clean,nga:46524,nga:46524,images/nga_46524.jpg,,"Rouen Cathedral, West Façade",Claude Monet
 test,nga,clean,nga:46557,nga:46557,images/nga_46557.jpg,,Blue Morning,George Bellows
 test,nga,clean,nga:46677,nga:46677,images/nga_46677.jpg,,Spring Woods,Henry Ward Ranger
+test,nga,clean,nga:47,nga:47,images/nga_47.jpg,,The Nativity,Petrus Christus
+test,nga,clean,nga:50372,nga:50372,images/nga_50372.jpg,,Pawnee Indians Approaching Buffalo,George Catlin
+test,nga,clean,nga:50378,nga:50378,images/nga_50378.jpg,,Facsimile of an Omaha Robe,George Catlin
 test,nga,clean,nga:50508,nga:50508,images/nga_50508.jpg,,An Apachee Village,George Catlin
+test,nga,clean,nga:50544,nga:50544,images/nga_50544.jpg,,Three Omagua Men,George Catlin
+test,nga,clean,nga:50653,nga:50653,images/nga_50653.jpg,,Buffalo Lancing in the Snow Drifts - Sioux,George Catlin
+test,nga,clean,nga:52212,nga:52212,images/nga_52212.jpg,,Woman in a Park,Auguste Renoir
+test,nga,clean,nga:52279,nga:52279,images/nga_52279.jpg,,Rotterdam Ferry-Boat,Joseph Mallord William Turner
+test,nga,clean,nga:52623,nga:52623,images/nga_52623.jpg,,Vista from a Grotto,David Teniers the Younger
 test,nga,clean,nga:53130,nga:53130,images/nga_53130.jpg,,Parau na te Varua ino (Words of the Devil),Paul Gauguin
 test,nga,clean,nga:56101,nga:56101,images/nga_56101.jpg,,Fantômas,Juan Gris
+test,nga,clean,nga:56574,nga:56574,images/nga_56574.jpg,,Beach at Beverly,John Frederick Kensett
 test,nga,clean,nga:57102,nga:57102,images/nga_57102.jpg,,Wooded Landscape with Travelers,Adam Pynacker
+test,nga,clean,nga:59929,nga:59929,images/nga_59929.jpg,,Portrait of a Man in Red,The Sherman Limner
+test,nga,clean,nga:59939,nga:59939,images/nga_59939.jpg,,Lady Wearing a Large White Cap,American 18th Century
+test,nga,clean,nga:61361,nga:61361,images/nga_61361.jpg,,Coast of Brittany,Eugène Boudin
+test,nga,clean,nga:61375,nga:61375,images/nga_61375.jpg,,The Cradle - Camille with the Artist's Son Jean,Claude Monet
+test,nga,clean,nga:71554,nga:71554,images/nga_71554.jpg,,View of an Italian Port,Nicolaes Pietersz Berchem
+test,nga,clean,nga:72037,nga:72037,images/nga_72037.jpg,,The Martyrdom of Saint Bartholomew,Jusepe de Ribera
+test,nga,clean,nga:80803,nga:80803,images/nga_80803.jpg,,Silvio with the Wounded Dorinda,Louis Vallée
 test,wikiart,clean,wikiart:wikiart_00000003,wikiart:wikiart_00000003,images/wikiart_00000003.jpg,,,pierre-auguste-renoir
 test,wikiart,clean,wikiart:wikiart_00000011,wikiart:wikiart_00000011,images/wikiart_00000011.jpg,,,nicholas-roerich
 test,wikiart,clean,wikiart:wikiart_00000016,wikiart:wikiart_00000016,images/wikiart_00000016.jpg,,,vincent-van-gogh
@@ -153,6 +191,117 @@ test,wikiart,clean,wikiart:wikiart_00000791,wikiart:wikiart_00000791,images/wiki
 test,wikiart,clean,wikiart:wikiart_00000792,wikiart:wikiart_00000792,images/wikiart_00000792.jpg,,,childe-hassam
 test,wikiart,clean,wikiart:wikiart_00000794,wikiart:wikiart_00000794,images/wikiart_00000794.jpg,,,pierre-auguste-renoir
 test,wikiart,clean,wikiart:wikiart_00000796,wikiart:wikiart_00000796,images/wikiart_00000796.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00000824,wikiart:wikiart_00000824,images/wikiart_00000824.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00000825,wikiart:wikiart_00000825,images/wikiart_00000825.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00000839,wikiart:wikiart_00000839,images/wikiart_00000839.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00000854,wikiart:wikiart_00000854,images/wikiart_00000854.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00000871,wikiart:wikiart_00000871,images/wikiart_00000871.jpg,,,raphael-kirchner
+test,wikiart,clean,wikiart:wikiart_00000885,wikiart:wikiart_00000885,images/wikiart_00000885.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00000894,wikiart:wikiart_00000894,images/wikiart_00000894.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00000897,wikiart:wikiart_00000897,images/wikiart_00000897.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00000926,wikiart:wikiart_00000926,images/wikiart_00000926.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00000945,wikiart:wikiart_00000945,images/wikiart_00000945.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00000951,wikiart:wikiart_00000951,images/wikiart_00000951.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00000956,wikiart:wikiart_00000956,images/wikiart_00000956.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00000968,wikiart:wikiart_00000968,images/wikiart_00000968.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00000984,wikiart:wikiart_00000984,images/wikiart_00000984.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00000986,wikiart:wikiart_00000986,images/wikiart_00000986.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00000990,wikiart:wikiart_00000990,images/wikiart_00000990.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001001,wikiart:wikiart_00001001,images/wikiart_00001001.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001005,wikiart:wikiart_00001005,images/wikiart_00001005.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001020,wikiart:wikiart_00001020,images/wikiart_00001020.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001029,wikiart:wikiart_00001029,images/wikiart_00001029.jpg,,,edgar-degas
+test,wikiart,clean,wikiart:wikiart_00001034,wikiart:wikiart_00001034,images/wikiart_00001034.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001057,wikiart:wikiart_00001057,images/wikiart_00001057.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001061,wikiart:wikiart_00001061,images/wikiart_00001061.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001126,wikiart:wikiart_00001126,images/wikiart_00001126.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001133,wikiart:wikiart_00001133,images/wikiart_00001133.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001147,wikiart:wikiart_00001147,images/wikiart_00001147.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001153,wikiart:wikiart_00001153,images/wikiart_00001153.jpg,,,salvador-dali
+test,wikiart,clean,wikiart:wikiart_00001162,wikiart:wikiart_00001162,images/wikiart_00001162.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001171,wikiart:wikiart_00001171,images/wikiart_00001171.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001188,wikiart:wikiart_00001188,images/wikiart_00001188.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001211,wikiart:wikiart_00001211,images/wikiart_00001211.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001214,wikiart:wikiart_00001214,images/wikiart_00001214.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001215,wikiart:wikiart_00001215,images/wikiart_00001215.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001222,wikiart:wikiart_00001222,images/wikiart_00001222.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001235,wikiart:wikiart_00001235,images/wikiart_00001235.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001242,wikiart:wikiart_00001242,images/wikiart_00001242.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00001245,wikiart:wikiart_00001245,images/wikiart_00001245.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001246,wikiart:wikiart_00001246,images/wikiart_00001246.jpg,,,childe-hassam
+test,wikiart,clean,wikiart:wikiart_00001271,wikiart:wikiart_00001271,images/wikiart_00001271.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001272,wikiart:wikiart_00001272,images/wikiart_00001272.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001277,wikiart:wikiart_00001277,images/wikiart_00001277.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001293,wikiart:wikiart_00001293,images/wikiart_00001293.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001309,wikiart:wikiart_00001309,images/wikiart_00001309.jpg,,,rembrandt
+test,wikiart,clean,wikiart:wikiart_00001310,wikiart:wikiart_00001310,images/wikiart_00001310.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001318,wikiart:wikiart_00001318,images/wikiart_00001318.jpg,,,salvador-dali
+test,wikiart,clean,wikiart:wikiart_00001322,wikiart:wikiart_00001322,images/wikiart_00001322.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001329,wikiart:wikiart_00001329,images/wikiart_00001329.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001340,wikiart:wikiart_00001340,images/wikiart_00001340.jpg,,,eugene-boudin
+test,wikiart,clean,wikiart:wikiart_00001350,wikiart:wikiart_00001350,images/wikiart_00001350.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001351,wikiart:wikiart_00001351,images/wikiart_00001351.jpg,,,ivan-shishkin
+test,wikiart,clean,wikiart:wikiart_00001353,wikiart:wikiart_00001353,images/wikiart_00001353.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001365,wikiart:wikiart_00001365,images/wikiart_00001365.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001371,wikiart:wikiart_00001371,images/wikiart_00001371.jpg,,,ivan-shishkin
+test,wikiart,clean,wikiart:wikiart_00001385,wikiart:wikiart_00001385,images/wikiart_00001385.jpg,,,childe-hassam
+test,wikiart,clean,wikiart:wikiart_00001412,wikiart:wikiart_00001412,images/wikiart_00001412.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001420,wikiart:wikiart_00001420,images/wikiart_00001420.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001430,wikiart:wikiart_00001430,images/wikiart_00001430.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001455,wikiart:wikiart_00001455,images/wikiart_00001455.jpg,,,marc-chagall
+test,wikiart,clean,wikiart:wikiart_00001462,wikiart:wikiart_00001462,images/wikiart_00001462.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001484,wikiart:wikiart_00001484,images/wikiart_00001484.jpg,,,rembrandt
+test,wikiart,clean,wikiart:wikiart_00001488,wikiart:wikiart_00001488,images/wikiart_00001488.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001520,wikiart:wikiart_00001520,images/wikiart_00001520.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001524,wikiart:wikiart_00001524,images/wikiart_00001524.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001527,wikiart:wikiart_00001527,images/wikiart_00001527.jpg,,,edgar-degas
+test,wikiart,clean,wikiart:wikiart_00001530,wikiart:wikiart_00001530,images/wikiart_00001530.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001533,wikiart:wikiart_00001533,images/wikiart_00001533.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001538,wikiart:wikiart_00001538,images/wikiart_00001538.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001539,wikiart:wikiart_00001539,images/wikiart_00001539.jpg,,,ivan-aivazovsky
+test,wikiart,clean,wikiart:wikiart_00001546,wikiart:wikiart_00001546,images/wikiart_00001546.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001556,wikiart:wikiart_00001556,images/wikiart_00001556.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001565,wikiart:wikiart_00001565,images/wikiart_00001565.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001572,wikiart:wikiart_00001572,images/wikiart_00001572.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001578,wikiart:wikiart_00001578,images/wikiart_00001578.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001579,wikiart:wikiart_00001579,images/wikiart_00001579.jpg,,,rembrandt
+test,wikiart,clean,wikiart:wikiart_00001583,wikiart:wikiart_00001583,images/wikiart_00001583.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001593,wikiart:wikiart_00001593,images/wikiart_00001593.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001596,wikiart:wikiart_00001596,images/wikiart_00001596.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001608,wikiart:wikiart_00001608,images/wikiart_00001608.jpg,,,raphael-kirchner
+test,wikiart,clean,wikiart:wikiart_00001620,wikiart:wikiart_00001620,images/wikiart_00001620.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001629,wikiart:wikiart_00001629,images/wikiart_00001629.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001631,wikiart:wikiart_00001631,images/wikiart_00001631.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001634,wikiart:wikiart_00001634,images/wikiart_00001634.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001678,wikiart:wikiart_00001678,images/wikiart_00001678.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001697,wikiart:wikiart_00001697,images/wikiart_00001697.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001701,wikiart:wikiart_00001701,images/wikiart_00001701.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001734,wikiart:wikiart_00001734,images/wikiart_00001734.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001740,wikiart:wikiart_00001740,images/wikiart_00001740.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001754,wikiart:wikiart_00001754,images/wikiart_00001754.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001767,wikiart:wikiart_00001767,images/wikiart_00001767.jpg,,,paul-cezanne
+test,wikiart,clean,wikiart:wikiart_00001769,wikiart:wikiart_00001769,images/wikiart_00001769.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001782,wikiart:wikiart_00001782,images/wikiart_00001782.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001797,wikiart:wikiart_00001797,images/wikiart_00001797.jpg,,,camille-pissarro
+test,wikiart,clean,wikiart:wikiart_00001798,wikiart:wikiart_00001798,images/wikiart_00001798.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001801,wikiart:wikiart_00001801,images/wikiart_00001801.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001802,wikiart:wikiart_00001802,images/wikiart_00001802.jpg,,,nicholas-roerich
+test,wikiart,clean,wikiart:wikiart_00001825,wikiart:wikiart_00001825,images/wikiart_00001825.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001835,wikiart:wikiart_00001835,images/wikiart_00001835.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001840,wikiart:wikiart_00001840,images/wikiart_00001840.jpg,,,albrecht-durer
+test,wikiart,clean,wikiart:wikiart_00001859,wikiart:wikiart_00001859,images/wikiart_00001859.jpg,,,martiros-saryan
+test,wikiart,clean,wikiart:wikiart_00001870,wikiart:wikiart_00001870,images/wikiart_00001870.jpg,,,ilya-repin
+test,wikiart,clean,wikiart:wikiart_00001871,wikiart:wikiart_00001871,images/wikiart_00001871.jpg,,,eugene-boudin
+test,wikiart,clean,wikiart:wikiart_00001886,wikiart:wikiart_00001886,images/wikiart_00001886.jpg,,,ivan-shishkin
+test,wikiart,clean,wikiart:wikiart_00001895,wikiart:wikiart_00001895,images/wikiart_00001895.jpg,,,claude-monet
+test,wikiart,clean,wikiart:wikiart_00001910,wikiart:wikiart_00001910,images/wikiart_00001910.jpg,,,pyotr-konchalovsky
+test,wikiart,clean,wikiart:wikiart_00001925,wikiart:wikiart_00001925,images/wikiart_00001925.jpg,,,john-singer-sargent
+test,wikiart,clean,wikiart:wikiart_00001937,wikiart:wikiart_00001937,images/wikiart_00001937.jpg,,,vincent-van-gogh
+test,wikiart,clean,wikiart:wikiart_00001943,wikiart:wikiart_00001943,images/wikiart_00001943.jpg,,,gustave-dore
+test,wikiart,clean,wikiart:wikiart_00001949,wikiart:wikiart_00001949,images/wikiart_00001949.jpg,,,pierre-auguste-renoir
+test,wikiart,clean,wikiart:wikiart_00001962,wikiart:wikiart_00001962,images/wikiart_00001962.jpg,,,boris-kustodiev
+test,wikiart,clean,wikiart:wikiart_00001993,wikiart:wikiart_00001993,images/wikiart_00001993.jpg,,,pablo-picasso
+test,wikiart,clean,wikiart:wikiart_00001999,wikiart:wikiart_00001999,images/wikiart_00001999.jpg,,,eugene-boudin
 train,kaggle,damaged,kaggle:file:d7f1f9db01b0edf4,kaggle:d7f1f9db01b0edf4,AI_for_Art_Restoration_2/paired_dataset_art/damaged/07_RESTORATION_BEFORE.png,,,
 train,kaggle,damaged,kaggle:file:f6347afcc0a93ede,kaggle:f6347afcc0a93ede,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Botticelli-before.png,,,
 train,kaggle,damaged,kaggle:file:cf9715c20f6e6987,kaggle:cf9715c20f6e6987,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Doc8-page-001-before.png,,,
@@ -573,91 +722,226 @@ train,kaggle,clean,kaggle:file:50327cc3565589c9,kaggle:50327cc3565589c9,AI_for_A
 train,kaggle,clean,kaggle:file:ec23f9a828292f86,kaggle:ec23f9a828292f86,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/s-l400.jpg,,,
 train,kaggle,clean,kaggle:file:fe188d5c978a70e4,kaggle:fe188d5c978a70e4,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/sm_b5df15ebabf5-revolt-of-cairo.jpg,,,
 train,kaggle,clean,kaggle:file:ef5a984e310a63d8,kaggle:ef5a984e310a63d8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/tiziano_vecellio_wikicommons_paintphotographs-1667739528.jpg,,,
+train,nga,clean,nga:101776,nga:101776,images/nga_101776.jpg,,Alexander and Bucephalus,Edgar Degas
 train,nga,clean,nga:104729,nga:104729,images/nga_104729.jpg,,Andries Stilte as a Standard Bearer,Johannes Cornelisz Verspronck
 train,nga,clean,nga:1097,nga:1097,images/nga_1097.jpg,,Leslie Pease Barnum,Frank Duveneck
 train,nga,clean,nga:109732,nga:109732,images/nga_109732.jpg,,Winter in the Country,George Henry Durrie
 train,nga,clean,nga:109784,nga:109784,images/nga_109784.jpg,,View of the Mill and Bridge on the Noordwest Buitensingel in The Hague,Jacob Maris
+train,nga,clean,nga:1098,nga:1098,images/nga_1098.jpg,,William Gedney Bunce,Frank Duveneck
+train,nga,clean,nga:110104,nga:110104,images/nga_110104.jpg,,View from Vaekero near Christiania,Johan Christian Dahl
 train,nga,clean,nga:110114,nga:110114,images/nga_110114.jpg,,The Quarry of Monsieur Pascal near Nanterre,Jean-Charles Cazin
+train,nga,clean,nga:110275,nga:110275,images/nga_110275.jpg,,Breakfast,John Frederick Peto
 train,nga,clean,nga:110279,nga:110279,images/nga_110279.jpg,,Still Life with Oranges and Goblet of Wine,John Frederick Peto
 train,nga,clean,nga:111194,nga:111194,images/nga_111194.jpg,,The Shipwreck,Claude-Joseph Vernet
+train,nga,clean,nga:1113,nga:1113,images/nga_1113.jpg,,Catherine Yates Pollock (Mrs. George Pollock),Gilbert Stuart
 train,nga,clean,nga:1117,nga:1117,images/nga_1117.jpg,,Edward Stow,Gilbert Stuart
+train,nga,clean,nga:112629,nga:112629,images/nga_112629.jpg,,The Martyrdom of Saint Gennaro,Mattia Preti
+train,nga,clean,nga:1128,nga:1128,images/nga_1128.jpg,,Andrew Jackson,Thomas Sully
+train,nga,clean,nga:1156,nga:1156,images/nga_1156.jpg,,The Saint Anne Altarpiece: Saint Anthony of Padua [right panel],Gerard David and Workshop
+train,nga,clean,nga:1164,nga:1164,images/nga_1164.jpg,,Saint Martin and the Beggar,El Greco (Domenikos Theotokopoulos)
 train,nga,clean,nga:1172,nga:1172,images/nga_1172.jpg,,The Bedroom,Pieter de Hooch
 train,nga,clean,nga:1176,nga:1176,images/nga_1176.jpg,,Mrs. Robert Blencowe,Sir Thomas Lawrence
+train,nga,clean,nga:1177,nga:1177,images/nga_1177.jpg,,Portrait of Lorenzo di Credi,Pietro Perugino
+train,nga,clean,nga:1178,nga:1178,images/nga_1178.jpg,,The Satyr and the Peasant,Johann Liss
+train,nga,clean,nga:118598,nga:118598,images/nga_118598.jpg,,Christ Washing the Disciples' Feet,Garofalo
+train,nga,clean,nga:118800,nga:118800,images/nga_118800.jpg,,Still Life with Tulips,Peter Binoit
+train,nga,clean,nga:119005,nga:119005,images/nga_119005.jpg,,Winter,Corrado Giaquinto
+train,nga,clean,nga:1195,nga:1195,images/nga_1195.jpg,,David Anderson,Sir Henry Raeburn
+train,nga,clean,nga:1208,nga:1208,images/nga_1208.jpg,,Portrait of a Man in a Tall Hat,Rembrandt van Rijn
 train,nga,clean,nga:121096,nga:121096,images/nga_121096.jpg,,Weasels at Play,Franz Marc
 train,nga,clean,nga:121104,nga:121104,images/nga_121104.jpg,,White Beeches in Fall,Christian Rohlfs
+train,nga,clean,nga:12111,nga:12111,images/nga_12111.jpg,,Madonna and Child,Lorenzo Monaco
+train,nga,clean,nga:12125,nga:12125,images/nga_12125.jpg,,The Baptism of Christ,Alessandro Magnasco
+train,nga,clean,nga:12133,nga:12133,images/nga_12133.jpg,,The Annunciation,Fra Filippo Lippi
+train,nga,clean,nga:121344,nga:121344,images/nga_121344.jpg,,People by the Blue Lake,August Macke
 train,nga,clean,nga:12135,nga:12135,images/nga_12135.jpg,,Madonna and Child with Saints,Follower of Giovanni Bellini
 train,nga,clean,nga:12139,nga:12139,images/nga_12139.jpg,,"Francesco II Gonzaga, Fourth Marquis of Mantua",Baldassare d'Este
+train,nga,clean,nga:1215,nga:1215,images/nga_1215.jpg,,Miss Nelly O'Brien,after Sir Joshua Reynolds
+train,nga,clean,nga:121547,nga:121547,images/nga_121547.jpg,,Ruins of the Parthenon,Sanford Robinson Gifford
 train,nga,clean,nga:1217,nga:1217,images/nga_1217.jpg,,Lady Arabella Ward,George Romney
+train,nga,clean,nga:12209,nga:12209,images/nga_12209.jpg,,Saint Lucy,Francisco de Zurbarán
+train,nga,clean,nga:1224,nga:1224,images/nga_1224.jpg,,Venice: The Dogana and San Giorgio Maggiore,Joseph Mallord William Turner
+train,nga,clean,nga:123073,nga:123073,images/nga_123073.jpg,,Anna Maria van Schurman,Cornelis Jonson van Ceulen
+train,nga,clean,nga:1240,nga:1240,images/nga_1240.jpg,,Peter A. B. Widener,John Singer Sargent
+train,nga,clean,nga:126134,nga:126134,images/nga_126134.jpg,,Still Life with Crab Apples and Grapes,Joseph Decker
+train,nga,clean,nga:127672,nga:127672,images/nga_127672.jpg,,The Stranded Ship,Asher Brown Durand
+train,nga,clean,nga:130865,nga:130865,images/nga_130865.jpg,,Shepherd with His Flock,Jean-Victor Bertin
+train,nga,clean,nga:130896,nga:130896,images/nga_130896.jpg,,The Roman Theater at Taormina,Louise-Joséphine Sarazin de Belmont
+train,nga,clean,nga:133023,nga:133023,images/nga_133023.jpg,,Head of an Old Man,Abraham Bloemaert
+train,nga,clean,nga:133512,nga:133512,images/nga_133512.jpg,,An Arapahoe Boy,George de Forest Brush
+train,nga,clean,nga:134165,nga:134165,images/nga_134165.jpg,,Grapes Against White Wall,Edwin Deakin
 train,nga,clean,nga:134485,nga:134485,images/nga_134485.jpg,,Forty-two Kids,George Bellows
+train,nga,clean,nga:134540,nga:134540,images/nga_134540.jpg,,Still Life with Grapes and Game,Frans Snyders
 train,nga,clean,nga:136017,nga:136017,images/nga_136017.jpg,,Still Life with Grapes and a Carnation,Henri Fantin-Latour
+train,nga,clean,nga:140376,nga:140376,images/nga_140376.jpg,,View of Hoorn,Abraham de Verwer
 train,nga,clean,nga:140910,nga:140910,images/nga_140910.jpg,,Gathering Lilies,Eastman Johnson
+train,nga,clean,nga:142008,nga:142008,images/nga_142008.jpg,,Four Seasons in One Head,Giuseppe Arcimboldo
+train,nga,clean,nga:156252,nga:156252,images/nga_156252.jpg,,A Naval Encounter between Dutch and Spanish Warships,Cornelis Verbeeck
+train,nga,clean,nga:16,nga:16,images/nga_16.jpg,,Profile Portrait of a Young Man,Florentine 15th Century
 train,nga,clean,nga:162261,nga:162261,images/nga_162261.jpg,,View of Medinet El-Fayoum,Jean-Léon Gérôme
 train,nga,clean,nga:164946,nga:164946,images/nga_164946.jpg,,Spray of Flowers and Ferns,Titian Ramsay Peale
+train,nga,clean,nga:164949,nga:164949,images/nga_164949.jpg,,"Straw Hat, Bag, and Umbrella",John Frederick Peto
+train,nga,clean,nga:164950,nga:164950,images/nga_164950.jpg,,"Landscape, Ile-de-France",Camille Pissarro
 train,nga,clean,nga:164954,nga:164954,images/nga_164954.jpg,,"In the Park, Paris",Maurice Prendergast
+train,nga,clean,nga:164962,nga:164962,images/nga_164962.jpg,,A Summer Landscape,Georges Seurat
+train,nga,clean,nga:164965,nga:164965,images/nga_164965.jpg,,"Horse and Boats (Study for ""Bathers at Asnières"")",Georges Seurat
 train,nga,clean,nga:165300,nga:165300,images/nga_165300.jpg,,The Dance Class,Edgar Degas
 train,nga,clean,nga:166430,nga:166430,images/nga_166430.jpg,,Cottage Scenery,George Caleb Bingham
 train,nga,clean,nga:166432,nga:166432,images/nga_166432.jpg,,A Pastoral Visit,Richard Norris Brooke
 train,nga,clean,nga:166433,nga:166433,images/nga_166433.jpg,,The Longshoremen's Noon,John George Brown
+train,nga,clean,nga:166437,nga:166437,images/nga_166437.jpg,,Tamaca Palms,Frederic Edwin Church
 train,nga,clean,nga:166446,nga:166446,images/nga_166446.jpg,,Singing a Pathetic Song,Thomas Eakins
+train,nga,clean,nga:166478,nga:166478,images/nga_166478.jpg,,Boats Carrying Out Anchors to the Dutch Men of War,Joseph Mallord William Turner
+train,nga,clean,nga:172,nga:172,images/nga_172.jpg,,Portrait of a Young Woman,Giuliano Bugiardini
+train,nga,clean,nga:176558,nga:176558,images/nga_176558.jpg,,Self-Portrait,Abbott Handerson Thayer
 train,nga,clean,nga:177670,nga:177670,images/nga_177670.jpg,,Mercy's Dream,Daniel Huntington
+train,nga,clean,nga:177672,nga:177672,images/nga_177672.jpg,,Sarah Shippen Lea (Mrs. Thomas Lea),Gilbert Stuart
 train,nga,clean,nga:177779,nga:177779,images/nga_177779.jpg,,"Tourn Mountain, Head Quarters of Washington, Rockland Co., New York",Jasper Francis Cropsey
+train,nga,clean,nga:177906,nga:177906,images/nga_177906.jpg,,"""Who Is Sylvia? What Is She, That All the Swains Commend Her?""",Edwin Austin Abbey
 train,nga,clean,nga:177912,nga:177912,images/nga_177912.jpg,,The Crowning at Rheims of the Dauphin (Joan of Arc series: V),Louis Maurice Boutet de Monvel
 train,nga,clean,nga:178141,nga:178141,images/nga_178141.jpg,,Washington before Yorktown,Rembrandt Peale
+train,nga,clean,nga:178273,nga:178273,images/nga_178273.jpg,,Harvest Moon,George Inness
+train,nga,clean,nga:18,nga:18,images/nga_18.jpg,,The Annunciation,Masolino da Panicale
+train,nga,clean,nga:195072,nga:195072,images/nga_195072.jpg,,Winter in Holland: Skating Scene,Aert van der Neer
 train,nga,clean,nga:195077,nga:195077,images/nga_195077.jpg,,View on the Hudson in Autumn,Thomas Doughty
 train,nga,clean,nga:195109,nga:195109,images/nga_195109.jpg,,The Café Singer,Romà Ribera Cirera
+train,nga,clean,nga:195112,nga:195112,images/nga_195112.jpg,,Lake George,John William Casilear
+train,nga,clean,nga:195115,nga:195115,images/nga_195115.jpg,,Le Havre,Eugène Boudin
 train,nga,clean,nga:195123,nga:195123,images/nga_195123.jpg,,The Truants,Eastman Johnson
+train,nga,clean,nga:195132,nga:195132,images/nga_195132.jpg,,Tiger and Snake,Eugène Delacroix
 train,nga,clean,nga:195134,nga:195134,images/nga_195134.jpg,,Arab Encampment,Eugène Fromentin
+train,nga,clean,nga:195361,nga:195361,images/nga_195361.jpg,,The Flag of Truce,Alphonse de Neuville
 train,nga,clean,nga:195502,nga:195502,images/nga_195502.jpg,,Fruit,Harriet Cany Peale
+train,nga,clean,nga:195506,nga:195506,images/nga_195506.jpg,,Hauling the Net,Dirk Hardenstein
+train,nga,clean,nga:195591,nga:195591,images/nga_195591.jpg,,Annetta Coke,Sir Joshua Reynolds
+train,nga,clean,nga:195628,nga:195628,images/nga_195628.jpg,,Harriet Hubbard Ayer,Eastman Johnson
+train,nga,clean,nga:195635,nga:195635,images/nga_195635.jpg,,An English Cod,William Merritt Chase
 train,nga,clean,nga:195681,nga:195681,images/nga_195681.jpg,,Life on the East Side,Jerome Myers
+train,nga,clean,nga:195765,nga:195765,images/nga_195765.jpg,,Flying Shadows,Kenyon Cox
 train,nga,clean,nga:203,nga:203,images/nga_203.jpg,,Cupids Disarming Sleeping Nymphs,Giuseppe Maria Crespi
+train,nga,clean,nga:205411,nga:205411,images/nga_205411.jpg,,Woods in Winter,Charles Warren Eaton
 train,nga,clean,nga:212,nga:212,images/nga_212.jpg,,A Miracle of Saint Francis of Paola,Sebastiano Ricci
+train,nga,clean,nga:214120,nga:214120,images/nga_214120.jpg,,"A Pomegranate, Siena",George Henry Hall
 train,nga,clean,nga:214134,nga:214134,images/nga_214134.jpg,,Vase of Morning Glories,Hannah Brown Skeele
+train,nga,clean,nga:219555,nga:219555,images/nga_219555.jpg,,Denise Maréchal,Théo van Rysselberghe
+train,nga,clean,nga:220337,nga:220337,images/nga_220337.jpg,,"Still Life with Flowers, Grapes, and Small Game Birds",Frans Snyders
 train,nga,clean,nga:225441,nga:225441,images/nga_225441.jpg,,Moses ter Borch Holding a Kolf Stick,Attributed to Gesina ter Borch and Gerard ter Borch the Younger
+train,nga,clean,nga:229850,nga:229850,images/nga_229850.jpg,,Still Life with a Basket of Peaches and Grapes,Louise Moillon
 train,nga,clean,nga:231681,nga:231681,images/nga_231681.jpg,,Low Tide at Scheveningen,Eugène Boudin
 train,nga,clean,nga:231682,nga:231682,images/nga_231682.jpg,,"Low Tide, Sailboats Run Aground",Eugène Boudin
 train,nga,clean,nga:231772,nga:231772,images/nga_231772.jpg,,The Artist as Lover,Ary de Vois
 train,nga,clean,nga:249,nga:249,images/nga_249.jpg,,A Girl with a Flower in Her Hair,Pietro Rotari
+train,nga,clean,nga:259,nga:259,images/nga_259.jpg,,Madonna and Child,Bartolomeo Vivarini
 train,nga,clean,nga:267,nga:267,images/nga_267.jpg,,The Annunciation to the Shepherds,Jacopo Bassano
 train,nga,clean,nga:272,nga:272,images/nga_272.jpg,,The Baptism of Christ,Giovanni Baronzio
+train,nga,clean,nga:296,nga:296,images/nga_296.jpg,,The Annunciation,Giannicola di Paolo
 train,nga,clean,nga:297,nga:297,images/nga_297.jpg,,Allegory of Virtue and Vice,Lorenzo Lotto
+train,nga,clean,nga:30,nga:30,images/nga_30.jpg,,"The Crucifixion with the Virgin, Saint John, Saint Jerome, and Saint Mary Magdalene [middle panel]",Pietro Perugino
+train,nga,clean,nga:30214,nga:30214,images/nga_30214.jpg,,Behind the Scenes,Jean-Louis Forain
+train,nga,clean,nga:30231,nga:30231,images/nga_30231.jpg,,The Stream (Le Ruisseau du Puits-Noir; vallée de la Loue),Gustave Courbet
 train,nga,clean,nga:30241,nga:30241,images/nga_30241.jpg,,Amos Lawrence,Chester Harding
+train,nga,clean,nga:309,nga:309,images/nga_309.jpg,,Saint Jerome in the Wilderness,Cima da Conegliano
 train,nga,clean,nga:3159,nga:3159,images/nga_3159.jpg,,"William Henry Cavendish Bentinck, 3rd Duke of Portland",Matthew Pratt
 train,nga,clean,nga:32579,nga:32579,images/nga_32579.jpg,,Soap Bubbles,Charles Amédée Philippe Van Loo
+train,nga,clean,nga:32688,nga:32688,images/nga_32688.jpg,,Old Woman with a Muff,French 18th Century
+train,nga,clean,nga:32692,nga:32692,images/nga_32692.jpg,,The Baptism of Christ,Nicolas Poussin
 train,nga,clean,nga:32697,nga:32697,images/nga_32697.jpg,,Fête Champêtre,Jean-Baptiste Joseph Pater
 train,nga,clean,nga:33753,nga:33753,images/nga_33753.jpg,,Hans Roth [obverse],Bernhard Strigel
+train,nga,clean,nga:33755,nga:33755,images/nga_33755.jpg,,Margarethe Vöhlin [obverse],Bernhard Strigel
 train,nga,clean,nga:33756,nga:33756,images/nga_33756.jpg,,Margarethe Vöhlin [reverse],Bernhard Strigel
 train,nga,clean,nga:34049,nga:34049,images/nga_34049.jpg,,Portrait of a Young Lady,Unknown 19th Century
+train,nga,clean,nga:34059,nga:34059,images/nga_34059.jpg,,Robert Walsh,Thomas Sully
+train,nga,clean,nga:34121,nga:34121,images/nga_34121.jpg,,Cora Livingston,Charles Cromwell Ingham
+train,nga,clean,nga:34122,nga:34122,images/nga_34122.jpg,,Mr. Van Vechten,The Schuyler Limner (Possibly Nehemiah Partridge)
 train,nga,clean,nga:34129,nga:34129,images/nga_34129.jpg,,The Reverend John Albert Ryan,John Neagle
+train,nga,clean,nga:34130,nga:34130,images/nga_34130.jpg,,Portrait of a Lady,Attributed to John Neagle
+train,nga,clean,nga:34133,nga:34133,images/nga_34133.jpg,,Richardson Stuart,Rembrandt Peale
+train,nga,clean,nga:34136,nga:34136,images/nga_34136.jpg,,Portrait of a Gentleman,Possibly British 18th Century
 train,nga,clean,nga:34149,nga:34149,images/nga_34149.jpg,,"Elizabeth, Countess of Effingham",Benjamin West
 train,nga,clean,nga:34156,nga:34156,images/nga_34156.jpg,,Thomas Alston,Thomas Sully
+train,nga,clean,nga:34160,nga:34160,images/nga_34160.jpg,,Portrait of a Gentleman,Joseph Wright
+train,nga,clean,nga:34637,nga:34637,images/nga_34637.jpg,,Catharine,Robert Henri
+train,nga,clean,nga:35084,nga:35084,images/nga_35084.jpg,,Captain Patrick Miller,Sir Henry Raeburn
+train,nga,clean,nga:360,nga:360,images/nga_360.jpg,,Giovanni II Bentivoglio,Ercole de' Roberti
 train,nga,clean,nga:364,nga:364,images/nga_364.jpg,,The Annunciation and Expulsion from Paradise,Giovanni di Paolo
 train,nga,clean,nga:37005,nga:37005,images/nga_37005.jpg,,Young Woman in White,Robert Henri
+train,nga,clean,nga:371,nga:371,images/nga_371.jpg,,Portrait of a Lady in White,Moretto da Brescia
+train,nga,clean,nga:372,nga:372,images/nga_372.jpg,,Susanna,Domenico Tintoretto
+train,nga,clean,nga:387,nga:387,images/nga_387.jpg,,Madonna of Humility,Sassetta
 train,nga,clean,nga:38935,nga:38935,images/nga_38935.jpg,,Thomas Paine,John Wesley Jarvis
+train,nga,clean,nga:39760,nga:39760,images/nga_39760.jpg,,Mending the Harness,Albert Pinkham Ryder
+train,nga,clean,nga:39763,nga:39763,images/nga_39763.jpg,,Right and Left,Winslow Homer
 train,nga,clean,nga:39771,nga:39771,images/nga_39771.jpg,,Yellow Warbler,"Joseph Bartholomew Kidd, after John James Audubon"
+train,nga,clean,nga:398,nga:398,images/nga_398.jpg,,Portrait of a Gentleman,Bartolomeo Veneto
+train,nga,clean,nga:399,nga:399,images/nga_399.jpg,,Portrait of a Venetian Gentleman,Cariani
+train,nga,clean,nga:40,nga:40,images/nga_40.jpg,,Madonna and Child with Saint Jerome and Saint John the Baptist,Cima da Conegliano
+train,nga,clean,nga:41,nga:41,images/nga_41.jpg,,Venus with a Mirror,Titian
+train,nga,clean,nga:41314,nga:41314,images/nga_41314.jpg,,Andrea Renier and His Son Daniele,Follower of Jacopo Tintoretto
 train,nga,clean,nga:41577,nga:41577,images/nga_41577.jpg,,Ellen Peabody Endicott (Mrs. William Crowninshield Endicott),John Singer Sargent
+train,nga,clean,nga:41586,nga:41586,images/nga_41586.jpg,,The Archangel Gabriel [middle left panel],Cosmè Tura
+train,nga,clean,nga:41588,nga:41588,images/nga_41588.jpg,,Saint Louis of Toulouse,Cosmè Tura
 train,nga,clean,nga:41601,nga:41601,images/nga_41601.jpg,,The Martyrdom of Saint Catherine,Antwerp 16th Century (Possibly Matthys Cock)
+train,nga,clean,nga:41623,nga:41623,images/nga_41623.jpg,,The Mourning Madonna,Master of the Franciscan Crucifixes
 train,nga,clean,nga:41638,nga:41638,images/nga_41638.jpg,,Cardinal Pietro Bembo,Titian
 train,nga,clean,nga:41643,nga:41643,images/nga_41643.jpg,,The Rule of Mars [right panel],Workshop of Albrecht Altdorfer
 train,nga,clean,nga:41668,nga:41668,images/nga_41668.jpg,,The Crucifixion,Benvenuto di Giovanni
+train,nga,clean,nga:41680,nga:41680,images/nga_41680.jpg,,Madonna and Child with a Pomegranate,Lorenzo di Credi
 train,nga,clean,nga:41682,nga:41682,images/nga_41682.jpg,,The Infant Savior,Andrea Mantegna
+train,nga,clean,nga:41695,nga:41695,images/nga_41695.jpg,,Alessandro Alberti with a Page,North Italian 16th Century (Possibly Gian Paolo Pace)
 train,nga,clean,nga:41703,nga:41703,images/nga_41703.jpg,,Saint Jerome with Saint Paula and Saint Eustochium,Francisco de Zurbarán and Workshop
+train,nga,clean,nga:42284,nga:42284,images/nga_42284.jpg,,Portrait of a Lady,Edouard Manet
+train,nga,clean,nga:42395,nga:42395,images/nga_42395.jpg,,A Member of the de Hondecoeter Family [obverse],Probably Antwerp 16th Century
+train,nga,clean,nga:42407,nga:42407,images/nga_42407.jpg,,Vermont Lawyer,Horace Bundy
+train,nga,clean,nga:42420,nga:42420,images/nga_42420.jpg,,"Berks County Almshouse, 1878",Charles C. Hofmann
+train,nga,clean,nga:42421,nga:42421,images/nga_42421.jpg,,The Mounted Acrobats,American 19th Century
 train,nga,clean,nga:42425,nga:42425,images/nga_42425.jpg,,Portrait of a Man (Possibly Peter Vogelsang Sr.),American 19th Century
+train,nga,clean,nga:42427,nga:42427,images/nga_42427.jpg,,Girl in a Pink Dress,The Beardsley Limner
+train,nga,clean,nga:42433,nga:42433,images/nga_42433.jpg,,Henry Teller,Ammi Phillips
 train,nga,clean,nga:42453,nga:42453,images/nga_42453.jpg,,Possibly William Sheldon,Asahel Powers
 train,nga,clean,nga:42460,nga:42460,images/nga_42460.jpg,,Charles Adams Wheeler,The Beardsley Limner
+train,nga,clean,nga:42461,nga:42461,images/nga_42461.jpg,,Baby in Blue,William Matthew Prior
+train,nga,clean,nga:42486,nga:42486,images/nga_42486.jpg,,Profile Portrait of a Lady,American 19th Century
 train,nga,clean,nga:42498,nga:42498,images/nga_42498.jpg,,The Trotter,Charles S. Humphreys
+train,nga,clean,nga:42502,nga:42502,images/nga_42502.jpg,,The End of the Hunt,American 19th Century
+train,nga,clean,nga:42503,nga:42503,images/nga_42503.jpg,,Under Full Sail,American 19th Century
 train,nga,clean,nga:42851,nga:42851,images/nga_42851.jpg,,Violet,George Fuller
+train,nga,clean,nga:42911,nga:42911,images/nga_42911.jpg,,Portrait of a Lady,Follower of Louis Michel Van Loo
+train,nga,clean,nga:42914,nga:42914,images/nga_42914.jpg,,Daniel Webster,Attributed to James Reid Lambdin
+train,nga,clean,nga:42926,nga:42926,images/nga_42926.jpg,,Queen Victoria,Studio of Franz Xaver Winterhalter
+train,nga,clean,nga:42941,nga:42941,images/nga_42941.jpg,,The Bullfight,Eugenio Lucas Villamil
+train,nga,clean,nga:43430,nga:43430,images/nga_43430.jpg,,Ville-d'Avray,Jean-Baptiste-Camille Corot
 train,nga,clean,nga:43432,nga:43432,images/nga_43432.jpg,,The Barnyard,Amzi Emmons Zeliff
+train,nga,clean,nga:43434,nga:43434,images/nga_43434.jpg,,Mounting of the Guard,Redpath
+train,nga,clean,nga:43438,nga:43438,images/nga_43438.jpg,,Memorial to Nicholas M. S. Catlin,American 19th Century
+train,nga,clean,nga:43448,nga:43448,images/nga_43448.jpg,,Wellington Van Reid,American 19th Century
+train,nga,clean,nga:43450,nga:43450,images/nga_43450.jpg,,Man with Vial,Erastus Salisbury Field
 train,nga,clean,nga:43451,nga:43451,images/nga_43451.jpg,,Wife of Man with Vial,Erastus Salisbury Field
+train,nga,clean,nga:43454,nga:43454,images/nga_43454.jpg,,The Hobby Horse,Robert Peckham
+train,nga,clean,nga:43515,nga:43515,images/nga_43515.jpg,,Portrait of an Almoner of Antwerp,Antwerp 16th Century
+train,nga,clean,nga:43599,nga:43599,images/nga_43599.jpg,,Lady Algernon Percy,James Millar
 train,nga,clean,nga:43640,nga:43640,images/nga_43640.jpg,,"Washington, the Mason",American 19th Century
+train,nga,clean,nga:43673,nga:43673,images/nga_43673.jpg,,Louis Husson,Thomas Eakins
+train,nga,clean,nga:43707,nga:43707,images/nga_43707.jpg,,Captain Isaac Foster,Joseph Badger
 train,nga,clean,nga:44,nga:44,images/nga_44.jpg,,Portrait of a Lady,Bernardino Luini
+train,nga,clean,nga:440,nga:440,images/nga_440.jpg,,"Madonna and Child with Saint Jerome, Saint Catherine of Alexandria, and Angels",Matteo di Giovanni
 train,nga,clean,nga:447,nga:447,images/nga_447.jpg,,Madonna and Child with the Infant Saint John,Attributed to Fernando Yáñez de la Almedina
+train,nga,clean,nga:45863,nga:45863,images/nga_45863.jpg,,Aphia Salisbury Rich and Baby Edward,Milton W. Hopkins
 train,nga,clean,nga:45864,nga:45864,images/nga_45864.jpg,,Twenty-two Houses and a Church,American 19th Century
+train,nga,clean,nga:45865,nga:45865,images/nga_45865.jpg,,Village by the River,American 19th Century
+train,nga,clean,nga:45877,nga:45877,images/nga_45877.jpg,,The Gardener Vallier,Paul Cezanne
+train,nga,clean,nga:45879,nga:45879,images/nga_45879.jpg,,Gold and Brown: Self-Portrait,James McNeill Whistler
+train,nga,clean,nga:45880,nga:45880,images/nga_45880.jpg,,George W. Vanderbilt,James McNeill Whistler
 train,nga,clean,nga:45956,nga:45956,images/nga_45956.jpg,,Mary and Francis Wilcox,Joseph Whiting Stock
+train,nga,clean,nga:45959,nga:45959,images/nga_45959.jpg,,Boy in Blue Coat,American 18th Century
+train,nga,clean,nga:45961,nga:45961,images/nga_45961.jpg,,Civil War Battle,American 19th Century
 train,nga,clean,nga:46005,nga:46005,images/nga_46005.jpg,,Country House in a Park,Jacob van Ruisdael
 train,nga,clean,nga:46007,nga:46007,images/nga_46007.jpg,,George Washington,Edward Savage
 train,nga,clean,nga:46034,nga:46034,images/nga_46034.jpg,,The Music Lesson,Studio of Gerard ter Borch the Younger
 train,nga,clean,nga:46049,nga:46049,images/nga_46049.jpg,,The Adoration of the Christ Child,Workshop of Bicci di Lorenzo
+train,nga,clean,nga:46050,nga:46050,images/nga_46050.jpg,,"Barbara Villiers, Duchess of Cleveland",Probably chiefly studio of Sir Peter Lely
 train,nga,clean,nga:46078,nga:46078,images/nga_46078.jpg,,The Italian Comedians (copy),after Antoine Watteau
+train,nga,clean,nga:46087,nga:46087,images/nga_46087.jpg,,Master John Heathcote,Thomas Gainsborough
+train,nga,clean,nga:46095,nga:46095,images/nga_46095.jpg,,Portrait of a Lady with a Ruff,Michiel van Miereveld
 train,nga,clean,nga:46100,nga:46100,images/nga_46100.jpg,,Saint Sebastian,Amico Aspertini
 train,nga,clean,nga:46102,nga:46102,images/nga_46102.jpg,,Madonna and Child Enthroned with Saint Peter and Saint Paul,Domenico di Bartolo
 train,nga,clean,nga:46107,nga:46107,images/nga_46107.jpg,,Madonna and Child,Vittore Carpaccio
@@ -668,56 +952,129 @@ train,nga,clean,nga:46127,nga:46127,images/nga_46127.jpg,,The Presentation in th
 train,nga,clean,nga:46135,nga:46135,images/nga_46135.jpg,,The Rest on the Flight into Egypt,Maerten van Heemskerck
 train,nga,clean,nga:46142,nga:46142,images/nga_46142.jpg,,The Conversion of Saint Paul,Jacopo Tintoretto
 train,nga,clean,nga:46144,nga:46144,images/nga_46144.jpg,,Doge Andrea Gritti,Titian
+train,nga,clean,nga:46148,nga:46148,images/nga_46148.jpg,,Madonna and Child,Domenico Ghirlandaio
 train,nga,clean,nga:46156,nga:46156,images/nga_46156.jpg,,Allegorical Portrait of Dante,Florentine 16th Century
+train,nga,clean,nga:46160,nga:46160,images/nga_46160.jpg,,The Muses Urania and Calliope,Simon Vouet and Studio
+train,nga,clean,nga:46163,nga:46163,images/nga_46163.jpg,,View of Munich,Bernardo Bellotto and Workshop
+train,nga,clean,nga:46178,nga:46178,images/nga_46178.jpg,,Portrait of a Young Man,Follower of Antonis Mor
 train,nga,clean,nga:46303,nga:46303,images/nga_46303.jpg,,Young Girl Reading,Jean Honoré Fragonard
 train,nga,clean,nga:46434,nga:46434,images/nga_46434.jpg,,The Lute Player,Orazio Gentileschi
+train,nga,clean,nga:46440,nga:46440,images/nga_46440.jpg,,Portrait of a Woman,Alphonse Legros
+train,nga,clean,nga:46468,nga:46468,images/nga_46468.jpg,,The Duke of Wellington,Workshop of Francisco Goya
+train,nga,clean,nga:46476,nga:46476,images/nga_46476.jpg,,Simon Hayem,Jules Bastien-Lepage
 train,nga,clean,nga:46519,nga:46519,images/nga_46519.jpg,,Café Singer,Amedeo Modigliani
 train,nga,clean,nga:46529,nga:46529,images/nga_46529.jpg,,The Bather,Camille Pissarro
+train,nga,clean,nga:46531,nga:46531,images/nga_46531.jpg,,Pandora,Odilon Redon
 train,nga,clean,nga:46534,nga:46534,images/nga_46534.jpg,,Marie Murer,Auguste Renoir
+train,nga,clean,nga:46538,nga:46538,images/nga_46538.jpg,,Boy on the Rocks,Henri Rousseau
+train,nga,clean,nga:46571,nga:46571,images/nga_46571.jpg,,The Loge,Mary Cassatt
+train,nga,clean,nga:46579,nga:46579,images/nga_46579.jpg,,The Peppermint Bottle,Paul Cezanne
+train,nga,clean,nga:46583,nga:46583,images/nga_46583.jpg,,Agostina,Jean-Baptiste-Camille Corot
 train,nga,clean,nga:46596,nga:46596,images/nga_46596.jpg,,Madame Camus,Edgar Degas
+train,nga,clean,nga:46620,nga:46620,images/nga_46620.jpg,,Portrait of Sonia,Henri Fantin-Latour
+train,nga,clean,nga:46626,nga:46626,images/nga_46626.jpg,,La Mousmé,Vincent van Gogh
+train,nga,clean,nga:46637,nga:46637,images/nga_46637.jpg,,The Old Musician,Edouard Manet
+train,nga,clean,nga:46652,nga:46652,images/nga_46652.jpg,,"Banks of the Seine, Vétheuil",Claude Monet
+train,nga,clean,nga:46657,nga:46657,images/nga_46657.jpg,,"Palazzo da Mula, Venice",Claude Monet
 train,nga,clean,nga:46678,nga:46678,images/nga_46678.jpg,,Evocation of Roussel,Odilon Redon
+train,nga,clean,nga:47179,nga:47179,images/nga_47179.jpg,,English Landscape Capriccio with a Column,Canaletto
 train,nga,clean,nga:486,nga:486,images/nga_486.jpg,,Scenes from a Legend,Giovanni Larciani (Master of the Kress Landscapes)
 train,nga,clean,nga:50217,nga:50217,images/nga_50217.jpg,,Eleanora O'Donnell Iselin (Mrs. Adrian Iselin),John Singer Sargent
 train,nga,clean,nga:50246,nga:50246,images/nga_50246.jpg,,Marina delle Torri,after Salvator Rosa
 train,nga,clean,nga:50257,nga:50257,images/nga_50257.jpg,,Winter Harmony,John Henry Twachtman
 train,nga,clean,nga:50259,nga:50259,images/nga_50259.jpg,,Mrs. Samuel Chandler,Winthrop Chandler
 train,nga,clean,nga:50280,nga:50280,images/nga_50280.jpg,,The Assumption of the Virgin,Michel Sittow
+train,nga,clean,nga:50305,nga:50305,images/nga_50305.jpg,,James Cuthbert (?),Jeremiah Theus
+train,nga,clean,nga:50312,nga:50312,images/nga_50312.jpg,,A Little Sioux Village,George Catlin
 train,nga,clean,nga:50326,nga:50326,images/nga_50326.jpg,,Bivouac of a Sioux War Party at Sunrise,George Catlin
+train,nga,clean,nga:50328,nga:50328,images/nga_50328.jpg,,Distinguished Crow Indians,George Catlin
+train,nga,clean,nga:50329,nga:50329,images/nga_50329.jpg,,"A Crow Chief, a Warrior, and His Wife",George Catlin
 train,nga,clean,nga:50340,nga:50340,images/nga_50340.jpg,,Assinneboine Warrior and His Family,George Catlin
 train,nga,clean,nga:50346,nga:50346,images/nga_50346.jpg,,Cheyenne Village,George Catlin
 train,nga,clean,nga:50348,nga:50348,images/nga_50348.jpg,,Facsimile of a Cheyenne Robe,George Catlin
+train,nga,clean,nga:50360,nga:50360,images/nga_50360.jpg,,Battle between the Jiccarilla Apachees and Camanchees,George Catlin
 train,nga,clean,nga:50369,nga:50369,images/nga_50369.jpg,,A Pawnee Chief with Two Warriors,George Catlin
 train,nga,clean,nga:50380,nga:50380,images/nga_50380.jpg,,Mandan War Chief with His Favorite Wife,George Catlin
+train,nga,clean,nga:50382,nga:50382,images/nga_50382.jpg,,"Four Mandan Warriors, a Girl, and a Boy",George Catlin
+train,nga,clean,nga:50386,nga:50386,images/nga_50386.jpg,,Riccarree Chief and His Wife,George Catlin
+train,nga,clean,nga:50391,nga:50391,images/nga_50391.jpg,,Game of the Arrow - Mandan,George Catlin
+train,nga,clean,nga:50392,nga:50392,images/nga_50392.jpg,,A Foot War Party in Council - Mandan,George Catlin
+train,nga,clean,nga:50398,nga:50398,images/nga_50398.jpg,,Three Riccarree Indians,George Catlin
+train,nga,clean,nga:50400,nga:50400,images/nga_50400.jpg,,Two Ojibbeway Warriors and a Woman,George Catlin
 train,nga,clean,nga:50408,nga:50408,images/nga_50408.jpg,,Two Ottoe Chiefs and a Woman,George Catlin
+train,nga,clean,nga:50409,nga:50409,images/nga_50409.jpg,,"Weeco Chief, His Wife, and a Warrior",George Catlin
 train,nga,clean,nga:50414,nga:50414,images/nga_50414.jpg,,Puncah Chief Surrounded by His Family,George Catlin
+train,nga,clean,nga:50418,nga:50418,images/nga_50418.jpg,,Nine Ojibbeway Indians in London,George Catlin
+train,nga,clean,nga:50420,nga:50420,images/nga_50420.jpg,,Ojibbeway Indians in Paris,George Catlin
+train,nga,clean,nga:50428,nga:50428,images/nga_50428.jpg,,Two Cherokee Chiefs,George Catlin
+train,nga,clean,nga:50447,nga:50447,images/nga_50447.jpg,,Fort Pierre,George Catlin
+train,nga,clean,nga:50450,nga:50450,images/nga_50450.jpg,,Funeral of Black Hawk - Saukie,George Catlin
+train,nga,clean,nga:50471,nga:50471,images/nga_50471.jpg,,"Spokan Chief, Two Warriors, and a Boy",George Catlin
+train,nga,clean,nga:50486,nga:50486,images/nga_50486.jpg,,A Buffalo Wallow,George Catlin
 train,nga,clean,nga:50488,nga:50488,images/nga_50488.jpg,,Bulls Fighting,George Catlin
+train,nga,clean,nga:50489,nga:50489,images/nga_50489.jpg,,K'nisteneux Indians Attacking Two Grizzly Bears,George Catlin
+train,nga,clean,nga:50506,nga:50506,images/nga_50506.jpg,,Nayas Village - Indians Bathing,George Catlin
 train,nga,clean,nga:50519,nga:50519,images/nga_50519.jpg,,Caddoe Indians Gathering Wild Strawberries,George Catlin
+train,nga,clean,nga:50525,nga:50525,images/nga_50525.jpg,,An Indian Council - Sioux,George Catlin
 train,nga,clean,nga:50526,nga:50526,images/nga_50526.jpg,,Grizzly Bears Attacking Buffalo,George Catlin
+train,nga,clean,nga:50527,nga:50527,images/nga_50527.jpg,,Nayas Village at Sunset,George Catlin
+train,nga,clean,nga:50530,nga:50530,images/nga_50530.jpg,,Five Caribbe Indians,George Catlin
+train,nga,clean,nga:50554,nga:50554,images/nga_50554.jpg,,"Lengua Chief, His Two Wives, and Four Children",George Catlin
+train,nga,clean,nga:50569,nga:50569,images/nga_50569.jpg,,Ignis Fatuus - Zurumati,George Catlin
+train,nga,clean,nga:50581,nga:50581,images/nga_50581.jpg,,Rhododendron Mountain,George Catlin
+train,nga,clean,nga:50591,nga:50591,images/nga_50591.jpg,,A Yahua Village,George Catlin
 train,nga,clean,nga:50597,nga:50597,images/nga_50597.jpg,,Indian Camp in the Forest,George Catlin
 train,nga,clean,nga:50600,nga:50600,images/nga_50600.jpg,,"Ignis Fatuus, Rio Uruguay",George Catlin
+train,nga,clean,nga:50613,nga:50613,images/nga_50613.jpg,,A Sepibo Village,George Catlin
+train,nga,clean,nga:50622,nga:50622,images/nga_50622.jpg,,Black Hawk and the Prophet - Saukie,George Catlin
 train,nga,clean,nga:50623,nga:50623,images/nga_50623.jpg,,War Dance of the Apachees,George Catlin
 train,nga,clean,nga:50626,nga:50626,images/nga_50626.jpg,,Portage Around the Falls of Niagara at Table Rock,George Catlin
 train,nga,clean,nga:50627,nga:50627,images/nga_50627.jpg,,"La Salle Driving the First Bolt for the Griffin.  January 26, 1679",George Catlin
+train,nga,clean,nga:50628,nga:50628,images/nga_50628.jpg,,Returning to Fort Frontenac by Sled.  February 1679,George Catlin
+train,nga,clean,nga:50631,nga:50631,images/nga_50631.jpg,,"The Griffin Entering the Harbor at Mackinaw.  August 27, 1679",George Catlin
 train,nga,clean,nga:50644,nga:50644,images/nga_50644.jpg,,"La Salle Claiming Louisiana for France.  April 9, 1682",George Catlin
 train,nga,clean,nga:50647,nga:50647,images/nga_50647.jpg,,Expedition Encamped on a Texas Prairie.  April 1686,George Catlin
+train,nga,clean,nga:50652,nga:50652,images/nga_50652.jpg,,Facsimile of a Mandan Robe,George Catlin
+train,nga,clean,nga:50656,nga:50656,images/nga_50656.jpg,,The Female Eagle - Shawano,George Catlin
+train,nga,clean,nga:50659,nga:50659,images/nga_50659.jpg,,Spearing by Torchlight on the Amazon,George Catlin
+train,nga,clean,nga:50684,nga:50684,images/nga_50684.jpg,,Benjamin and Eleanor Ridgely Laming,Charles Willson Peale
+train,nga,clean,nga:50687,nga:50687,images/nga_50687.jpg,,Lake George and the Village of Caldwell,Thomas Chambers
+train,nga,clean,nga:50693,nga:50693,images/nga_50693.jpg,,Fruit and Flowers,American 19th Century
 train,nga,clean,nga:50822,nga:50822,images/nga_50822.jpg,,A City of Fantasy,American 19th Century
+train,nga,clean,nga:50883,nga:50883,images/nga_50883.jpg,,An Architectural Fantasy,Jan van der Heyden
+train,nga,clean,nga:52085,nga:52085,images/nga_52085.jpg,,"The Artist's Father, Reading ""L'Événement""",Paul Cezanne
 train,nga,clean,nga:52158,nga:52158,images/nga_52158.jpg,,The Beach,Eugène Boudin
+train,nga,clean,nga:52192,nga:52192,images/nga_52192.jpg,,The Harbor at Lorient,Berthe Morisot
 train,nga,clean,nga:52194,nga:52194,images/nga_52194.jpg,,Girl in a Boat with Geese,Berthe Morisot
 train,nga,clean,nga:52197,nga:52197,images/nga_52197.jpg,,Hampton Court Green,Camille Pissarro
 train,nga,clean,nga:52216,nga:52216,images/nga_52216.jpg,,Landscape at Vétheuil,Auguste Renoir
+train,nga,clean,nga:52217,nga:52217,images/nga_52217.jpg,,Small Study for a Nude,Auguste Renoir
 train,nga,clean,nga:52237,nga:52237,images/nga_52237.jpg,,Woman in Black,Edouard Vuillard
+train,nga,clean,nga:52238,nga:52238,images/nga_52238.jpg,,Two Women Drinking Coffee,Edouard Vuillard
 train,nga,clean,nga:52239,nga:52239,images/nga_52239.jpg,,The Yellow Curtain,Edouard Vuillard
+train,nga,clean,nga:52245,nga:52245,images/nga_52245.jpg,,Children Playing in a Park,Hugues Merle
 train,nga,clean,nga:52246,nga:52246,images/nga_52246.jpg,,Hunting Scene with a Pond,American 18th Century
+train,nga,clean,nga:52255,nga:52255,images/nga_52255.jpg,,Love as Folly,Jean Honoré Fragonard
+train,nga,clean,nga:52256,nga:52256,images/nga_52256.jpg,,Love the Sentinel,Jean Honoré Fragonard
 train,nga,clean,nga:52260,nga:52260,images/nga_52260.jpg,,Roses in a Vase,French 19th Century
+train,nga,clean,nga:52350,nga:52350,images/nga_52350.jpg,,Ailsa Mellon Bruce,Philip  Alexius de László
 train,nga,clean,nga:52445,nga:52445,images/nga_52445.jpg,,Bizarre,Allen Tucker
 train,nga,clean,nga:52457,nga:52457,images/nga_52457.jpg,,"Deborah Kip, Wife of Sir Balthasar Gerbier, and Her Children",Sir Peter Paul Rubens (and possibly Jacob Jordaens)
 train,nga,clean,nga:52624,nga:52624,images/nga_52624.jpg,,The Seine,Henry Ossawa Tanner
 train,nga,clean,nga:52949,nga:52949,images/nga_52949.jpg,,Biel Le Doyt,Erastus Salisbury Field
+train,nga,clean,nga:52966,nga:52966,images/nga_52966.jpg,,Washington at Valley Forge,American 19th Century
+train,nga,clean,nga:53123,nga:53123,images/nga_53123.jpg,,Still Life with Milk Jug and Fruit,Paul Cezanne
 train,nga,clean,nga:53125,nga:53125,images/nga_53125.jpg,,"Boats on a Beach, Etretat",Gustave Courbet
+train,nga,clean,nga:53138,nga:53138,images/nga_53138.jpg,,Rendezvous in the Forest,Henri Rousseau
 train,nga,clean,nga:53141,nga:53141,images/nga_53141.jpg,,Peasants Celebrating Twelfth Night,David Teniers the Younger
+train,nga,clean,nga:53149,nga:53149,images/nga_53149.jpg,,The Choristers,Alessandro Magnasco
 train,nga,clean,nga:53376,nga:53376,images/nga_53376.jpg,,Saint Matthew and the Angel,Simone Cantarini
+train,nga,clean,nga:54132,nga:54132,images/nga_54132.jpg,,Volendam Street Scene,Robert Henri
+train,nga,clean,nga:54757,nga:54757,images/nga_54757.jpg,,Giovanni Borgherini and His Tutor,Attributed to Giorgione
+train,nga,clean,nga:54975,nga:54975,images/nga_54975.jpg,,Eleanor Parke Custis Lewis (Mrs. Lawrence Lewis),Gilbert Stuart
 train,nga,clean,nga:55,nga:55,images/nga_55.jpg,,Susanna Fourment and Her Daughter,Sir Anthony van Dyck
 train,nga,clean,nga:56,nga:56,images/nga_56.jpg,,Marchesa Balbi,Sir Anthony van Dyck
+train,nga,clean,nga:56108,nga:56108,images/nga_56108.jpg,,Mr. Tucker of Yeovil,British 19th Century
 train,nga,clean,nga:56148,nga:56148,images/nga_56148.jpg,,Saint Anne with the Virgin and the Christ Child,Master of Frankfurt
 train,nga,clean,nga:565,nga:565,images/nga_565.jpg,,George Washington (Vaughan-Sinclair portrait),Gilbert Stuart
 train,nga,clean,nga:56702,nga:56702,images/nga_56702.jpg,,Lady with a Lute,Thomas Wilmer Dewing
@@ -725,24 +1082,47 @@ train,nga,clean,nga:56729,nga:56729,images/nga_56729.jpg,,"Man Named Hubbard Rea
 train,nga,clean,nga:56737,nga:56737,images/nga_56737.jpg,,Little Girl Holding Apple,Sturtevant J. Hamblin
 train,nga,clean,nga:568,nga:568,images/nga_568.jpg,,John Randolph,Gilbert Stuart
 train,nga,clean,nga:569,nga:569,images/nga_569.jpg,,Colonel Guy Johnson and Karonghyontye (Captain David Hill),Benjamin West
+train,nga,clean,nga:576,nga:576,images/nga_576.jpg,,The Maas at Dordrecht,Aelbert Cuyp
 train,nga,clean,nga:59885,nga:59885,images/nga_59885.jpg,,Young Lady with a Fan,The Gansevoort Limner (Possibly Pieter Vanderlyn)
 train,nga,clean,nga:59886,nga:59886,images/nga_59886.jpg,,"Bucks County Farm Outside Doylestown, Pennsylvania",American 19th Century
 train,nga,clean,nga:59899,nga:59899,images/nga_59899.jpg,,Mrs. John Lothrop,John Durand
+train,nga,clean,nga:59906,nga:59906,images/nga_59906.jpg,,The Landing of Columbus,Edward Hicks
+train,nga,clean,nga:59910,nga:59910,images/nga_59910.jpg,,Mrs. John Harrisson and Daughter,Frederick W. Mayhew
 train,nga,clean,nga:59913,nga:59913,images/nga_59913.jpg,,Basket of Fruit with Parrot,A.M. Randall
 train,nga,clean,nga:60,nga:60,images/nga_60.jpg,,Girl with the Red Hat,Johannes Vermeer
+train,nga,clean,nga:61246,nga:61246,images/nga_61246.jpg,,Masked Ball at the Opera,Edouard Manet
+train,nga,clean,nga:61352,nga:61352,images/nga_61352.jpg,,Little Girl in White (Queenie Burnett),George Bellows
 train,nga,clean,nga:61365,nga:61365,images/nga_61365.jpg,,Washerwoman near Trouville,Eugène Boudin
+train,nga,clean,nga:61383,nga:61383,images/nga_61383.jpg,,The Lighthouse at Honfleur,Georges Seurat
+train,nga,clean,nga:61396,nga:61396,images/nga_61396.jpg,,The Corinthian Maid,Joseph Wright
+train,nga,clean,nga:61398,nga:61398,images/nga_61398.jpg,,The Lavie Children,Johann Zoffany
 train,nga,clean,nga:65827,nga:65827,images/nga_65827.jpg,,Still Life with Ham,Gerret Willemsz Heda
+train,nga,clean,nga:65885,nga:65885,images/nga_65885.jpg,,Abigail Smith Babcock (Mrs. Adam Babcock),John Singleton Copley
 train,nga,clean,nga:66413,nga:66413,images/nga_66413.jpg,,"Study for ""The Dancing Lesson"": The Boy",Thomas Eakins
 train,nga,clean,nga:66431,nga:66431,images/nga_66431.jpg,,Salem Cove,Maurice Prendergast
+train,nga,clean,nga:66437,nga:66437,images/nga_66437.jpg,,A la Bastille (Jeanne Wenz),Henri de Toulouse-Lautrec
+train,nga,clean,nga:66439,nga:66439,images/nga_66439.jpg,,The Wind,Félix Vallotton
 train,nga,clean,nga:71369,nga:71369,images/nga_71369.jpg,,Moonlit Landscape with Bridge,Aert van der Neer
 train,nga,clean,nga:72164,nga:72164,images/nga_72164.jpg,,Rear Admiral George W. Melville,Thomas Eakins
+train,nga,clean,nga:74820,nga:74820,images/nga_74820.jpg,,Two Peasants with a Glass of Wine,David Teniers the Younger
+train,nga,clean,nga:74991,nga:74991,images/nga_74991.jpg,,View of Lake Nemi,Jules Coignet
 train,nga,clean,nga:75206,nga:75206,images/nga_75206.jpg,,The Jolly Flatboatmen,George Caleb Bingham
 train,nga,clean,nga:82649,nga:82649,images/nga_82649.jpg,,Italian Coast Scene with Ruined Tower,Thomas Cole
+train,nga,clean,nga:83,nga:83,images/nga_83.jpg,,Lucretia,Rembrandt van Rijn
+train,nga,clean,nga:893,nga:893,images/nga_893.jpg,,"Saint Catherine of Alexandria, with an Angel [right panel]",Pietro Lorenzetti
+train,nga,clean,nga:89604,nga:89604,images/nga_89604.jpg,,Misse and Luttine,Jean-Baptiste Oudry
+train,nga,clean,nga:89686,nga:89686,images/nga_89686.jpg,,The Trap,Henri de Toulouse-Lautrec
+train,nga,clean,nga:92988,nga:92988,images/nga_92988.jpg,,Nude,William Merritt Chase
+train,nga,clean,nga:92994,nga:92994,images/nga_92994.jpg,,Self-Portrait with White Collar,Edgar Degas
 train,nga,clean,nga:92999,nga:92999,images/nga_92999.jpg,,Landscape of the Ile-de-France,Edouard Vuillard
+train,nga,clean,nga:93000,nga:93000,images/nga_93000.jpg,,"Self-Portrait, Aged 21",Edouard Vuillard
+train,nga,clean,nga:93046,nga:93046,images/nga_93046.jpg,,Still Life with Peonies,Paul Gauguin
 train,nga,clean,nga:93667,nga:93667,images/nga_93667.jpg,,Yarmouth Jetty,John Constable
+train,nga,clean,nga:93668,nga:93668,images/nga_93668.jpg,,Landscape in Auvergne,Henri-Joseph Harpignies
 train,nga,clean,nga:96655,nga:96655,images/nga_96655.jpg,,Still Life with Flowers and Fruit,Jan van Huysum
 train,nga,clean,nga:97,nga:97,images/nga_97.jpg,,The House of Cards,Jean Siméon Chardin
 train,nga,clean,nga:97063,nga:97063,images/nga_97063.jpg,,Marie Buloz Pailleron (Madame Édouard Pailleron),John Singer Sargent
+train,nga,clean,nga:991,nga:991,images/nga_991.jpg,,Thérèse Louise de Sureda,Francisco Goya
 train,nga,clean,nga:992,nga:992,images/nga_992.jpg,,Baron Graham,John Singleton Copley
 train,wikiart,clean,wikiart:wikiart_00000000,wikiart:wikiart_00000000,images/wikiart_00000000.jpg,,,vincent-van-gogh
 train,wikiart,clean,wikiart:wikiart_00000002,wikiart:wikiart_00000002,images/wikiart_00000002.jpg,,,paul-cezanne
@@ -1379,6 +1759,968 @@ train,wikiart,clean,wikiart:wikiart_00000793,wikiart:wikiart_00000793,images/wik
 train,wikiart,clean,wikiart:wikiart_00000795,wikiart:wikiart_00000795,images/wikiart_00000795.jpg,,,pyotr-konchalovsky
 train,wikiart,clean,wikiart:wikiart_00000797,wikiart:wikiart_00000797,images/wikiart_00000797.jpg,,,pierre-auguste-renoir
 train,wikiart,clean,wikiart:wikiart_00000799,wikiart:wikiart_00000799,images/wikiart_00000799.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000801,wikiart:wikiart_00000801,images/wikiart_00000801.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000802,wikiart:wikiart_00000802,images/wikiart_00000802.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000803,wikiart:wikiart_00000803,images/wikiart_00000803.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000804,wikiart:wikiart_00000804,images/wikiart_00000804.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000805,wikiart:wikiart_00000805,images/wikiart_00000805.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000806,wikiart:wikiart_00000806,images/wikiart_00000806.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000807,wikiart:wikiart_00000807,images/wikiart_00000807.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000810,wikiart:wikiart_00000810,images/wikiart_00000810.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000811,wikiart:wikiart_00000811,images/wikiart_00000811.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000812,wikiart:wikiart_00000812,images/wikiart_00000812.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000814,wikiart:wikiart_00000814,images/wikiart_00000814.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000815,wikiart:wikiart_00000815,images/wikiart_00000815.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000816,wikiart:wikiart_00000816,images/wikiart_00000816.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000817,wikiart:wikiart_00000817,images/wikiart_00000817.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000818,wikiart:wikiart_00000818,images/wikiart_00000818.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000819,wikiart:wikiart_00000819,images/wikiart_00000819.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000820,wikiart:wikiart_00000820,images/wikiart_00000820.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000821,wikiart:wikiart_00000821,images/wikiart_00000821.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000822,wikiart:wikiart_00000822,images/wikiart_00000822.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000823,wikiart:wikiart_00000823,images/wikiart_00000823.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000826,wikiart:wikiart_00000826,images/wikiart_00000826.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000827,wikiart:wikiart_00000827,images/wikiart_00000827.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000828,wikiart:wikiart_00000828,images/wikiart_00000828.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000829,wikiart:wikiart_00000829,images/wikiart_00000829.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000830,wikiart:wikiart_00000830,images/wikiart_00000830.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000831,wikiart:wikiart_00000831,images/wikiart_00000831.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000832,wikiart:wikiart_00000832,images/wikiart_00000832.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000833,wikiart:wikiart_00000833,images/wikiart_00000833.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000834,wikiart:wikiart_00000834,images/wikiart_00000834.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000835,wikiart:wikiart_00000835,images/wikiart_00000835.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000837,wikiart:wikiart_00000837,images/wikiart_00000837.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000838,wikiart:wikiart_00000838,images/wikiart_00000838.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000840,wikiart:wikiart_00000840,images/wikiart_00000840.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000841,wikiart:wikiart_00000841,images/wikiart_00000841.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000842,wikiart:wikiart_00000842,images/wikiart_00000842.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000843,wikiart:wikiart_00000843,images/wikiart_00000843.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000844,wikiart:wikiart_00000844,images/wikiart_00000844.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000846,wikiart:wikiart_00000846,images/wikiart_00000846.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000848,wikiart:wikiart_00000848,images/wikiart_00000848.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000849,wikiart:wikiart_00000849,images/wikiart_00000849.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000850,wikiart:wikiart_00000850,images/wikiart_00000850.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000851,wikiart:wikiart_00000851,images/wikiart_00000851.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000852,wikiart:wikiart_00000852,images/wikiart_00000852.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000853,wikiart:wikiart_00000853,images/wikiart_00000853.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000855,wikiart:wikiart_00000855,images/wikiart_00000855.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000856,wikiart:wikiart_00000856,images/wikiart_00000856.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000857,wikiart:wikiart_00000857,images/wikiart_00000857.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000858,wikiart:wikiart_00000858,images/wikiart_00000858.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000859,wikiart:wikiart_00000859,images/wikiart_00000859.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00000860,wikiart:wikiart_00000860,images/wikiart_00000860.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000862,wikiart:wikiart_00000862,images/wikiart_00000862.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000863,wikiart:wikiart_00000863,images/wikiart_00000863.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000864,wikiart:wikiart_00000864,images/wikiart_00000864.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000865,wikiart:wikiart_00000865,images/wikiart_00000865.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000866,wikiart:wikiart_00000866,images/wikiart_00000866.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000867,wikiart:wikiart_00000867,images/wikiart_00000867.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000868,wikiart:wikiart_00000868,images/wikiart_00000868.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000869,wikiart:wikiart_00000869,images/wikiart_00000869.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000870,wikiart:wikiart_00000870,images/wikiart_00000870.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000872,wikiart:wikiart_00000872,images/wikiart_00000872.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000873,wikiart:wikiart_00000873,images/wikiart_00000873.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000874,wikiart:wikiart_00000874,images/wikiart_00000874.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000875,wikiart:wikiart_00000875,images/wikiart_00000875.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000876,wikiart:wikiart_00000876,images/wikiart_00000876.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000877,wikiart:wikiart_00000877,images/wikiart_00000877.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000878,wikiart:wikiart_00000878,images/wikiart_00000878.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000879,wikiart:wikiart_00000879,images/wikiart_00000879.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000880,wikiart:wikiart_00000880,images/wikiart_00000880.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000881,wikiart:wikiart_00000881,images/wikiart_00000881.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000882,wikiart:wikiart_00000882,images/wikiart_00000882.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000883,wikiart:wikiart_00000883,images/wikiart_00000883.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000884,wikiart:wikiart_00000884,images/wikiart_00000884.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000886,wikiart:wikiart_00000886,images/wikiart_00000886.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000888,wikiart:wikiart_00000888,images/wikiart_00000888.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000889,wikiart:wikiart_00000889,images/wikiart_00000889.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000890,wikiart:wikiart_00000890,images/wikiart_00000890.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000891,wikiart:wikiart_00000891,images/wikiart_00000891.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000892,wikiart:wikiart_00000892,images/wikiart_00000892.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00000893,wikiart:wikiart_00000893,images/wikiart_00000893.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000895,wikiart:wikiart_00000895,images/wikiart_00000895.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000896,wikiart:wikiart_00000896,images/wikiart_00000896.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000898,wikiart:wikiart_00000898,images/wikiart_00000898.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000899,wikiart:wikiart_00000899,images/wikiart_00000899.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000901,wikiart:wikiart_00000901,images/wikiart_00000901.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000902,wikiart:wikiart_00000902,images/wikiart_00000902.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000903,wikiart:wikiart_00000903,images/wikiart_00000903.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000904,wikiart:wikiart_00000904,images/wikiart_00000904.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000905,wikiart:wikiart_00000905,images/wikiart_00000905.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000906,wikiart:wikiart_00000906,images/wikiart_00000906.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000907,wikiart:wikiart_00000907,images/wikiart_00000907.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000908,wikiart:wikiart_00000908,images/wikiart_00000908.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000909,wikiart:wikiart_00000909,images/wikiart_00000909.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000910,wikiart:wikiart_00000910,images/wikiart_00000910.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000911,wikiart:wikiart_00000911,images/wikiart_00000911.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000912,wikiart:wikiart_00000912,images/wikiart_00000912.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000914,wikiart:wikiart_00000914,images/wikiart_00000914.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00000915,wikiart:wikiart_00000915,images/wikiart_00000915.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000916,wikiart:wikiart_00000916,images/wikiart_00000916.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000917,wikiart:wikiart_00000917,images/wikiart_00000917.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000918,wikiart:wikiart_00000918,images/wikiart_00000918.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000919,wikiart:wikiart_00000919,images/wikiart_00000919.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000920,wikiart:wikiart_00000920,images/wikiart_00000920.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000921,wikiart:wikiart_00000921,images/wikiart_00000921.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000923,wikiart:wikiart_00000923,images/wikiart_00000923.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000925,wikiart:wikiart_00000925,images/wikiart_00000925.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000927,wikiart:wikiart_00000927,images/wikiart_00000927.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000928,wikiart:wikiart_00000928,images/wikiart_00000928.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000929,wikiart:wikiart_00000929,images/wikiart_00000929.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00000930,wikiart:wikiart_00000930,images/wikiart_00000930.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000931,wikiart:wikiart_00000931,images/wikiart_00000931.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000933,wikiart:wikiart_00000933,images/wikiart_00000933.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00000934,wikiart:wikiart_00000934,images/wikiart_00000934.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000935,wikiart:wikiart_00000935,images/wikiart_00000935.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000936,wikiart:wikiart_00000936,images/wikiart_00000936.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000937,wikiart:wikiart_00000937,images/wikiart_00000937.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000938,wikiart:wikiart_00000938,images/wikiart_00000938.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000939,wikiart:wikiart_00000939,images/wikiart_00000939.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000940,wikiart:wikiart_00000940,images/wikiart_00000940.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000941,wikiart:wikiart_00000941,images/wikiart_00000941.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00000942,wikiart:wikiart_00000942,images/wikiart_00000942.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000943,wikiart:wikiart_00000943,images/wikiart_00000943.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000946,wikiart:wikiart_00000946,images/wikiart_00000946.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000947,wikiart:wikiart_00000947,images/wikiart_00000947.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000948,wikiart:wikiart_00000948,images/wikiart_00000948.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000949,wikiart:wikiart_00000949,images/wikiart_00000949.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00000953,wikiart:wikiart_00000953,images/wikiart_00000953.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000954,wikiart:wikiart_00000954,images/wikiart_00000954.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00000955,wikiart:wikiart_00000955,images/wikiart_00000955.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000957,wikiart:wikiart_00000957,images/wikiart_00000957.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000958,wikiart:wikiart_00000958,images/wikiart_00000958.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00000959,wikiart:wikiart_00000959,images/wikiart_00000959.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000960,wikiart:wikiart_00000960,images/wikiart_00000960.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00000961,wikiart:wikiart_00000961,images/wikiart_00000961.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000962,wikiart:wikiart_00000962,images/wikiart_00000962.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000964,wikiart:wikiart_00000964,images/wikiart_00000964.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000965,wikiart:wikiart_00000965,images/wikiart_00000965.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000966,wikiart:wikiart_00000966,images/wikiart_00000966.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00000970,wikiart:wikiart_00000970,images/wikiart_00000970.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000971,wikiart:wikiart_00000971,images/wikiart_00000971.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000972,wikiart:wikiart_00000972,images/wikiart_00000972.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000973,wikiart:wikiart_00000973,images/wikiart_00000973.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000974,wikiart:wikiart_00000974,images/wikiart_00000974.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000975,wikiart:wikiart_00000975,images/wikiart_00000975.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000977,wikiart:wikiart_00000977,images/wikiart_00000977.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000978,wikiart:wikiart_00000978,images/wikiart_00000978.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00000979,wikiart:wikiart_00000979,images/wikiart_00000979.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000980,wikiart:wikiart_00000980,images/wikiart_00000980.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00000981,wikiart:wikiart_00000981,images/wikiart_00000981.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00000982,wikiart:wikiart_00000982,images/wikiart_00000982.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00000983,wikiart:wikiart_00000983,images/wikiart_00000983.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000985,wikiart:wikiart_00000985,images/wikiart_00000985.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00000987,wikiart:wikiart_00000987,images/wikiart_00000987.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00000989,wikiart:wikiart_00000989,images/wikiart_00000989.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00000991,wikiart:wikiart_00000991,images/wikiart_00000991.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00000992,wikiart:wikiart_00000992,images/wikiart_00000992.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00000993,wikiart:wikiart_00000993,images/wikiart_00000993.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00000994,wikiart:wikiart_00000994,images/wikiart_00000994.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00000995,wikiart:wikiart_00000995,images/wikiart_00000995.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00000996,wikiart:wikiart_00000996,images/wikiart_00000996.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000997,wikiart:wikiart_00000997,images/wikiart_00000997.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00000998,wikiart:wikiart_00000998,images/wikiart_00000998.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001000,wikiart:wikiart_00001000,images/wikiart_00001000.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001002,wikiart:wikiart_00001002,images/wikiart_00001002.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001003,wikiart:wikiart_00001003,images/wikiart_00001003.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001004,wikiart:wikiart_00001004,images/wikiart_00001004.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001006,wikiart:wikiart_00001006,images/wikiart_00001006.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001007,wikiart:wikiart_00001007,images/wikiart_00001007.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001008,wikiart:wikiart_00001008,images/wikiart_00001008.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001009,wikiart:wikiart_00001009,images/wikiart_00001009.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001010,wikiart:wikiart_00001010,images/wikiart_00001010.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001011,wikiart:wikiart_00001011,images/wikiart_00001011.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001016,wikiart:wikiart_00001016,images/wikiart_00001016.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001017,wikiart:wikiart_00001017,images/wikiart_00001017.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001018,wikiart:wikiart_00001018,images/wikiart_00001018.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001019,wikiart:wikiart_00001019,images/wikiart_00001019.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001021,wikiart:wikiart_00001021,images/wikiart_00001021.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001022,wikiart:wikiart_00001022,images/wikiart_00001022.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001023,wikiart:wikiart_00001023,images/wikiart_00001023.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001024,wikiart:wikiart_00001024,images/wikiart_00001024.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001025,wikiart:wikiart_00001025,images/wikiart_00001025.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001026,wikiart:wikiart_00001026,images/wikiart_00001026.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001027,wikiart:wikiart_00001027,images/wikiart_00001027.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001028,wikiart:wikiart_00001028,images/wikiart_00001028.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001030,wikiart:wikiart_00001030,images/wikiart_00001030.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001031,wikiart:wikiart_00001031,images/wikiart_00001031.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001032,wikiart:wikiart_00001032,images/wikiart_00001032.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001033,wikiart:wikiart_00001033,images/wikiart_00001033.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001035,wikiart:wikiart_00001035,images/wikiart_00001035.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001036,wikiart:wikiart_00001036,images/wikiart_00001036.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001037,wikiart:wikiart_00001037,images/wikiart_00001037.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001038,wikiart:wikiart_00001038,images/wikiart_00001038.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001039,wikiart:wikiart_00001039,images/wikiart_00001039.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001040,wikiart:wikiart_00001040,images/wikiart_00001040.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001041,wikiart:wikiart_00001041,images/wikiart_00001041.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001043,wikiart:wikiart_00001043,images/wikiart_00001043.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001044,wikiart:wikiart_00001044,images/wikiart_00001044.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001046,wikiart:wikiart_00001046,images/wikiart_00001046.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001047,wikiart:wikiart_00001047,images/wikiart_00001047.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001048,wikiart:wikiart_00001048,images/wikiart_00001048.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001051,wikiart:wikiart_00001051,images/wikiart_00001051.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001052,wikiart:wikiart_00001052,images/wikiart_00001052.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001053,wikiart:wikiart_00001053,images/wikiart_00001053.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001054,wikiart:wikiart_00001054,images/wikiart_00001054.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001055,wikiart:wikiart_00001055,images/wikiart_00001055.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001056,wikiart:wikiart_00001056,images/wikiart_00001056.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001058,wikiart:wikiart_00001058,images/wikiart_00001058.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001059,wikiart:wikiart_00001059,images/wikiart_00001059.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001060,wikiart:wikiart_00001060,images/wikiart_00001060.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001062,wikiart:wikiart_00001062,images/wikiart_00001062.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001063,wikiart:wikiart_00001063,images/wikiart_00001063.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001064,wikiart:wikiart_00001064,images/wikiart_00001064.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001065,wikiart:wikiart_00001065,images/wikiart_00001065.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001066,wikiart:wikiart_00001066,images/wikiart_00001066.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001068,wikiart:wikiart_00001068,images/wikiart_00001068.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001069,wikiart:wikiart_00001069,images/wikiart_00001069.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001070,wikiart:wikiart_00001070,images/wikiart_00001070.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001072,wikiart:wikiart_00001072,images/wikiart_00001072.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001073,wikiart:wikiart_00001073,images/wikiart_00001073.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001074,wikiart:wikiart_00001074,images/wikiart_00001074.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001075,wikiart:wikiart_00001075,images/wikiart_00001075.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001076,wikiart:wikiart_00001076,images/wikiart_00001076.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001078,wikiart:wikiart_00001078,images/wikiart_00001078.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001080,wikiart:wikiart_00001080,images/wikiart_00001080.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001081,wikiart:wikiart_00001081,images/wikiart_00001081.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001082,wikiart:wikiart_00001082,images/wikiart_00001082.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001083,wikiart:wikiart_00001083,images/wikiart_00001083.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001084,wikiart:wikiart_00001084,images/wikiart_00001084.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001085,wikiart:wikiart_00001085,images/wikiart_00001085.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001086,wikiart:wikiart_00001086,images/wikiart_00001086.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001088,wikiart:wikiart_00001088,images/wikiart_00001088.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001089,wikiart:wikiart_00001089,images/wikiart_00001089.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001090,wikiart:wikiart_00001090,images/wikiart_00001090.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001091,wikiart:wikiart_00001091,images/wikiart_00001091.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001092,wikiart:wikiart_00001092,images/wikiart_00001092.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001093,wikiart:wikiart_00001093,images/wikiart_00001093.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001094,wikiart:wikiart_00001094,images/wikiart_00001094.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001095,wikiart:wikiart_00001095,images/wikiart_00001095.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001096,wikiart:wikiart_00001096,images/wikiart_00001096.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001097,wikiart:wikiart_00001097,images/wikiart_00001097.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001098,wikiart:wikiart_00001098,images/wikiart_00001098.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001099,wikiart:wikiart_00001099,images/wikiart_00001099.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001100,wikiart:wikiart_00001100,images/wikiart_00001100.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001101,wikiart:wikiart_00001101,images/wikiart_00001101.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001102,wikiart:wikiart_00001102,images/wikiart_00001102.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001103,wikiart:wikiart_00001103,images/wikiart_00001103.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001104,wikiart:wikiart_00001104,images/wikiart_00001104.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001105,wikiart:wikiart_00001105,images/wikiart_00001105.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001106,wikiart:wikiart_00001106,images/wikiart_00001106.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001107,wikiart:wikiart_00001107,images/wikiart_00001107.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001108,wikiart:wikiart_00001108,images/wikiart_00001108.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001109,wikiart:wikiart_00001109,images/wikiart_00001109.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001111,wikiart:wikiart_00001111,images/wikiart_00001111.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001113,wikiart:wikiart_00001113,images/wikiart_00001113.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001114,wikiart:wikiart_00001114,images/wikiart_00001114.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001115,wikiart:wikiart_00001115,images/wikiart_00001115.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001116,wikiart:wikiart_00001116,images/wikiart_00001116.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001117,wikiart:wikiart_00001117,images/wikiart_00001117.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001119,wikiart:wikiart_00001119,images/wikiart_00001119.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001120,wikiart:wikiart_00001120,images/wikiart_00001120.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001121,wikiart:wikiart_00001121,images/wikiart_00001121.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001122,wikiart:wikiart_00001122,images/wikiart_00001122.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001123,wikiart:wikiart_00001123,images/wikiart_00001123.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001124,wikiart:wikiart_00001124,images/wikiart_00001124.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001125,wikiart:wikiart_00001125,images/wikiart_00001125.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001127,wikiart:wikiart_00001127,images/wikiart_00001127.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001128,wikiart:wikiart_00001128,images/wikiart_00001128.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001129,wikiart:wikiart_00001129,images/wikiart_00001129.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001130,wikiart:wikiart_00001130,images/wikiart_00001130.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001131,wikiart:wikiart_00001131,images/wikiart_00001131.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001134,wikiart:wikiart_00001134,images/wikiart_00001134.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001135,wikiart:wikiart_00001135,images/wikiart_00001135.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001136,wikiart:wikiart_00001136,images/wikiart_00001136.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001137,wikiart:wikiart_00001137,images/wikiart_00001137.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001138,wikiart:wikiart_00001138,images/wikiart_00001138.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001139,wikiart:wikiart_00001139,images/wikiart_00001139.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001140,wikiart:wikiart_00001140,images/wikiart_00001140.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001142,wikiart:wikiart_00001142,images/wikiart_00001142.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001143,wikiart:wikiart_00001143,images/wikiart_00001143.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001144,wikiart:wikiart_00001144,images/wikiart_00001144.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001145,wikiart:wikiart_00001145,images/wikiart_00001145.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001146,wikiart:wikiart_00001146,images/wikiart_00001146.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001148,wikiart:wikiart_00001148,images/wikiart_00001148.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001149,wikiart:wikiart_00001149,images/wikiart_00001149.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001150,wikiart:wikiart_00001150,images/wikiart_00001150.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001151,wikiart:wikiart_00001151,images/wikiart_00001151.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001152,wikiart:wikiart_00001152,images/wikiart_00001152.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001154,wikiart:wikiart_00001154,images/wikiart_00001154.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001155,wikiart:wikiart_00001155,images/wikiart_00001155.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001157,wikiart:wikiart_00001157,images/wikiart_00001157.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001158,wikiart:wikiart_00001158,images/wikiart_00001158.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001159,wikiart:wikiart_00001159,images/wikiart_00001159.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001160,wikiart:wikiart_00001160,images/wikiart_00001160.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001161,wikiart:wikiart_00001161,images/wikiart_00001161.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001163,wikiart:wikiart_00001163,images/wikiart_00001163.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001164,wikiart:wikiart_00001164,images/wikiart_00001164.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001165,wikiart:wikiart_00001165,images/wikiart_00001165.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001166,wikiart:wikiart_00001166,images/wikiart_00001166.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001167,wikiart:wikiart_00001167,images/wikiart_00001167.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001169,wikiart:wikiart_00001169,images/wikiart_00001169.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001170,wikiart:wikiart_00001170,images/wikiart_00001170.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00001172,wikiart:wikiart_00001172,images/wikiart_00001172.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001173,wikiart:wikiart_00001173,images/wikiart_00001173.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001174,wikiart:wikiart_00001174,images/wikiart_00001174.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001175,wikiart:wikiart_00001175,images/wikiart_00001175.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001176,wikiart:wikiart_00001176,images/wikiart_00001176.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001177,wikiart:wikiart_00001177,images/wikiart_00001177.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001178,wikiart:wikiart_00001178,images/wikiart_00001178.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001179,wikiart:wikiart_00001179,images/wikiart_00001179.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001180,wikiart:wikiart_00001180,images/wikiart_00001180.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001181,wikiart:wikiart_00001181,images/wikiart_00001181.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001182,wikiart:wikiart_00001182,images/wikiart_00001182.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001183,wikiart:wikiart_00001183,images/wikiart_00001183.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001184,wikiart:wikiart_00001184,images/wikiart_00001184.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001185,wikiart:wikiart_00001185,images/wikiart_00001185.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001186,wikiart:wikiart_00001186,images/wikiart_00001186.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001187,wikiart:wikiart_00001187,images/wikiart_00001187.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001189,wikiart:wikiart_00001189,images/wikiart_00001189.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001190,wikiart:wikiart_00001190,images/wikiart_00001190.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001191,wikiart:wikiart_00001191,images/wikiart_00001191.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001192,wikiart:wikiart_00001192,images/wikiart_00001192.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001193,wikiart:wikiart_00001193,images/wikiart_00001193.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001194,wikiart:wikiart_00001194,images/wikiart_00001194.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001195,wikiart:wikiart_00001195,images/wikiart_00001195.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001198,wikiart:wikiart_00001198,images/wikiart_00001198.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001199,wikiart:wikiart_00001199,images/wikiart_00001199.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001200,wikiart:wikiart_00001200,images/wikiart_00001200.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001201,wikiart:wikiart_00001201,images/wikiart_00001201.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001202,wikiart:wikiart_00001202,images/wikiart_00001202.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001203,wikiart:wikiart_00001203,images/wikiart_00001203.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001204,wikiart:wikiart_00001204,images/wikiart_00001204.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001205,wikiart:wikiart_00001205,images/wikiart_00001205.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001206,wikiart:wikiart_00001206,images/wikiart_00001206.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001207,wikiart:wikiart_00001207,images/wikiart_00001207.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001208,wikiart:wikiart_00001208,images/wikiart_00001208.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001209,wikiart:wikiart_00001209,images/wikiart_00001209.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001210,wikiart:wikiart_00001210,images/wikiart_00001210.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001212,wikiart:wikiart_00001212,images/wikiart_00001212.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001216,wikiart:wikiart_00001216,images/wikiart_00001216.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001217,wikiart:wikiart_00001217,images/wikiart_00001217.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001218,wikiart:wikiart_00001218,images/wikiart_00001218.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001219,wikiart:wikiart_00001219,images/wikiart_00001219.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001220,wikiart:wikiart_00001220,images/wikiart_00001220.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001223,wikiart:wikiart_00001223,images/wikiart_00001223.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001224,wikiart:wikiart_00001224,images/wikiart_00001224.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001225,wikiart:wikiart_00001225,images/wikiart_00001225.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001226,wikiart:wikiart_00001226,images/wikiart_00001226.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001227,wikiart:wikiart_00001227,images/wikiart_00001227.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001228,wikiart:wikiart_00001228,images/wikiart_00001228.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001229,wikiart:wikiart_00001229,images/wikiart_00001229.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001230,wikiart:wikiart_00001230,images/wikiart_00001230.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001231,wikiart:wikiart_00001231,images/wikiart_00001231.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001232,wikiart:wikiart_00001232,images/wikiart_00001232.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001233,wikiart:wikiart_00001233,images/wikiart_00001233.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001234,wikiart:wikiart_00001234,images/wikiart_00001234.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001236,wikiart:wikiart_00001236,images/wikiart_00001236.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001237,wikiart:wikiart_00001237,images/wikiart_00001237.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001238,wikiart:wikiart_00001238,images/wikiart_00001238.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001239,wikiart:wikiart_00001239,images/wikiart_00001239.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001240,wikiart:wikiart_00001240,images/wikiart_00001240.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001241,wikiart:wikiart_00001241,images/wikiart_00001241.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001243,wikiart:wikiart_00001243,images/wikiart_00001243.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001244,wikiart:wikiart_00001244,images/wikiart_00001244.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001247,wikiart:wikiart_00001247,images/wikiart_00001247.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001248,wikiart:wikiart_00001248,images/wikiart_00001248.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001249,wikiart:wikiart_00001249,images/wikiart_00001249.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001250,wikiart:wikiart_00001250,images/wikiart_00001250.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001251,wikiart:wikiart_00001251,images/wikiart_00001251.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001252,wikiart:wikiart_00001252,images/wikiart_00001252.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001253,wikiart:wikiart_00001253,images/wikiart_00001253.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001254,wikiart:wikiart_00001254,images/wikiart_00001254.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001255,wikiart:wikiart_00001255,images/wikiart_00001255.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001257,wikiart:wikiart_00001257,images/wikiart_00001257.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001258,wikiart:wikiart_00001258,images/wikiart_00001258.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001261,wikiart:wikiart_00001261,images/wikiart_00001261.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001262,wikiart:wikiart_00001262,images/wikiart_00001262.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001264,wikiart:wikiart_00001264,images/wikiart_00001264.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001265,wikiart:wikiart_00001265,images/wikiart_00001265.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001266,wikiart:wikiart_00001266,images/wikiart_00001266.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001268,wikiart:wikiart_00001268,images/wikiart_00001268.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001270,wikiart:wikiart_00001270,images/wikiart_00001270.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001273,wikiart:wikiart_00001273,images/wikiart_00001273.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001274,wikiart:wikiart_00001274,images/wikiart_00001274.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001276,wikiart:wikiart_00001276,images/wikiart_00001276.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001278,wikiart:wikiart_00001278,images/wikiart_00001278.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001279,wikiart:wikiart_00001279,images/wikiart_00001279.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001280,wikiart:wikiart_00001280,images/wikiart_00001280.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001281,wikiart:wikiart_00001281,images/wikiart_00001281.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001282,wikiart:wikiart_00001282,images/wikiart_00001282.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001283,wikiart:wikiart_00001283,images/wikiart_00001283.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001284,wikiart:wikiart_00001284,images/wikiart_00001284.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001286,wikiart:wikiart_00001286,images/wikiart_00001286.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001287,wikiart:wikiart_00001287,images/wikiart_00001287.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001288,wikiart:wikiart_00001288,images/wikiart_00001288.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001289,wikiart:wikiart_00001289,images/wikiart_00001289.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001290,wikiart:wikiart_00001290,images/wikiart_00001290.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001291,wikiart:wikiart_00001291,images/wikiart_00001291.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001292,wikiart:wikiart_00001292,images/wikiart_00001292.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001294,wikiart:wikiart_00001294,images/wikiart_00001294.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001295,wikiart:wikiart_00001295,images/wikiart_00001295.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001296,wikiart:wikiart_00001296,images/wikiart_00001296.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001297,wikiart:wikiart_00001297,images/wikiart_00001297.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001298,wikiart:wikiart_00001298,images/wikiart_00001298.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001299,wikiart:wikiart_00001299,images/wikiart_00001299.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001300,wikiart:wikiart_00001300,images/wikiart_00001300.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001301,wikiart:wikiart_00001301,images/wikiart_00001301.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001302,wikiart:wikiart_00001302,images/wikiart_00001302.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001303,wikiart:wikiart_00001303,images/wikiart_00001303.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001304,wikiart:wikiart_00001304,images/wikiart_00001304.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001305,wikiart:wikiart_00001305,images/wikiart_00001305.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001307,wikiart:wikiart_00001307,images/wikiart_00001307.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001308,wikiart:wikiart_00001308,images/wikiart_00001308.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001311,wikiart:wikiart_00001311,images/wikiart_00001311.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001312,wikiart:wikiart_00001312,images/wikiart_00001312.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001313,wikiart:wikiart_00001313,images/wikiart_00001313.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001314,wikiart:wikiart_00001314,images/wikiart_00001314.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001315,wikiart:wikiart_00001315,images/wikiart_00001315.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001316,wikiart:wikiart_00001316,images/wikiart_00001316.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001317,wikiart:wikiart_00001317,images/wikiart_00001317.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001319,wikiart:wikiart_00001319,images/wikiart_00001319.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001320,wikiart:wikiart_00001320,images/wikiart_00001320.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001321,wikiart:wikiart_00001321,images/wikiart_00001321.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001324,wikiart:wikiart_00001324,images/wikiart_00001324.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001326,wikiart:wikiart_00001326,images/wikiart_00001326.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001328,wikiart:wikiart_00001328,images/wikiart_00001328.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001330,wikiart:wikiart_00001330,images/wikiart_00001330.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001331,wikiart:wikiart_00001331,images/wikiart_00001331.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001332,wikiart:wikiart_00001332,images/wikiart_00001332.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001333,wikiart:wikiart_00001333,images/wikiart_00001333.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001334,wikiart:wikiart_00001334,images/wikiart_00001334.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001337,wikiart:wikiart_00001337,images/wikiart_00001337.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001338,wikiart:wikiart_00001338,images/wikiart_00001338.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001339,wikiart:wikiart_00001339,images/wikiart_00001339.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001341,wikiart:wikiart_00001341,images/wikiart_00001341.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001342,wikiart:wikiart_00001342,images/wikiart_00001342.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001343,wikiart:wikiart_00001343,images/wikiart_00001343.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001344,wikiart:wikiart_00001344,images/wikiart_00001344.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001345,wikiart:wikiart_00001345,images/wikiart_00001345.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001346,wikiart:wikiart_00001346,images/wikiart_00001346.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001347,wikiart:wikiart_00001347,images/wikiart_00001347.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001348,wikiart:wikiart_00001348,images/wikiart_00001348.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001349,wikiart:wikiart_00001349,images/wikiart_00001349.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001352,wikiart:wikiart_00001352,images/wikiart_00001352.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001355,wikiart:wikiart_00001355,images/wikiart_00001355.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001357,wikiart:wikiart_00001357,images/wikiart_00001357.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001358,wikiart:wikiart_00001358,images/wikiart_00001358.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001359,wikiart:wikiart_00001359,images/wikiart_00001359.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001360,wikiart:wikiart_00001360,images/wikiart_00001360.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001361,wikiart:wikiart_00001361,images/wikiart_00001361.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001362,wikiart:wikiart_00001362,images/wikiart_00001362.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001363,wikiart:wikiart_00001363,images/wikiart_00001363.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001364,wikiart:wikiart_00001364,images/wikiart_00001364.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001366,wikiart:wikiart_00001366,images/wikiart_00001366.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001367,wikiart:wikiart_00001367,images/wikiart_00001367.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001368,wikiart:wikiart_00001368,images/wikiart_00001368.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001369,wikiart:wikiart_00001369,images/wikiart_00001369.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001370,wikiart:wikiart_00001370,images/wikiart_00001370.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001373,wikiart:wikiart_00001373,images/wikiart_00001373.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001374,wikiart:wikiart_00001374,images/wikiart_00001374.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001375,wikiart:wikiart_00001375,images/wikiart_00001375.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001376,wikiart:wikiart_00001376,images/wikiart_00001376.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001377,wikiart:wikiart_00001377,images/wikiart_00001377.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001378,wikiart:wikiart_00001378,images/wikiart_00001378.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001380,wikiart:wikiart_00001380,images/wikiart_00001380.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001381,wikiart:wikiart_00001381,images/wikiart_00001381.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001382,wikiart:wikiart_00001382,images/wikiart_00001382.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001383,wikiart:wikiart_00001383,images/wikiart_00001383.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001384,wikiart:wikiart_00001384,images/wikiart_00001384.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001386,wikiart:wikiart_00001386,images/wikiart_00001386.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001387,wikiart:wikiart_00001387,images/wikiart_00001387.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001388,wikiart:wikiart_00001388,images/wikiart_00001388.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001389,wikiart:wikiart_00001389,images/wikiart_00001389.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001390,wikiart:wikiart_00001390,images/wikiart_00001390.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001391,wikiart:wikiart_00001391,images/wikiart_00001391.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001392,wikiart:wikiart_00001392,images/wikiart_00001392.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001395,wikiart:wikiart_00001395,images/wikiart_00001395.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001396,wikiart:wikiart_00001396,images/wikiart_00001396.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001397,wikiart:wikiart_00001397,images/wikiart_00001397.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001398,wikiart:wikiart_00001398,images/wikiart_00001398.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001399,wikiart:wikiart_00001399,images/wikiart_00001399.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001400,wikiart:wikiart_00001400,images/wikiart_00001400.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001401,wikiart:wikiart_00001401,images/wikiart_00001401.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001402,wikiart:wikiart_00001402,images/wikiart_00001402.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001403,wikiart:wikiart_00001403,images/wikiart_00001403.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001404,wikiart:wikiart_00001404,images/wikiart_00001404.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001405,wikiart:wikiart_00001405,images/wikiart_00001405.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001406,wikiart:wikiart_00001406,images/wikiart_00001406.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001407,wikiart:wikiart_00001407,images/wikiart_00001407.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001408,wikiart:wikiart_00001408,images/wikiart_00001408.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001409,wikiart:wikiart_00001409,images/wikiart_00001409.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001410,wikiart:wikiart_00001410,images/wikiart_00001410.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001411,wikiart:wikiart_00001411,images/wikiart_00001411.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001413,wikiart:wikiart_00001413,images/wikiart_00001413.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001416,wikiart:wikiart_00001416,images/wikiart_00001416.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001417,wikiart:wikiart_00001417,images/wikiart_00001417.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001418,wikiart:wikiart_00001418,images/wikiart_00001418.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001419,wikiart:wikiart_00001419,images/wikiart_00001419.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001421,wikiart:wikiart_00001421,images/wikiart_00001421.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001422,wikiart:wikiart_00001422,images/wikiart_00001422.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001424,wikiart:wikiart_00001424,images/wikiart_00001424.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001425,wikiart:wikiart_00001425,images/wikiart_00001425.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001426,wikiart:wikiart_00001426,images/wikiart_00001426.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001427,wikiart:wikiart_00001427,images/wikiart_00001427.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001428,wikiart:wikiart_00001428,images/wikiart_00001428.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001429,wikiart:wikiart_00001429,images/wikiart_00001429.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001431,wikiart:wikiart_00001431,images/wikiart_00001431.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001432,wikiart:wikiart_00001432,images/wikiart_00001432.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001433,wikiart:wikiart_00001433,images/wikiart_00001433.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001434,wikiart:wikiart_00001434,images/wikiart_00001434.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001435,wikiart:wikiart_00001435,images/wikiart_00001435.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001437,wikiart:wikiart_00001437,images/wikiart_00001437.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001438,wikiart:wikiart_00001438,images/wikiart_00001438.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001439,wikiart:wikiart_00001439,images/wikiart_00001439.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001440,wikiart:wikiart_00001440,images/wikiart_00001440.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001441,wikiart:wikiart_00001441,images/wikiart_00001441.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001442,wikiart:wikiart_00001442,images/wikiart_00001442.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001443,wikiart:wikiart_00001443,images/wikiart_00001443.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001444,wikiart:wikiart_00001444,images/wikiart_00001444.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001445,wikiart:wikiart_00001445,images/wikiart_00001445.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001446,wikiart:wikiart_00001446,images/wikiart_00001446.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001447,wikiart:wikiart_00001447,images/wikiart_00001447.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001448,wikiart:wikiart_00001448,images/wikiart_00001448.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001449,wikiart:wikiart_00001449,images/wikiart_00001449.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001450,wikiart:wikiart_00001450,images/wikiart_00001450.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001451,wikiart:wikiart_00001451,images/wikiart_00001451.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001452,wikiart:wikiart_00001452,images/wikiart_00001452.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001453,wikiart:wikiart_00001453,images/wikiart_00001453.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001454,wikiart:wikiart_00001454,images/wikiart_00001454.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001456,wikiart:wikiart_00001456,images/wikiart_00001456.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001457,wikiart:wikiart_00001457,images/wikiart_00001457.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001458,wikiart:wikiart_00001458,images/wikiart_00001458.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001460,wikiart:wikiart_00001460,images/wikiart_00001460.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001461,wikiart:wikiart_00001461,images/wikiart_00001461.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001463,wikiart:wikiart_00001463,images/wikiart_00001463.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001465,wikiart:wikiart_00001465,images/wikiart_00001465.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001466,wikiart:wikiart_00001466,images/wikiart_00001466.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001468,wikiart:wikiart_00001468,images/wikiart_00001468.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001470,wikiart:wikiart_00001470,images/wikiart_00001470.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001471,wikiart:wikiart_00001471,images/wikiart_00001471.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001472,wikiart:wikiart_00001472,images/wikiart_00001472.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001473,wikiart:wikiart_00001473,images/wikiart_00001473.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001474,wikiart:wikiart_00001474,images/wikiart_00001474.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001475,wikiart:wikiart_00001475,images/wikiart_00001475.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001476,wikiart:wikiart_00001476,images/wikiart_00001476.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001477,wikiart:wikiart_00001477,images/wikiart_00001477.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001478,wikiart:wikiart_00001478,images/wikiart_00001478.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001479,wikiart:wikiart_00001479,images/wikiart_00001479.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001481,wikiart:wikiart_00001481,images/wikiart_00001481.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001482,wikiart:wikiart_00001482,images/wikiart_00001482.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001485,wikiart:wikiart_00001485,images/wikiart_00001485.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001486,wikiart:wikiart_00001486,images/wikiart_00001486.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001487,wikiart:wikiart_00001487,images/wikiart_00001487.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001489,wikiart:wikiart_00001489,images/wikiart_00001489.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001491,wikiart:wikiart_00001491,images/wikiart_00001491.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001492,wikiart:wikiart_00001492,images/wikiart_00001492.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001493,wikiart:wikiart_00001493,images/wikiart_00001493.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001494,wikiart:wikiart_00001494,images/wikiart_00001494.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001495,wikiart:wikiart_00001495,images/wikiart_00001495.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001496,wikiart:wikiart_00001496,images/wikiart_00001496.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001498,wikiart:wikiart_00001498,images/wikiart_00001498.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001499,wikiart:wikiart_00001499,images/wikiart_00001499.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001500,wikiart:wikiart_00001500,images/wikiart_00001500.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001501,wikiart:wikiart_00001501,images/wikiart_00001501.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001503,wikiart:wikiart_00001503,images/wikiart_00001503.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001504,wikiart:wikiart_00001504,images/wikiart_00001504.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001505,wikiart:wikiart_00001505,images/wikiart_00001505.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001506,wikiart:wikiart_00001506,images/wikiart_00001506.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001507,wikiart:wikiart_00001507,images/wikiart_00001507.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001508,wikiart:wikiart_00001508,images/wikiart_00001508.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001509,wikiart:wikiart_00001509,images/wikiart_00001509.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001510,wikiart:wikiart_00001510,images/wikiart_00001510.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001511,wikiart:wikiart_00001511,images/wikiart_00001511.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001512,wikiart:wikiart_00001512,images/wikiart_00001512.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001513,wikiart:wikiart_00001513,images/wikiart_00001513.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001514,wikiart:wikiart_00001514,images/wikiart_00001514.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001515,wikiart:wikiart_00001515,images/wikiart_00001515.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001516,wikiart:wikiart_00001516,images/wikiart_00001516.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001517,wikiart:wikiart_00001517,images/wikiart_00001517.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001518,wikiart:wikiart_00001518,images/wikiart_00001518.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001519,wikiart:wikiart_00001519,images/wikiart_00001519.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001521,wikiart:wikiart_00001521,images/wikiart_00001521.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001522,wikiart:wikiart_00001522,images/wikiart_00001522.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001523,wikiart:wikiart_00001523,images/wikiart_00001523.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001525,wikiart:wikiart_00001525,images/wikiart_00001525.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001526,wikiart:wikiart_00001526,images/wikiart_00001526.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001528,wikiart:wikiart_00001528,images/wikiart_00001528.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001529,wikiart:wikiart_00001529,images/wikiart_00001529.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001531,wikiart:wikiart_00001531,images/wikiart_00001531.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001532,wikiart:wikiart_00001532,images/wikiart_00001532.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001534,wikiart:wikiart_00001534,images/wikiart_00001534.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001535,wikiart:wikiart_00001535,images/wikiart_00001535.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001536,wikiart:wikiart_00001536,images/wikiart_00001536.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001540,wikiart:wikiart_00001540,images/wikiart_00001540.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001543,wikiart:wikiart_00001543,images/wikiart_00001543.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001544,wikiart:wikiart_00001544,images/wikiart_00001544.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001545,wikiart:wikiart_00001545,images/wikiart_00001545.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001547,wikiart:wikiart_00001547,images/wikiart_00001547.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001548,wikiart:wikiart_00001548,images/wikiart_00001548.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001549,wikiart:wikiart_00001549,images/wikiart_00001549.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001550,wikiart:wikiart_00001550,images/wikiart_00001550.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001551,wikiart:wikiart_00001551,images/wikiart_00001551.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001552,wikiart:wikiart_00001552,images/wikiart_00001552.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001553,wikiart:wikiart_00001553,images/wikiart_00001553.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001555,wikiart:wikiart_00001555,images/wikiart_00001555.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001557,wikiart:wikiart_00001557,images/wikiart_00001557.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001558,wikiart:wikiart_00001558,images/wikiart_00001558.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001559,wikiart:wikiart_00001559,images/wikiart_00001559.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001560,wikiart:wikiart_00001560,images/wikiart_00001560.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001561,wikiart:wikiart_00001561,images/wikiart_00001561.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001562,wikiart:wikiart_00001562,images/wikiart_00001562.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001564,wikiart:wikiart_00001564,images/wikiart_00001564.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001566,wikiart:wikiart_00001566,images/wikiart_00001566.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001568,wikiart:wikiart_00001568,images/wikiart_00001568.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001569,wikiart:wikiart_00001569,images/wikiart_00001569.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001570,wikiart:wikiart_00001570,images/wikiart_00001570.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001571,wikiart:wikiart_00001571,images/wikiart_00001571.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001573,wikiart:wikiart_00001573,images/wikiart_00001573.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001575,wikiart:wikiart_00001575,images/wikiart_00001575.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001576,wikiart:wikiart_00001576,images/wikiart_00001576.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001577,wikiart:wikiart_00001577,images/wikiart_00001577.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001580,wikiart:wikiart_00001580,images/wikiart_00001580.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001581,wikiart:wikiart_00001581,images/wikiart_00001581.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001582,wikiart:wikiart_00001582,images/wikiart_00001582.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001584,wikiart:wikiart_00001584,images/wikiart_00001584.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001585,wikiart:wikiart_00001585,images/wikiart_00001585.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001586,wikiart:wikiart_00001586,images/wikiart_00001586.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001587,wikiart:wikiart_00001587,images/wikiart_00001587.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001588,wikiart:wikiart_00001588,images/wikiart_00001588.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001589,wikiart:wikiart_00001589,images/wikiart_00001589.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001590,wikiart:wikiart_00001590,images/wikiart_00001590.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001591,wikiart:wikiart_00001591,images/wikiart_00001591.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001592,wikiart:wikiart_00001592,images/wikiart_00001592.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001594,wikiart:wikiart_00001594,images/wikiart_00001594.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001595,wikiart:wikiart_00001595,images/wikiart_00001595.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001597,wikiart:wikiart_00001597,images/wikiart_00001597.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001599,wikiart:wikiart_00001599,images/wikiart_00001599.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001601,wikiart:wikiart_00001601,images/wikiart_00001601.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001602,wikiart:wikiart_00001602,images/wikiart_00001602.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001604,wikiart:wikiart_00001604,images/wikiart_00001604.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001605,wikiart:wikiart_00001605,images/wikiart_00001605.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001606,wikiart:wikiart_00001606,images/wikiart_00001606.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001607,wikiart:wikiart_00001607,images/wikiart_00001607.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001609,wikiart:wikiart_00001609,images/wikiart_00001609.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001610,wikiart:wikiart_00001610,images/wikiart_00001610.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001611,wikiart:wikiart_00001611,images/wikiart_00001611.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001612,wikiart:wikiart_00001612,images/wikiart_00001612.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001613,wikiart:wikiart_00001613,images/wikiart_00001613.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001615,wikiart:wikiart_00001615,images/wikiart_00001615.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001616,wikiart:wikiart_00001616,images/wikiart_00001616.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001617,wikiart:wikiart_00001617,images/wikiart_00001617.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001618,wikiart:wikiart_00001618,images/wikiart_00001618.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001619,wikiart:wikiart_00001619,images/wikiart_00001619.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001621,wikiart:wikiart_00001621,images/wikiart_00001621.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001622,wikiart:wikiart_00001622,images/wikiart_00001622.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001623,wikiart:wikiart_00001623,images/wikiart_00001623.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001624,wikiart:wikiart_00001624,images/wikiart_00001624.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001625,wikiart:wikiart_00001625,images/wikiart_00001625.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001626,wikiart:wikiart_00001626,images/wikiart_00001626.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001627,wikiart:wikiart_00001627,images/wikiart_00001627.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001628,wikiart:wikiart_00001628,images/wikiart_00001628.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001630,wikiart:wikiart_00001630,images/wikiart_00001630.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001632,wikiart:wikiart_00001632,images/wikiart_00001632.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001633,wikiart:wikiart_00001633,images/wikiart_00001633.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001635,wikiart:wikiart_00001635,images/wikiart_00001635.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001637,wikiart:wikiart_00001637,images/wikiart_00001637.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001638,wikiart:wikiart_00001638,images/wikiart_00001638.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001639,wikiart:wikiart_00001639,images/wikiart_00001639.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001640,wikiart:wikiart_00001640,images/wikiart_00001640.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001641,wikiart:wikiart_00001641,images/wikiart_00001641.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001642,wikiart:wikiart_00001642,images/wikiart_00001642.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001643,wikiart:wikiart_00001643,images/wikiart_00001643.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001644,wikiart:wikiart_00001644,images/wikiart_00001644.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001645,wikiart:wikiart_00001645,images/wikiart_00001645.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001646,wikiart:wikiart_00001646,images/wikiart_00001646.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001647,wikiart:wikiart_00001647,images/wikiart_00001647.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001650,wikiart:wikiart_00001650,images/wikiart_00001650.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001651,wikiart:wikiart_00001651,images/wikiart_00001651.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001652,wikiart:wikiart_00001652,images/wikiart_00001652.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001653,wikiart:wikiart_00001653,images/wikiart_00001653.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001654,wikiart:wikiart_00001654,images/wikiart_00001654.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001655,wikiart:wikiart_00001655,images/wikiart_00001655.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001656,wikiart:wikiart_00001656,images/wikiart_00001656.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001657,wikiart:wikiart_00001657,images/wikiart_00001657.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001659,wikiart:wikiart_00001659,images/wikiart_00001659.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001661,wikiart:wikiart_00001661,images/wikiart_00001661.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001662,wikiart:wikiart_00001662,images/wikiart_00001662.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001663,wikiart:wikiart_00001663,images/wikiart_00001663.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001664,wikiart:wikiart_00001664,images/wikiart_00001664.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001665,wikiart:wikiart_00001665,images/wikiart_00001665.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001666,wikiart:wikiart_00001666,images/wikiart_00001666.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001667,wikiart:wikiart_00001667,images/wikiart_00001667.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001668,wikiart:wikiart_00001668,images/wikiart_00001668.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001669,wikiart:wikiart_00001669,images/wikiart_00001669.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001670,wikiart:wikiart_00001670,images/wikiart_00001670.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001671,wikiart:wikiart_00001671,images/wikiart_00001671.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001672,wikiart:wikiart_00001672,images/wikiart_00001672.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001673,wikiart:wikiart_00001673,images/wikiart_00001673.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001674,wikiart:wikiart_00001674,images/wikiart_00001674.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001675,wikiart:wikiart_00001675,images/wikiart_00001675.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001676,wikiart:wikiart_00001676,images/wikiart_00001676.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001677,wikiart:wikiart_00001677,images/wikiart_00001677.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001679,wikiart:wikiart_00001679,images/wikiart_00001679.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001680,wikiart:wikiart_00001680,images/wikiart_00001680.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001681,wikiart:wikiart_00001681,images/wikiart_00001681.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001682,wikiart:wikiart_00001682,images/wikiart_00001682.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001683,wikiart:wikiart_00001683,images/wikiart_00001683.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001685,wikiart:wikiart_00001685,images/wikiart_00001685.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001686,wikiart:wikiart_00001686,images/wikiart_00001686.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001687,wikiart:wikiart_00001687,images/wikiart_00001687.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001688,wikiart:wikiart_00001688,images/wikiart_00001688.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001689,wikiart:wikiart_00001689,images/wikiart_00001689.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001690,wikiart:wikiart_00001690,images/wikiart_00001690.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001691,wikiart:wikiart_00001691,images/wikiart_00001691.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001693,wikiart:wikiart_00001693,images/wikiart_00001693.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001694,wikiart:wikiart_00001694,images/wikiart_00001694.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001695,wikiart:wikiart_00001695,images/wikiart_00001695.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001696,wikiart:wikiart_00001696,images/wikiart_00001696.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001698,wikiart:wikiart_00001698,images/wikiart_00001698.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001699,wikiart:wikiart_00001699,images/wikiart_00001699.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001700,wikiart:wikiart_00001700,images/wikiart_00001700.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001702,wikiart:wikiart_00001702,images/wikiart_00001702.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001703,wikiart:wikiart_00001703,images/wikiart_00001703.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001704,wikiart:wikiart_00001704,images/wikiart_00001704.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001705,wikiart:wikiart_00001705,images/wikiart_00001705.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001706,wikiart:wikiart_00001706,images/wikiart_00001706.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001707,wikiart:wikiart_00001707,images/wikiart_00001707.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001708,wikiart:wikiart_00001708,images/wikiart_00001708.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001709,wikiart:wikiart_00001709,images/wikiart_00001709.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001710,wikiart:wikiart_00001710,images/wikiart_00001710.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001711,wikiart:wikiart_00001711,images/wikiart_00001711.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001712,wikiart:wikiart_00001712,images/wikiart_00001712.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001713,wikiart:wikiart_00001713,images/wikiart_00001713.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001714,wikiart:wikiart_00001714,images/wikiart_00001714.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001716,wikiart:wikiart_00001716,images/wikiart_00001716.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001717,wikiart:wikiart_00001717,images/wikiart_00001717.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001718,wikiart:wikiart_00001718,images/wikiart_00001718.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001719,wikiart:wikiart_00001719,images/wikiart_00001719.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001720,wikiart:wikiart_00001720,images/wikiart_00001720.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001721,wikiart:wikiart_00001721,images/wikiart_00001721.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001722,wikiart:wikiart_00001722,images/wikiart_00001722.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001723,wikiart:wikiart_00001723,images/wikiart_00001723.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001724,wikiart:wikiart_00001724,images/wikiart_00001724.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001725,wikiart:wikiart_00001725,images/wikiart_00001725.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001726,wikiart:wikiart_00001726,images/wikiart_00001726.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001727,wikiart:wikiart_00001727,images/wikiart_00001727.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001728,wikiart:wikiart_00001728,images/wikiart_00001728.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001729,wikiart:wikiart_00001729,images/wikiart_00001729.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001731,wikiart:wikiart_00001731,images/wikiart_00001731.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001732,wikiart:wikiart_00001732,images/wikiart_00001732.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001735,wikiart:wikiart_00001735,images/wikiart_00001735.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001736,wikiart:wikiart_00001736,images/wikiart_00001736.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001737,wikiart:wikiart_00001737,images/wikiart_00001737.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001738,wikiart:wikiart_00001738,images/wikiart_00001738.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001739,wikiart:wikiart_00001739,images/wikiart_00001739.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001741,wikiart:wikiart_00001741,images/wikiart_00001741.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001742,wikiart:wikiart_00001742,images/wikiart_00001742.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001743,wikiart:wikiart_00001743,images/wikiart_00001743.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001744,wikiart:wikiart_00001744,images/wikiart_00001744.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001745,wikiart:wikiart_00001745,images/wikiart_00001745.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001746,wikiart:wikiart_00001746,images/wikiart_00001746.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001747,wikiart:wikiart_00001747,images/wikiart_00001747.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001748,wikiart:wikiart_00001748,images/wikiart_00001748.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001749,wikiart:wikiart_00001749,images/wikiart_00001749.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001750,wikiart:wikiart_00001750,images/wikiart_00001750.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001751,wikiart:wikiart_00001751,images/wikiart_00001751.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001752,wikiart:wikiart_00001752,images/wikiart_00001752.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001753,wikiart:wikiart_00001753,images/wikiart_00001753.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001755,wikiart:wikiart_00001755,images/wikiart_00001755.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001756,wikiart:wikiart_00001756,images/wikiart_00001756.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001757,wikiart:wikiart_00001757,images/wikiart_00001757.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001758,wikiart:wikiart_00001758,images/wikiart_00001758.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001759,wikiart:wikiart_00001759,images/wikiart_00001759.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001760,wikiart:wikiart_00001760,images/wikiart_00001760.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001761,wikiart:wikiart_00001761,images/wikiart_00001761.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001762,wikiart:wikiart_00001762,images/wikiart_00001762.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001764,wikiart:wikiart_00001764,images/wikiart_00001764.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001765,wikiart:wikiart_00001765,images/wikiart_00001765.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001768,wikiart:wikiart_00001768,images/wikiart_00001768.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001770,wikiart:wikiart_00001770,images/wikiart_00001770.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001771,wikiart:wikiart_00001771,images/wikiart_00001771.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001772,wikiart:wikiart_00001772,images/wikiart_00001772.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001773,wikiart:wikiart_00001773,images/wikiart_00001773.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001774,wikiart:wikiart_00001774,images/wikiart_00001774.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001775,wikiart:wikiart_00001775,images/wikiart_00001775.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001777,wikiart:wikiart_00001777,images/wikiart_00001777.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001778,wikiart:wikiart_00001778,images/wikiart_00001778.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001779,wikiart:wikiart_00001779,images/wikiart_00001779.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001780,wikiart:wikiart_00001780,images/wikiart_00001780.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001781,wikiart:wikiart_00001781,images/wikiart_00001781.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001783,wikiart:wikiart_00001783,images/wikiart_00001783.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001784,wikiart:wikiart_00001784,images/wikiart_00001784.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001785,wikiart:wikiart_00001785,images/wikiart_00001785.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001786,wikiart:wikiart_00001786,images/wikiart_00001786.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001787,wikiart:wikiart_00001787,images/wikiart_00001787.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001788,wikiart:wikiart_00001788,images/wikiart_00001788.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001789,wikiart:wikiart_00001789,images/wikiart_00001789.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001790,wikiart:wikiart_00001790,images/wikiart_00001790.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001791,wikiart:wikiart_00001791,images/wikiart_00001791.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001792,wikiart:wikiart_00001792,images/wikiart_00001792.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001793,wikiart:wikiart_00001793,images/wikiart_00001793.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001794,wikiart:wikiart_00001794,images/wikiart_00001794.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001795,wikiart:wikiart_00001795,images/wikiart_00001795.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001796,wikiart:wikiart_00001796,images/wikiart_00001796.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001799,wikiart:wikiart_00001799,images/wikiart_00001799.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001800,wikiart:wikiart_00001800,images/wikiart_00001800.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001803,wikiart:wikiart_00001803,images/wikiart_00001803.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001804,wikiart:wikiart_00001804,images/wikiart_00001804.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001805,wikiart:wikiart_00001805,images/wikiart_00001805.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001806,wikiart:wikiart_00001806,images/wikiart_00001806.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001807,wikiart:wikiart_00001807,images/wikiart_00001807.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001808,wikiart:wikiart_00001808,images/wikiart_00001808.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001809,wikiart:wikiart_00001809,images/wikiart_00001809.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001810,wikiart:wikiart_00001810,images/wikiart_00001810.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001811,wikiart:wikiart_00001811,images/wikiart_00001811.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001812,wikiart:wikiart_00001812,images/wikiart_00001812.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001813,wikiart:wikiart_00001813,images/wikiart_00001813.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001814,wikiart:wikiart_00001814,images/wikiart_00001814.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001816,wikiart:wikiart_00001816,images/wikiart_00001816.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001817,wikiart:wikiart_00001817,images/wikiart_00001817.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001818,wikiart:wikiart_00001818,images/wikiart_00001818.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001819,wikiart:wikiart_00001819,images/wikiart_00001819.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001820,wikiart:wikiart_00001820,images/wikiart_00001820.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001821,wikiart:wikiart_00001821,images/wikiart_00001821.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001822,wikiart:wikiart_00001822,images/wikiart_00001822.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001823,wikiart:wikiart_00001823,images/wikiart_00001823.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001824,wikiart:wikiart_00001824,images/wikiart_00001824.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001826,wikiart:wikiart_00001826,images/wikiart_00001826.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001827,wikiart:wikiart_00001827,images/wikiart_00001827.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001828,wikiart:wikiart_00001828,images/wikiart_00001828.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001829,wikiart:wikiart_00001829,images/wikiart_00001829.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001830,wikiart:wikiart_00001830,images/wikiart_00001830.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001831,wikiart:wikiart_00001831,images/wikiart_00001831.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001832,wikiart:wikiart_00001832,images/wikiart_00001832.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001834,wikiart:wikiart_00001834,images/wikiart_00001834.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001836,wikiart:wikiart_00001836,images/wikiart_00001836.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001837,wikiart:wikiart_00001837,images/wikiart_00001837.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001838,wikiart:wikiart_00001838,images/wikiart_00001838.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001839,wikiart:wikiart_00001839,images/wikiart_00001839.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001841,wikiart:wikiart_00001841,images/wikiart_00001841.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001842,wikiart:wikiart_00001842,images/wikiart_00001842.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001843,wikiart:wikiart_00001843,images/wikiart_00001843.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001844,wikiart:wikiart_00001844,images/wikiart_00001844.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001845,wikiart:wikiart_00001845,images/wikiart_00001845.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001847,wikiart:wikiart_00001847,images/wikiart_00001847.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001849,wikiart:wikiart_00001849,images/wikiart_00001849.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001850,wikiart:wikiart_00001850,images/wikiart_00001850.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001852,wikiart:wikiart_00001852,images/wikiart_00001852.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001853,wikiart:wikiart_00001853,images/wikiart_00001853.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001854,wikiart:wikiart_00001854,images/wikiart_00001854.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001855,wikiart:wikiart_00001855,images/wikiart_00001855.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001856,wikiart:wikiart_00001856,images/wikiart_00001856.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001857,wikiart:wikiart_00001857,images/wikiart_00001857.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001858,wikiart:wikiart_00001858,images/wikiart_00001858.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001860,wikiart:wikiart_00001860,images/wikiart_00001860.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001861,wikiart:wikiart_00001861,images/wikiart_00001861.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001863,wikiart:wikiart_00001863,images/wikiart_00001863.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001864,wikiart:wikiart_00001864,images/wikiart_00001864.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001865,wikiart:wikiart_00001865,images/wikiart_00001865.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001866,wikiart:wikiart_00001866,images/wikiart_00001866.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001867,wikiart:wikiart_00001867,images/wikiart_00001867.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001868,wikiart:wikiart_00001868,images/wikiart_00001868.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001869,wikiart:wikiart_00001869,images/wikiart_00001869.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001872,wikiart:wikiart_00001872,images/wikiart_00001872.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001873,wikiart:wikiart_00001873,images/wikiart_00001873.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001874,wikiart:wikiart_00001874,images/wikiart_00001874.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001875,wikiart:wikiart_00001875,images/wikiart_00001875.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001876,wikiart:wikiart_00001876,images/wikiart_00001876.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001877,wikiart:wikiart_00001877,images/wikiart_00001877.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001878,wikiart:wikiart_00001878,images/wikiart_00001878.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001879,wikiart:wikiart_00001879,images/wikiart_00001879.jpg,,,ivan-shishkin
+train,wikiart,clean,wikiart:wikiart_00001880,wikiart:wikiart_00001880,images/wikiart_00001880.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001881,wikiart:wikiart_00001881,images/wikiart_00001881.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001882,wikiart:wikiart_00001882,images/wikiart_00001882.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001883,wikiart:wikiart_00001883,images/wikiart_00001883.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001884,wikiart:wikiart_00001884,images/wikiart_00001884.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001885,wikiart:wikiart_00001885,images/wikiart_00001885.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001887,wikiart:wikiart_00001887,images/wikiart_00001887.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001888,wikiart:wikiart_00001888,images/wikiart_00001888.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001889,wikiart:wikiart_00001889,images/wikiart_00001889.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001890,wikiart:wikiart_00001890,images/wikiart_00001890.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001891,wikiart:wikiart_00001891,images/wikiart_00001891.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001892,wikiart:wikiart_00001892,images/wikiart_00001892.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001893,wikiart:wikiart_00001893,images/wikiart_00001893.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001896,wikiart:wikiart_00001896,images/wikiart_00001896.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001897,wikiart:wikiart_00001897,images/wikiart_00001897.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001898,wikiart:wikiart_00001898,images/wikiart_00001898.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001899,wikiart:wikiart_00001899,images/wikiart_00001899.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001901,wikiart:wikiart_00001901,images/wikiart_00001901.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001902,wikiart:wikiart_00001902,images/wikiart_00001902.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001903,wikiart:wikiart_00001903,images/wikiart_00001903.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001904,wikiart:wikiart_00001904,images/wikiart_00001904.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001905,wikiart:wikiart_00001905,images/wikiart_00001905.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001906,wikiart:wikiart_00001906,images/wikiart_00001906.jpg,,,Unknown Artist
+train,wikiart,clean,wikiart:wikiart_00001907,wikiart:wikiart_00001907,images/wikiart_00001907.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001909,wikiart:wikiart_00001909,images/wikiart_00001909.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001911,wikiart:wikiart_00001911,images/wikiart_00001911.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001912,wikiart:wikiart_00001912,images/wikiart_00001912.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001914,wikiart:wikiart_00001914,images/wikiart_00001914.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001915,wikiart:wikiart_00001915,images/wikiart_00001915.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001916,wikiart:wikiart_00001916,images/wikiart_00001916.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001918,wikiart:wikiart_00001918,images/wikiart_00001918.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001919,wikiart:wikiart_00001919,images/wikiart_00001919.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001920,wikiart:wikiart_00001920,images/wikiart_00001920.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001921,wikiart:wikiart_00001921,images/wikiart_00001921.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001923,wikiart:wikiart_00001923,images/wikiart_00001923.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001924,wikiart:wikiart_00001924,images/wikiart_00001924.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001926,wikiart:wikiart_00001926,images/wikiart_00001926.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001927,wikiart:wikiart_00001927,images/wikiart_00001927.jpg,,,salvador-dali
+train,wikiart,clean,wikiart:wikiart_00001929,wikiart:wikiart_00001929,images/wikiart_00001929.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001930,wikiart:wikiart_00001930,images/wikiart_00001930.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001931,wikiart:wikiart_00001931,images/wikiart_00001931.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001932,wikiart:wikiart_00001932,images/wikiart_00001932.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001933,wikiart:wikiart_00001933,images/wikiart_00001933.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001934,wikiart:wikiart_00001934,images/wikiart_00001934.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001936,wikiart:wikiart_00001936,images/wikiart_00001936.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001938,wikiart:wikiart_00001938,images/wikiart_00001938.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001939,wikiart:wikiart_00001939,images/wikiart_00001939.jpg,,,childe-hassam
+train,wikiart,clean,wikiart:wikiart_00001940,wikiart:wikiart_00001940,images/wikiart_00001940.jpg,,,raphael-kirchner
+train,wikiart,clean,wikiart:wikiart_00001941,wikiart:wikiart_00001941,images/wikiart_00001941.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001944,wikiart:wikiart_00001944,images/wikiart_00001944.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001945,wikiart:wikiart_00001945,images/wikiart_00001945.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001947,wikiart:wikiart_00001947,images/wikiart_00001947.jpg,,,pyotr-konchalovsky
+train,wikiart,clean,wikiart:wikiart_00001948,wikiart:wikiart_00001948,images/wikiart_00001948.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001950,wikiart:wikiart_00001950,images/wikiart_00001950.jpg,,,rembrandt
+train,wikiart,clean,wikiart:wikiart_00001951,wikiart:wikiart_00001951,images/wikiart_00001951.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001952,wikiart:wikiart_00001952,images/wikiart_00001952.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001953,wikiart:wikiart_00001953,images/wikiart_00001953.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001954,wikiart:wikiart_00001954,images/wikiart_00001954.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001955,wikiart:wikiart_00001955,images/wikiart_00001955.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001956,wikiart:wikiart_00001956,images/wikiart_00001956.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001957,wikiart:wikiart_00001957,images/wikiart_00001957.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001958,wikiart:wikiart_00001958,images/wikiart_00001958.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001960,wikiart:wikiart_00001960,images/wikiart_00001960.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001963,wikiart:wikiart_00001963,images/wikiart_00001963.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001964,wikiart:wikiart_00001964,images/wikiart_00001964.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001965,wikiart:wikiart_00001965,images/wikiart_00001965.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001966,wikiart:wikiart_00001966,images/wikiart_00001966.jpg,,,gustave-dore
+train,wikiart,clean,wikiart:wikiart_00001967,wikiart:wikiart_00001967,images/wikiart_00001967.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001968,wikiart:wikiart_00001968,images/wikiart_00001968.jpg,,,camille-pissarro
+train,wikiart,clean,wikiart:wikiart_00001969,wikiart:wikiart_00001969,images/wikiart_00001969.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001970,wikiart:wikiart_00001970,images/wikiart_00001970.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001972,wikiart:wikiart_00001972,images/wikiart_00001972.jpg,,,edgar-degas
+train,wikiart,clean,wikiart:wikiart_00001974,wikiart:wikiart_00001974,images/wikiart_00001974.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001975,wikiart:wikiart_00001975,images/wikiart_00001975.jpg,,,pablo-picasso
+train,wikiart,clean,wikiart:wikiart_00001976,wikiart:wikiart_00001976,images/wikiart_00001976.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001978,wikiart:wikiart_00001978,images/wikiart_00001978.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001979,wikiart:wikiart_00001979,images/wikiart_00001979.jpg,,,martiros-saryan
+train,wikiart,clean,wikiart:wikiart_00001980,wikiart:wikiart_00001980,images/wikiart_00001980.jpg,,,marc-chagall
+train,wikiart,clean,wikiart:wikiart_00001981,wikiart:wikiart_00001981,images/wikiart_00001981.jpg,,,paul-cezanne
+train,wikiart,clean,wikiart:wikiart_00001982,wikiart:wikiart_00001982,images/wikiart_00001982.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001983,wikiart:wikiart_00001983,images/wikiart_00001983.jpg,,,nicholas-roerich
+train,wikiart,clean,wikiart:wikiart_00001984,wikiart:wikiart_00001984,images/wikiart_00001984.jpg,,,albrecht-durer
+train,wikiart,clean,wikiart:wikiart_00001985,wikiart:wikiart_00001985,images/wikiart_00001985.jpg,,,ivan-aivazovsky
+train,wikiart,clean,wikiart:wikiart_00001987,wikiart:wikiart_00001987,images/wikiart_00001987.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001988,wikiart:wikiart_00001988,images/wikiart_00001988.jpg,,,ilya-repin
+train,wikiart,clean,wikiart:wikiart_00001989,wikiart:wikiart_00001989,images/wikiart_00001989.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001990,wikiart:wikiart_00001990,images/wikiart_00001990.jpg,,,claude-monet
+train,wikiart,clean,wikiart:wikiart_00001992,wikiart:wikiart_00001992,images/wikiart_00001992.jpg,,,john-singer-sargent
+train,wikiart,clean,wikiart:wikiart_00001994,wikiart:wikiart_00001994,images/wikiart_00001994.jpg,,,eugene-boudin
+train,wikiart,clean,wikiart:wikiart_00001995,wikiart:wikiart_00001995,images/wikiart_00001995.jpg,,,vincent-van-gogh
+train,wikiart,clean,wikiart:wikiart_00001996,wikiart:wikiart_00001996,images/wikiart_00001996.jpg,,,boris-kustodiev
+train,wikiart,clean,wikiart:wikiart_00001997,wikiart:wikiart_00001997,images/wikiart_00001997.jpg,,,pierre-auguste-renoir
+train,wikiart,clean,wikiart:wikiart_00001998,wikiart:wikiart_00001998,images/wikiart_00001998.jpg,,,john-singer-sargent
 val,kaggle,damaged,kaggle:file:f0216486aad1017a,kaggle:f0216486aad1017a,AI_for_Art_Restoration_2/paired_dataset_art/damaged/ArchimedesConservation_05-before.png,,,
 val,kaggle,damaged,kaggle:file:39533e52aa886ca6,kaggle:39533e52aa886ca6,AI_for_Art_Restoration_2/paired_dataset_art/damaged/Before-and-after-Salvador-Mundi-before.png,,,
 val,kaggle,damaged,kaggle:file:e9ff4972b7cc0e91,kaggle:e9ff4972b7cc0e91,AI_for_Art_Restoration_2/paired_dataset_art/damaged/boston_oil_before.png,,,
@@ -1438,19 +2780,50 @@ val,kaggle,clean,kaggle:file:d9c3e6104516de68,kaggle:d9c3e6104516de68,AI_for_Art
 val,kaggle,clean,kaggle:file:bdad9acb0086568b,kaggle:bdad9acb0086568b,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images3.jpg,,,
 val,kaggle,clean,kaggle:file:0261432055bdaeb8,kaggle:0261432055bdaeb8,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images31.jpg,,,
 val,kaggle,clean,kaggle:file:217d42f3bb1177cc,kaggle:217d42f3bb1177cc,AI_for_Art_Restoration_2/unpaired_dataset_art/undamaged/images9.jpg,,,
+val,nga,clean,nga:1122,nga:1122,images/nga_1122.jpg,,Luke White,Gilbert Stuart
+val,nga,clean,nga:1135,nga:1135,images/nga_1135.jpg,,A Gentleman of the Morris Family,John Wollaston
+val,nga,clean,nga:1150,nga:1150,images/nga_1150.jpg,,View near Epernon,Jean-Baptiste-Camille Corot
 val,nga,clean,nga:12147,nga:12147,images/nga_12147.jpg,,Circe and Her Lovers in a Landscape,Dosso Dossi
+val,nga,clean,nga:121618,nga:121618,images/nga_121618.jpg,,"The Artist Sketching at Mount Desert, Maine",Sanford Robinson Gifford
 val,nga,clean,nga:124519,nga:124519,images/nga_124519.jpg,,Niche with Falconry Gear,Christoffel Pierson
+val,nga,clean,nga:131028,nga:131028,images/nga_131028.jpg,,Young Girl with an Apron,Berthe Morisot
+val,nga,clean,nga:176848,nga:176848,images/nga_176848.jpg,,Sunlight,Théodore Rousseau
+val,nga,clean,nga:195003,nga:195003,images/nga_195003.jpg,,Henry Clay,Charles Bird King
 val,nga,clean,nga:195807,nga:195807,images/nga_195807.jpg,,Notre Dame de Paris,Robert William Vonnoh
+val,nga,clean,nga:214255,nga:214255,images/nga_214255.jpg,,Trailing Arbutus,Fidelia Bridges
+val,nga,clean,nga:214903,nga:214903,images/nga_214903.jpg,,Peonies in a Vase,Charles Ethan Porter
+val,nga,clean,nga:217102,nga:217102,images/nga_217102.jpg,,Still Life with Flowers Surrounded by Insects and a Snail,Clara Peeters
+val,nga,clean,nga:3199,nga:3199,images/nga_3199.jpg,,Portrait of a Nobleman,French 16th Century
 val,nga,clean,nga:32577,nga:32577,images/nga_32577.jpg,,Lady with a Harp: Eliza Ridgely,Thomas Sully
 val,nga,clean,nga:41625,nga:41625,images/nga_41625.jpg,,Saint James Minor,Master of Saint Francis
+val,nga,clean,nga:41688,nga:41688,images/nga_41688.jpg,,The Death of Saint Anthony,Master of the Osservanza (Sano di Pietro?)
 val,nga,clean,nga:42398,nga:42398,images/nga_42398.jpg,,Portrait of a Man,Attributed to Bartholomaeus Bruyn the Elder
+val,nga,clean,nga:42473,nga:42473,images/nga_42473.jpg,,Little Girl with Pet Rabbit,Sturtevant J. Hamblin
 val,nga,clean,nga:42483,nga:42483,images/nga_42483.jpg,,Samuel Griffin,Attributed to William Dunlap
+val,nga,clean,nga:42493,nga:42493,images/nga_42493.jpg,,Imaginary Regatta of America's Cup Winners,American 19th Century
+val,nga,clean,nga:42921,nga:42921,images/nga_42921.jpg,,Captain Robert Calder,Lemuel Francis Abbott
+val,nga,clean,nga:45853,nga:45853,images/nga_45853.jpg,,U.S. Mail Boat,Leila T. Bauman
+val,nga,clean,nga:45866,nga:45866,images/nga_45866.jpg,,Château Noir,Paul Cezanne
+val,nga,clean,nga:46056,nga:46056,images/nga_46056.jpg,,Saint Peter,Studio of Sir Peter Paul Rubens
+val,nga,clean,nga:46092,nga:46092,images/nga_46092.jpg,,Lieutenant-General Sir Thomas Picton,Sir William Beechey
 val,nga,clean,nga:46111,nga:46111,images/nga_46111.jpg,,Saint Helena,Cima da Conegliano
+val,nga,clean,nga:46149,nga:46149,images/nga_46149.jpg,,Ceres (Summer),Antoine Watteau
 val,nga,clean,nga:46191,nga:46191,images/nga_46191.jpg,,Three Figures Dressed for a Masquerade,Louis-Joseph Le Lorrain
+val,nga,clean,nga:46581,nga:46581,images/nga_46581.jpg,,Chrysanthemums,Unknown or Possibly American 19th Century
+val,nga,clean,nga:50248,nga:50248,images/nga_50248.jpg,,Still Life: Flowers,Henri de Saint-Jean
 val,nga,clean,nga:50501,nga:50501,images/nga_50501.jpg,,"Grassy Bluffs, Upper Missouri",George Catlin
+val,nga,clean,nga:50568,nga:50568,images/nga_50568.jpg,,A Fight with Peccaries - Caribbe,George Catlin
+val,nga,clean,nga:51136,nga:51136,images/nga_51136.jpg,,Mlle Charlotte Berthier,Auguste Renoir
 val,nga,clean,nga:52160,nga:52160,images/nga_52160.jpg,,Yacht Basin at Trouville-Deauville,Eugène Boudin
+val,nga,clean,nga:52203,nga:52203,images/nga_52203.jpg,,Regatta at Argenteuil,Auguste Renoir
+val,nga,clean,nga:53124,nga:53124,images/nga_53124.jpg,,Still Life with a White Mug,Jean Siméon Chardin
+val,nga,clean,nga:53140,nga:53140,images/nga_53140.jpg,,Lady with a Dog,Henri de Toulouse-Lautrec
 val,nga,clean,nga:53585,nga:53585,images/nga_53585.jpg,,The Leland Sisters,Thomas Sully
 val,nga,clean,nga:55818,nga:55818,images/nga_55818.jpg,,The Sanctuary of Hercules,Arnold Böcklin
+val,nga,clean,nga:56394,nga:56394,images/nga_56394.jpg,,Lady Borlase,Gerard Soest
+val,nga,clean,nga:61253,nga:61253,images/nga_61253.jpg,,Tropical Forest with Monkeys,Henri Rousseau
+val,nga,clean,nga:71868,nga:71868,images/nga_71868.jpg,,Saint Anthony Abbot and Saint Bernardino of Siena,Jacopo Bellini
+val,nga,clean,nga:75164,nga:75164,images/nga_75164.jpg,,The Levite at Gibeah,Gerbrand van den Eeckhout
 val,wikiart,clean,wikiart:wikiart_00000001,wikiart:wikiart_00000001,images/wikiart_00000001.jpg,,,rembrandt
 val,wikiart,clean,wikiart:wikiart_00000019,wikiart:wikiart_00000019,images/wikiart_00000019.jpg,,,gustave-dore
 val,wikiart,clean,wikiart:wikiart_00000040,wikiart:wikiart_00000040,images/wikiart_00000040.jpg,,,pierre-auguste-renoir
@@ -1532,3 +2905,130 @@ val,wikiart,clean,wikiart:wikiart_00000775,wikiart:wikiart_00000775,images/wikia
 val,wikiart,clean,wikiart:wikiart_00000782,wikiart:wikiart_00000782,images/wikiart_00000782.jpg,,,pierre-auguste-renoir
 val,wikiart,clean,wikiart:wikiart_00000789,wikiart:wikiart_00000789,images/wikiart_00000789.jpg,,,childe-hassam
 val,wikiart,clean,wikiart:wikiart_00000798,wikiart:wikiart_00000798,images/wikiart_00000798.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00000800,wikiart:wikiart_00000800,images/wikiart_00000800.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000808,wikiart:wikiart_00000808,images/wikiart_00000808.jpg,,,boris-kustodiev
+val,wikiart,clean,wikiart:wikiart_00000809,wikiart:wikiart_00000809,images/wikiart_00000809.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000813,wikiart:wikiart_00000813,images/wikiart_00000813.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000836,wikiart:wikiart_00000836,images/wikiart_00000836.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00000845,wikiart:wikiart_00000845,images/wikiart_00000845.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00000847,wikiart:wikiart_00000847,images/wikiart_00000847.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000861,wikiart:wikiart_00000861,images/wikiart_00000861.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000887,wikiart:wikiart_00000887,images/wikiart_00000887.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00000900,wikiart:wikiart_00000900,images/wikiart_00000900.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00000913,wikiart:wikiart_00000913,images/wikiart_00000913.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00000922,wikiart:wikiart_00000922,images/wikiart_00000922.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00000924,wikiart:wikiart_00000924,images/wikiart_00000924.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00000932,wikiart:wikiart_00000932,images/wikiart_00000932.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00000944,wikiart:wikiart_00000944,images/wikiart_00000944.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00000950,wikiart:wikiart_00000950,images/wikiart_00000950.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00000952,wikiart:wikiart_00000952,images/wikiart_00000952.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00000963,wikiart:wikiart_00000963,images/wikiart_00000963.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00000967,wikiart:wikiart_00000967,images/wikiart_00000967.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00000969,wikiart:wikiart_00000969,images/wikiart_00000969.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00000976,wikiart:wikiart_00000976,images/wikiart_00000976.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00000988,wikiart:wikiart_00000988,images/wikiart_00000988.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00000999,wikiart:wikiart_00000999,images/wikiart_00000999.jpg,,,boris-kustodiev
+val,wikiart,clean,wikiart:wikiart_00001012,wikiart:wikiart_00001012,images/wikiart_00001012.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001013,wikiart:wikiart_00001013,images/wikiart_00001013.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001014,wikiart:wikiart_00001014,images/wikiart_00001014.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00001015,wikiart:wikiart_00001015,images/wikiart_00001015.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001042,wikiart:wikiart_00001042,images/wikiart_00001042.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001045,wikiart:wikiart_00001045,images/wikiart_00001045.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001049,wikiart:wikiart_00001049,images/wikiart_00001049.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001050,wikiart:wikiart_00001050,images/wikiart_00001050.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001067,wikiart:wikiart_00001067,images/wikiart_00001067.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001071,wikiart:wikiart_00001071,images/wikiart_00001071.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001077,wikiart:wikiart_00001077,images/wikiart_00001077.jpg,,,salvador-dali
+val,wikiart,clean,wikiart:wikiart_00001079,wikiart:wikiart_00001079,images/wikiart_00001079.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001087,wikiart:wikiart_00001087,images/wikiart_00001087.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001110,wikiart:wikiart_00001110,images/wikiart_00001110.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001112,wikiart:wikiart_00001112,images/wikiart_00001112.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001118,wikiart:wikiart_00001118,images/wikiart_00001118.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00001132,wikiart:wikiart_00001132,images/wikiart_00001132.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00001141,wikiart:wikiart_00001141,images/wikiart_00001141.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00001156,wikiart:wikiart_00001156,images/wikiart_00001156.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001168,wikiart:wikiart_00001168,images/wikiart_00001168.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001196,wikiart:wikiart_00001196,images/wikiart_00001196.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00001197,wikiart:wikiart_00001197,images/wikiart_00001197.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00001213,wikiart:wikiart_00001213,images/wikiart_00001213.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001221,wikiart:wikiart_00001221,images/wikiart_00001221.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001256,wikiart:wikiart_00001256,images/wikiart_00001256.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001259,wikiart:wikiart_00001259,images/wikiart_00001259.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001260,wikiart:wikiart_00001260,images/wikiart_00001260.jpg,,,raphael-kirchner
+val,wikiart,clean,wikiart:wikiart_00001263,wikiart:wikiart_00001263,images/wikiart_00001263.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001267,wikiart:wikiart_00001267,images/wikiart_00001267.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001269,wikiart:wikiart_00001269,images/wikiart_00001269.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00001275,wikiart:wikiart_00001275,images/wikiart_00001275.jpg,,,gustave-dore
+val,wikiart,clean,wikiart:wikiart_00001285,wikiart:wikiart_00001285,images/wikiart_00001285.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001306,wikiart:wikiart_00001306,images/wikiart_00001306.jpg,,,Unknown Artist
+val,wikiart,clean,wikiart:wikiart_00001323,wikiart:wikiart_00001323,images/wikiart_00001323.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00001325,wikiart:wikiart_00001325,images/wikiart_00001325.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001327,wikiart:wikiart_00001327,images/wikiart_00001327.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00001335,wikiart:wikiart_00001335,images/wikiart_00001335.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001336,wikiart:wikiart_00001336,images/wikiart_00001336.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001354,wikiart:wikiart_00001354,images/wikiart_00001354.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001356,wikiart:wikiart_00001356,images/wikiart_00001356.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001372,wikiart:wikiart_00001372,images/wikiart_00001372.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001379,wikiart:wikiart_00001379,images/wikiart_00001379.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001393,wikiart:wikiart_00001393,images/wikiart_00001393.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001394,wikiart:wikiart_00001394,images/wikiart_00001394.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001414,wikiart:wikiart_00001414,images/wikiart_00001414.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001415,wikiart:wikiart_00001415,images/wikiart_00001415.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001423,wikiart:wikiart_00001423,images/wikiart_00001423.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00001436,wikiart:wikiart_00001436,images/wikiart_00001436.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001459,wikiart:wikiart_00001459,images/wikiart_00001459.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001464,wikiart:wikiart_00001464,images/wikiart_00001464.jpg,,,marc-chagall
+val,wikiart,clean,wikiart:wikiart_00001467,wikiart:wikiart_00001467,images/wikiart_00001467.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001469,wikiart:wikiart_00001469,images/wikiart_00001469.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001480,wikiart:wikiart_00001480,images/wikiart_00001480.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001483,wikiart:wikiart_00001483,images/wikiart_00001483.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001490,wikiart:wikiart_00001490,images/wikiart_00001490.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001497,wikiart:wikiart_00001497,images/wikiart_00001497.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001502,wikiart:wikiart_00001502,images/wikiart_00001502.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001537,wikiart:wikiart_00001537,images/wikiart_00001537.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001541,wikiart:wikiart_00001541,images/wikiart_00001541.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001542,wikiart:wikiart_00001542,images/wikiart_00001542.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00001554,wikiart:wikiart_00001554,images/wikiart_00001554.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001563,wikiart:wikiart_00001563,images/wikiart_00001563.jpg,,,eugene-boudin
+val,wikiart,clean,wikiart:wikiart_00001567,wikiart:wikiart_00001567,images/wikiart_00001567.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001574,wikiart:wikiart_00001574,images/wikiart_00001574.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001598,wikiart:wikiart_00001598,images/wikiart_00001598.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001600,wikiart:wikiart_00001600,images/wikiart_00001600.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00001603,wikiart:wikiart_00001603,images/wikiart_00001603.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001614,wikiart:wikiart_00001614,images/wikiart_00001614.jpg,,,rembrandt
+val,wikiart,clean,wikiart:wikiart_00001636,wikiart:wikiart_00001636,images/wikiart_00001636.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00001648,wikiart:wikiart_00001648,images/wikiart_00001648.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001649,wikiart:wikiart_00001649,images/wikiart_00001649.jpg,,,edgar-degas
+val,wikiart,clean,wikiart:wikiart_00001658,wikiart:wikiart_00001658,images/wikiart_00001658.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001660,wikiart:wikiart_00001660,images/wikiart_00001660.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001684,wikiart:wikiart_00001684,images/wikiart_00001684.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001692,wikiart:wikiart_00001692,images/wikiart_00001692.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001715,wikiart:wikiart_00001715,images/wikiart_00001715.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001730,wikiart:wikiart_00001730,images/wikiart_00001730.jpg,,,ilya-repin
+val,wikiart,clean,wikiart:wikiart_00001733,wikiart:wikiart_00001733,images/wikiart_00001733.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001763,wikiart:wikiart_00001763,images/wikiart_00001763.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001766,wikiart:wikiart_00001766,images/wikiart_00001766.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001776,wikiart:wikiart_00001776,images/wikiart_00001776.jpg,,,martiros-saryan
+val,wikiart,clean,wikiart:wikiart_00001815,wikiart:wikiart_00001815,images/wikiart_00001815.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001833,wikiart:wikiart_00001833,images/wikiart_00001833.jpg,,,claude-monet
+val,wikiart,clean,wikiart:wikiart_00001846,wikiart:wikiart_00001846,images/wikiart_00001846.jpg,,,ivan-aivazovsky
+val,wikiart,clean,wikiart:wikiart_00001848,wikiart:wikiart_00001848,images/wikiart_00001848.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001851,wikiart:wikiart_00001851,images/wikiart_00001851.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001862,wikiart:wikiart_00001862,images/wikiart_00001862.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001894,wikiart:wikiart_00001894,images/wikiart_00001894.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001900,wikiart:wikiart_00001900,images/wikiart_00001900.jpg,,,pyotr-konchalovsky
+val,wikiart,clean,wikiart:wikiart_00001908,wikiart:wikiart_00001908,images/wikiart_00001908.jpg,,,vincent-van-gogh
+val,wikiart,clean,wikiart:wikiart_00001913,wikiart:wikiart_00001913,images/wikiart_00001913.jpg,,,john-singer-sargent
+val,wikiart,clean,wikiart:wikiart_00001917,wikiart:wikiart_00001917,images/wikiart_00001917.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001922,wikiart:wikiart_00001922,images/wikiart_00001922.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001928,wikiart:wikiart_00001928,images/wikiart_00001928.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001935,wikiart:wikiart_00001935,images/wikiart_00001935.jpg,,,albrecht-durer
+val,wikiart,clean,wikiart:wikiart_00001942,wikiart:wikiart_00001942,images/wikiart_00001942.jpg,,,paul-cezanne
+val,wikiart,clean,wikiart:wikiart_00001946,wikiart:wikiart_00001946,images/wikiart_00001946.jpg,,,childe-hassam
+val,wikiart,clean,wikiart:wikiart_00001959,wikiart:wikiart_00001959,images/wikiart_00001959.jpg,,,pablo-picasso
+val,wikiart,clean,wikiart:wikiart_00001961,wikiart:wikiart_00001961,images/wikiart_00001961.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001971,wikiart:wikiart_00001971,images/wikiart_00001971.jpg,,,camille-pissarro
+val,wikiart,clean,wikiart:wikiart_00001973,wikiart:wikiart_00001973,images/wikiart_00001973.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001977,wikiart:wikiart_00001977,images/wikiart_00001977.jpg,,,nicholas-roerich
+val,wikiart,clean,wikiart:wikiart_00001986,wikiart:wikiart_00001986,images/wikiart_00001986.jpg,,,pierre-auguste-renoir
+val,wikiart,clean,wikiart:wikiart_00001991,wikiart:wikiart_00001991,images/wikiart_00001991.jpg,,,albrecht-durer

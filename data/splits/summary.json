@@ -5,23 +5,23 @@
     "val": 0.1,
     "test": 0.1
   },
-  "total_images": 1533,
-  "total_paintings": 1524,
+  "total_images": 3033,
+  "total_paintings": 3024,
   "images_per_split": {
-    "test": 154,
-    "train": 1226,
-    "val": 153
+    "test": 303,
+    "train": 2419,
+    "val": 311
   },
   "paintings_per_split": {
-    "train": 1219,
-    "val": 152,
-    "test": 153
+    "train": 2412,
+    "val": 310,
+    "test": 302
   },
   "images_by_source_and_kind": {
     "kaggle:damaged": 323,
     "kaggle:clean": 210,
-    "nga:clean": 200,
-    "wikiart:clean": 800
+    "nga:clean": 500,
+    "wikiart:clean": 2000
   },
   "unclassified_kaggle_images": 0,
   "skipped_invalid_records": 0,

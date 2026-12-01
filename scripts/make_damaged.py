@@ -88,6 +88,10 @@ def parse_args() -> argparse.Namespace:
                    help="Where each source's images live, e.g. nga=data/raw/nga")
     p.add_argument("--output", type=Path, default=Path("data/damaged"))
     p.add_argument("--recipe", default="medium", choices=sorted(RECIPES))
+    p.add_argument("--recipes", default="",
+                   help="Comma-separated recipes to sample from per patch, e.g. light,medium,heavy. "
+                        "Overrides --recipe. Each patch records the one it drew, so evaluation can "
+                        "group by severity instead of assuming a single damage level.")
     p.add_argument("--splits", default=",".join(SPLITS),
                    help="Comma-separated subset of train,val,test")
     p.add_argument("--patches-per-image", type=int, default=4)
@@ -137,9 +141,17 @@ def main() -> int:
     output = args.output.expanduser().resolve()
     suffix = f".{args.format}"
     encoding = {"format": "JPEG", "quality": 95} if args.format == "jpg" else {"format": "PNG"}
+    if args.recipes:
+        recipe_pool = [r.strip() for r in args.recipes.split(",") if r.strip()]
+        unknown = sorted(set(recipe_pool) - set(RECIPES))
+        if unknown:
+            raise SystemExit(f"Unknown recipe(s) {unknown}. Available: {sorted(RECIPES)}")
+    else:
+        recipe_pool = [args.recipe]
     print(f"{len(rows)} clean images x {args.patches_per_image} patches = "
-          f"{len(rows) * args.patches_per_image} triplets at {args.crop_size}px, recipe "
-          f"'{args.recipe}'")
+          f"{len(rows) * args.patches_per_image} triplets at {args.crop_size}px, "
+          f"recipe{'s' if len(recipe_pool) > 1 else ''} "
+          f"{', '.join(repr(r) for r in recipe_pool)}")
     if args.dry_run:
         return 0
 
@@ -156,7 +168,8 @@ def main() -> int:
             continue
         for patch_index in range(args.patches_per_image):
             rng = patch_rng(row, patch_index, args.seed)
-            effects = resolve_severities(args.recipe, rng)
+            recipe = rng.choice(recipe_pool)
+            effects = resolve_severities(recipe, rng)
             key = patch_key(row, patch_index)
             relatives = {kind: f"{kind}/{row['split']}/{key}{suffix}"
                          for kind in ("clean", "damaged", "mask")}
@@ -170,7 +183,7 @@ def main() -> int:
                 "path": relatives["damaged"], "target_path": relatives["clean"],
                 "mask_path": relatives["mask"], "clean_source": row["source"],
                 "clean_path_in_source": row["path"], "patch_index": str(patch_index),
-                "recipe": args.recipe,
+                "recipe": recipe,
                 "severities": ";".join(f"{e.__name__}={s}" for e, s in effects),
                 "crop_size": str(args.crop_size), "seed": str(args.seed),
             })
@@ -197,7 +210,9 @@ def main() -> int:
         return 1
     write_csv(output / "manifest.csv", records, FIELDS)
     summary = {
-        "recipe": args.recipe, "effects": [e.__name__ for e, _ in RECIPES[args.recipe]],
+        "recipe": recipe_pool[0] if len(recipe_pool) == 1 else None,
+        "recipes": recipe_pool,
+        "effects": sorted({e.__name__ for r in recipe_pool for e, _ in RECIPES[r]}),
         "mean_severity": {name: round(total / len(records), 4)
                           for name, total in sorted(severity_totals.items())},
         "crop_size": args.crop_size, "patches_per_image": args.patches_per_image,
