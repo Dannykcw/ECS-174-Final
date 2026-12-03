@@ -1,0 +1,15 @@
+{
+  "test_patches": 1080,
+  "crop": "[16:240, 16:240] on input, target, mask",
+  "device": "mps",
+  "noise_seed": "42 + test index",
+  "metrics_source": "/Users/dannykcw/Davis/CS/Ecs-174/artwork-restoration-upstream/notebooks/crack_focused_model_v2.ipynb",
+  "metrics_source_sha256": "12cb6c07712a4d40d6d3ac19b1687f7fe74cfb7834ef3f3864f07e11e06e0b40",
+  "test_manifest_sha256": "b99365ef6f3e5ce813444ce27ea209696b02a2a68f23105315e9fa9b42b53c19",
+  "artgan_commit": "14020215bf097eea887045fc53f7b0f524b25d3b",
+  "checkpoints_sha256": {
+    "U-Net v1": "64f01d5836081ff5fd0ac670328940d97627df42e9837ff27e24ba0c41ebcd89",
+    "U-Net v2 ungated": "371924c3a99c4c208710c206cd92e396a3e14da35215ad322451341c303a7124",
+    "ArtGAN (2021)": "744b7227d18cf9ce2a74e9efb292d64f16713a6306d301d0dd26719e3f06dfac"
+  }
+}

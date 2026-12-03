@@ -1,0 +1,7 @@
+method,psnr,ssim,l1_in,edge_l1
+ArtGAN (2021),1080,1080,1080,1080
+U-Net v1,1080,1080,1080,1080
+U-Net v2 ungated,1080,1080,1080,1080
+identity,1080,1080,1080,1080
+inpaint (oracle mask),1080,1080,1080,1080
+median 5x5,1080,1080,1080,1080
